@@ -1,0 +1,124 @@
+{
+  "block_id": "af7829468ea0db87",
+  "person": "Borgli, Pål Morten (FrP, Rogaland)",
+  "section": "§9",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 52.6,
+  "usage": {
+    "prompt_tokens": 1915,
+    "completion_tokens": 1558,
+    "total_tokens": 3473,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1016,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-01T06:19:44+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Freeman AS",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 1000,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Freeman AS 1000 aksjer"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "HÖEGH Autoliners AS",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 2007,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "HÖEGH Autoliners AS 2007 aksjer"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Rogaland Sparebank",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 3689,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Rogaland Sparebank 3689 aksjer"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Sunation Energy Inc",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 20,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Sunation Energy Inc 20 aksjer"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Wallenius Wilhelmsen",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 585,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Wallenius Wilhelmsen 585 aksjer"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Freeman AS",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 1000,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Freeman AS 1000 aksjer"
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": null, \"body\": null, \"organisation\": \"Freeman AS\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 1000, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Freeman AS 1000 aksjer\"}, {\"role\": null, \"body\": null, \"organisation\": \"HÖEGH Autoliners AS\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 2007, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"HÖEGH Autoliners AS 2007 aksjer\"}, {\"role\": null, \"body\": null, \"organisation\": \"Rogaland Sparebank\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 3689, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Rogaland Sparebank 3689 aksjer\"}, {\"role\": null, \"body\": null, \"organisation\": \"Sunation Energy Inc\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 20, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Sunation Energy Inc 20 aksjer\"}, {\"role\": null, \"body\": null, \"organisation\": \"Wallenius Wilhelmsen\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 585, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Wallenius Wilhelmsen 585 aksjer\"}, {\"role\": null, \"body\": null, \"organisation\": \"Freeman AS\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 1000, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Freeman AS 1000 aksjer\"}]}"
+}

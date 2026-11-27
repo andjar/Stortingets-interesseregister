@@ -1,0 +1,68 @@
+{
+  "block_id": "343646e005a7b9fc",
+  "person": "Bjørnsen, Kari Sofie (H, Akershus)",
+  "section": "§2",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 24.8,
+  "usage": {
+    "prompt_tokens": 1868,
+    "completion_tokens": 654,
+    "total_tokens": 2522,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 460,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-11-30T19:35:24+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": "Styremedlem",
+      "body": null,
+      "organisation": "Asplan Viak AS",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Styremedlem i Asplan Viak AS - styrehonorar."
+    },
+    {
+      "role": "Leder",
+      "body": null,
+      "organisation": "Akershus Høyre",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Leder Akershus Høyre - ingen godtgjørelse."
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": \"Styremedlem\", \"body\": null, \"organisation\": \"Asplan Viak AS\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Styremedlem i Asplan Viak AS - styrehonorar.\"}, {\"role\": \"Leder\", \"body\": null, \"organisation\": \"Akershus Høyre\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Leder Akershus Høyre - ingen godtgjørelse.\"}]}"
+}

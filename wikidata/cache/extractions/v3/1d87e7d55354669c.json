@@ -1,0 +1,82 @@
+{
+  "block_id": "1d87e7d55354669c",
+  "person": "Svelle, Torleik (Sp, Oppland)",
+  "section": "§2",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 104.2,
+  "usage": {
+    "prompt_tokens": 1948,
+    "completion_tokens": 3272,
+    "total_tokens": 5220,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2877,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-01T12:17:35+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": "Leder",
+      "body": null,
+      "organisation": "senterugdommen",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2022-03-08",
+      "end": "2022-06-10",
+      "on_leave": true,
+      "source_text": "Leder av senterugdommen (permisjon 8.mars-10.juni 2022)"
+    },
+    {
+      "role": "Fylkestings representant",
+      "body": null,
+      "organisation": "Innlandet",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2022-03-08",
+      "end": "2022-06-10",
+      "on_leave": true,
+      "source_text": "Fylkestings representant i Innlandet (permisjon 8.mars-10.juni 2022)"
+    },
+    {
+      "role": "Kommunestyrerepresentant",
+      "body": null,
+      "organisation": "Lillehammer",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2022-03-08",
+      "end": "2022-06-10",
+      "on_leave": true,
+      "source_text": "Kommunestyrerepresentant i Lillehammer og andre øvrige kommunale verv (permisjon 8.mars-10.juni 2022)"
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": \"Leder\", \"body\": null, \"organisation\": \"senterugdommen\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2022-03-08\", \"end\": \"2022-06-10\", \"on_leave\": true, \"source_text\": \"Leder av senterugdommen (permisjon 8.mars-10.juni 2022)\"}, {\"role\": \"Fylkestings representant\", \"body\": null, \"organisation\": \"Innlandet\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2022-03-08\", \"end\": \"2022-06-10\", \"on_leave\": true, \"source_text\": \"Fylkestings representant i Innlandet (permisjon 8.mars-10.juni 2022)\"}, {\"role\": \"Kommunestyrerepresentant\", \"body\": null, \"organisation\": \"Lillehammer\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2022-03-08\", \"end\": \"2022-06-10\", \"on_leave\": true, \"source_text\": \"Kommunestyrerepresentant i Lillehammer og andre øvrige kommunale verv (permisjon 8.mars-10.juni 2022)\"}]}"
+}

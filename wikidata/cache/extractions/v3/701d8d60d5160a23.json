@@ -1,0 +1,110 @@
+{
+  "block_id": "701d8d60d5160a23",
+  "person": "Trettebergstuen, Anette (A, Hedmark)",
+  "section": "§3",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 65.2,
+  "usage": {
+    "prompt_tokens": 1974,
+    "completion_tokens": 2782,
+    "total_tokens": 4756,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2222,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-01T12:42:52+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": "Deltaker",
+      "body": null,
+      "organisation": "TVNorge",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2012",
+      "end": "2012",
+      "on_leave": false,
+      "source_text": "Honorar fra TVNorge for deltakelse i TV-programmet \"\"\"\"4 Stjerners middag\"\"\"\" høsten 2012."
+    },
+    {
+      "role": "Deltaker",
+      "body": null,
+      "organisation": "Alle Mot Alle",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2021-06",
+      "end": "2021-06",
+      "on_leave": false,
+      "source_text": "Deltakelse på quizprogrammet \"\"\"\"Alle Mot Alle\"\"\"\" juni 2021. Mottok honorar."
+    },
+    {
+      "role": "Deltaker",
+      "body": null,
+      "organisation": "NRK",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2024",
+      "end": "2024",
+      "on_leave": false,
+      "source_text": "Deltakelse i Påskekrim NRK påsken 2024, honorar gitt bort."
+    },
+    {
+      "role": "Deltaker",
+      "body": null,
+      "organisation": "Kompani Lauritzen",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2025",
+      "end": "2025",
+      "on_leave": false,
+      "source_text": "Deltakelse i Kompani Lauritzen vår 2025, honorar mottas."
+    },
+    {
+      "role": "Eier",
+      "body": null,
+      "organisation": "Trettebergstuen",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Enkeltpersonsforetak Trettebergstuen, DJ- virksomhet."
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": \"Deltaker\", \"body\": null, \"organisation\": \"TVNorge\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2012\", \"end\": \"2012\", \"on_leave\": false, \"source_text\": \"Honorar fra TVNorge for deltakelse i TV-programmet \\\"\\\"\\\"\\\"4 Stjerners middag\\\"\\\"\\\"\\\" høsten 2012.\"}, {\"role\": \"Deltaker\", \"body\": null, \"organisation\": \"Alle Mot Alle\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2021-06\", \"end\": \"2021-06\", \"on_leave\": false, \"source_text\": \"Deltakelse på quizprogrammet \\\"\\\"\\\"\\\"Alle Mot Alle\\\"\\\"\\\"\\\" juni 2021. Mottok honorar.\"}, {\"role\": \"Deltaker\", \"body\": null, \"organisation\": \"NRK\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2024\", \"end\": \"2024\", \"on_leave\": false, \"source_text\": \"Deltakelse i Påskekrim NRK påsken 2024, honorar gitt bort.\"}, {\"role\": \"Deltaker\", \"body\": null, \"organisation\": \"Kompani Lauritzen\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2025\", \"end\": \"2025\", \"on_leave\": false, \"source_text\": \"Deltakelse i Kompani Lauritzen vår 2025, honorar mottas.\"}, {\"role\": \"Eier\", \"body\": null, \"organisation\": \"Trettebergstuen\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Enkeltpersonsforetak Trettebergstuen, DJ- virksomhet.\"}]}"
+}

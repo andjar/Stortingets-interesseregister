@@ -1,0 +1,68 @@
+{
+  "block_id": "921535e95e259bd2",
+  "person": "Hallem, Torgrim Hogstad (V, Nord-Trøndelag)",
+  "section": "§9",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 12.1,
+  "usage": {
+    "prompt_tokens": 1911,
+    "completion_tokens": 889,
+    "total_tokens": 2800,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 662,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-01T08:46:30+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Aasen Sparebank",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 826,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Eier 826 egenkapitalbevis i Aasen Sparebank som er en del Lokalbank alliansen på verdipapirkonto i Norne Securities."
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Gjensidige Forsikring",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 20,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Eier 20 aksjer i Gjensidige Forsikring på aksjesparekonto i Norne Securities."
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": null, \"body\": null, \"organisation\": \"Aasen Sparebank\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 826, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Eier 826 egenkapitalbevis i Aasen Sparebank som er en del Lokalbank alliansen på verdipapirkonto i Norne Securities.\"}, {\"role\": null, \"body\": null, \"organisation\": \"Gjensidige Forsikring\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 20, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Eier 20 aksjer i Gjensidige Forsikring på aksjesparekonto i Norne Securities.\"}]}"
+}

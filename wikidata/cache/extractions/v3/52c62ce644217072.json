@@ -1,0 +1,54 @@
+{
+  "block_id": "52c62ce644217072",
+  "person": "Steffensen, Roy (FrP, Rogaland)",
+  "section": "§9",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 29.5,
+  "usage": {
+    "prompt_tokens": 1869,
+    "completion_tokens": 917,
+    "total_tokens": 2786,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 808,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-01T12:06:01+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": null,
+      "body": null,
+      "organisation": "BataRoyes Invest AS",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": 100,
+      "held_via": null,
+      "start": "2017-11-02",
+      "end": null,
+      "on_leave": false,
+      "source_text": "100 % av aksjene i BataRoyes Invest AS"
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": null, \"body\": null, \"organisation\": \"BataRoyes Invest AS\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": 100, \"held_via\": null, \"start\": \"2017-11-02\", \"end\": null, \"on_leave\": false, \"source_text\": \"100 % av aksjene i BataRoyes Invest AS\"}]}"
+}

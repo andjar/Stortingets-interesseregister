@@ -1,0 +1,10 @@
+{
+  "id": "§2-06",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "seconds": 27.5,
+  "served_by": "Nvidia",
+  "content": "{\"disclosures\": [{\"role\": \"Varamedlem\", \"body\": \"styret\", \"organisation\": \"Norsøk\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Varamedlem til styret i Norsøk, Tingvoll pr 25.05. Ikke lønnet når jeg ikke møter, og det har jeg ikke gjort denne perioden. Det jobbes med å skifte meg ut med en annen representant.\"}]}"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "§2-07",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "seconds": 20.9,
+  "served_by": "Nvidia",
+  "content": "{\"disclosures\": [{\"role\": \"Styreleder\", \"body\": null, \"organisation\": \"Pactum Beta AS\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Styreleder, Pactum Beta AS (ikke godtgjørelse)\"}, {\"role\": \"Styreleder\", \"body\": null, \"organisation\": \"Pactum Epsilon AS\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Styreleder, Pactum Epsilon AS (ikke godtgjørelse)\"}, {\"role\": \"Varamedlem\", \"body\": null, \"organisation\": \"Pactum Theta AS\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Varamedlem, Pactum Theta AS (ikke godtgjørelse)\"}, {\"role\": \"Styreleder\", \"body\": null, \"organisation\": \"Storehorn AS\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Styreleder, Storehorn AS (ikke godtgjørelse)\"}, {\"role\": \"Styreleder\", \"body\": null, \"organisation\": \"Pactum AS\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Styreleder, Pactum AS (ikke godtgjørelse)\"}]}"
+}

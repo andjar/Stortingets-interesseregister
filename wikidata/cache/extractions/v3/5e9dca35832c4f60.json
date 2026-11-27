@@ -1,0 +1,110 @@
+{
+  "block_id": "5e9dca35832c4f60",
+  "person": "Andersen, Alf Erik Bergstøl (FrP, Vest-Agder)",
+  "section": "§2",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 77.6,
+  "usage": {
+    "prompt_tokens": 1903,
+    "completion_tokens": 2550,
+    "total_tokens": 4453,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2078,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-01T13:57:59+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": "Kommunestyremedlem",
+      "body": null,
+      "organisation": "Lindesnes kommune",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Kommunestyremedlem Lindesnes kommune"
+    },
+    {
+      "role": "Medlem",
+      "body": "formannskapet",
+      "organisation": "Lindesnes kommune",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Medlem av formannskapet i Lindesnes kommune"
+    },
+    {
+      "role": "Medlem",
+      "body": "kontrollutvalget",
+      "organisation": "Agder Fylkeskommune",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Medlem av kontrollutvalget i Agder Fylkeskommune"
+    },
+    {
+      "role": "Styremedlem",
+      "body": null,
+      "organisation": "Egeland&Andersen Holding AS",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Styremedlem Egeland&Andersen Holding AS"
+    },
+    {
+      "role": "Varamedlem",
+      "body": null,
+      "organisation": "Mandal Lavpris AS",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Varamedlem Mandal Lavpris AS"
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": \"Kommunestyremedlem\", \"body\": null, \"organisation\": \"Lindesnes kommune\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Kommunestyremedlem Lindesnes kommune\"}, {\"role\": \"Medlem\", \"body\": \"formannskapet\", \"organisation\": \"Lindesnes kommune\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Medlem av formannskapet i Lindesnes kommune\"}, {\"role\": \"Medlem\", \"body\": \"kontrollutvalget\", \"organisation\": \"Agder Fylkeskommune\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Medlem av kontrollutvalget i Agder Fylkeskommune\"}, {\"role\": \"Styremedlem\", \"body\": null, \"organisation\": \"Egeland&Andersen Holding AS\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Styremedlem Egeland&Andersen Holding AS\"}, {\"role\": \"Varamedlem\", \"body\": null, \"organisation\": \"Mandal Lavpris AS\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Varamedlem Mandal Lavpris AS\"}]}"
+}

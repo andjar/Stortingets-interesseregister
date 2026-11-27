@@ -1,0 +1,68 @@
+{
+  "block_id": "5ac5b897163ed6d5",
+  "person": "Horrigmo, Aase Marthe J. (H, Vest-Agder)",
+  "section": "§2",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 18.1,
+  "usage": {
+    "prompt_tokens": 1887,
+    "completion_tokens": 901,
+    "total_tokens": 2788,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 685,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-01T09:17:26+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": "Styremedlem",
+      "body": null,
+      "organisation": "Kilden Teater og Konserthus",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Styremedlem i Kilden Teater og Konserthus, mottar godtgjørelse for vervet."
+    },
+    {
+      "role": "Medlem",
+      "body": "sentralstyret",
+      "organisation": "Europabevegelsen",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Medlem sentralstyret i Europabevegelsen. Ikke lønnet."
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": \"Styremedlem\", \"body\": null, \"organisation\": \"Kilden Teater og Konserthus\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Styremedlem i Kilden Teater og Konserthus, mottar godtgjørelse for vervet.\"}, {\"role\": \"Medlem\", \"body\": \"sentralstyret\", \"organisation\": \"Europabevegelsen\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Medlem sentralstyret i Europabevegelsen. Ikke lønnet.\"}]}"
+}

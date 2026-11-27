@@ -1,0 +1,124 @@
+{
+  "block_id": "c7e9902c8ae420e6",
+  "person": "Engen-Helgheim, Jon (FrP, Oslo)",
+  "section": "§9",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 38.2,
+  "usage": {
+    "prompt_tokens": 1925,
+    "completion_tokens": 1640,
+    "total_tokens": 3565,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1105,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-01T08:03:32+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Aker Solutions ASA",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 180,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Aker Solutions ASA, 180 stk."
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Grieg Seafood ASA",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 100,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Grieg Seafood ASA, 100 stk."
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Mowi",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 26,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Mowi. 26 stk"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Norwegian Air Shuttle",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 81,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Norwegian Air Shuttle, 81 stk"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Norwegian Air Shuttle TR",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 162,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Norwegian Air Shuttle TR, 162 stk"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Norwegian Energy Company ASA",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 6,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Norwegian Energy Company ASA, 6 stk."
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": null, \"body\": null, \"organisation\": \"Aker Solutions ASA\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 180, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Aker Solutions ASA, 180 stk.\"}, {\"role\": null, \"body\": null, \"organisation\": \"Grieg Seafood ASA\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 100, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Grieg Seafood ASA, 100 stk.\"}, {\"role\": null, \"body\": null, \"organisation\": \"Mowi\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 26, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Mowi. 26 stk\"}, {\"role\": null, \"body\": null, \"organisation\": \"Norwegian Air Shuttle\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 81, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Norwegian Air Shuttle, 81 stk\"}, {\"role\": null, \"body\": null, \"organisation\": \"Norwegian Air Shuttle TR\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 162, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Norwegian Air Shuttle TR, 162 stk\"}, {\"role\": null, \"body\": null, \"organisation\": \"Norwegian Energy Company ASA\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 6, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Norwegian Energy Company ASA, 6 stk.\"}]}"
+}

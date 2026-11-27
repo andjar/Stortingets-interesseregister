@@ -1,0 +1,152 @@
+{
+  "block_id": "bc7a404b6c0a3bb0",
+  "person": "Jonsterhaug, Martin Virkesdal (FrP, Hordaland)",
+  "section": "§9",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 47.3,
+  "usage": {
+    "prompt_tokens": 2037,
+    "completion_tokens": 3258,
+    "total_tokens": 5295,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2457,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-01T05:36:37+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": null,
+      "body": null,
+      "organisation": "DOF Group ASA",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 12202,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "DOF Group ASA: 12202 aksjer"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "LILBIT AS",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 50000,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "LILBIT AS: 50 000 aksjer"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Torghatten Aqua AS",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 300,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Torghatten Aqua AS: 300 aksjer"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Stack By Me AS",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 4500,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Stack By Me AS: 4 500 aksjer"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Bagid AS",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 500,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Bagid AS: 500 aksjer"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Lildog AS",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 50000,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Lildog AS: 50 000 aksjer"
+    },
+    {
+      "role": "Kjøp",
+      "body": null,
+      "organisation": "DOF Group ASA",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 12202,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2026-01-14",
+      "end": null,
+      "on_leave": false,
+      "source_text": "14.01.2026    Kjøp      DOF Group                       ASA                          12202    1291234"
+    },
+    {
+      "role": "Salg",
+      "body": null,
+      "organisation": "DOF Group ASA",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 11845,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2026-01-12",
+      "end": null,
+      "on_leave": false,
+      "source_text": "12.01.2026    Salg         DOF Group                    ASA                        11845     1199310"
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": null, \"body\": null, \"organisation\": \"DOF Group ASA\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 12202, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"DOF Group ASA: 12202 aksjer\"}, {\"role\": null, \"body\": null, \"organisation\": \"LILBIT AS\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 50000, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"LILBIT AS: 50 000 aksjer\"}, {\"role\": null, \"body\": null, \"organisation\": \"Torghatten Aqua AS\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 300, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Torghatten Aqua AS: 300 aksjer\"}, {\"role\": null, \"body\": null, \"organisation\": \"Stack By Me AS\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 4500, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Stack By Me AS: 4 500 aksjer\"}, {\"role\": null, \"body\": null, \"organisation\": \"Bagid AS\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 500, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Bagid AS: 500 aksjer\"}, {\"role\": null, \"body\": null, \"organisation\": \"Lildog AS\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 50000, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Lildog AS: 50 000 aksjer\"}, {\"role\": \"Kjøp\", \"body\": null, \"organisation\": \"DOF Group ASA\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 12202, \"share_percent\": null, \"held_via\": null, \"start\": \"2026-01-14\", \"end\": null, \"on_leave\": false, \"source_text\": \"14.01.2026    Kjøp      DOF Group                       ASA                          12202    1291234\"}, {\"role\": \"Salg\", \"body\": null, \"organisation\": \"DOF Group ASA\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 11845, \"share_percent\": null, \"held_via\": null, \"start\": \"2026-01-12\", \"end\": null, \"on_leave\": false, \"source_text\": \"12.01.2026    Salg         DOF Group                    ASA                        11845     1199310\"}]}"
+}

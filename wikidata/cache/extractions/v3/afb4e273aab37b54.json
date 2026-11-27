@@ -1,0 +1,152 @@
+{
+  "block_id": "afb4e273aab37b54",
+  "person": "Sivertsen, Kristoffer (FrP, Rogaland)",
+  "section": "§9",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 37.1,
+  "usage": {
+    "prompt_tokens": 2030,
+    "completion_tokens": 2566,
+    "total_tokens": 4596,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1771,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-01T05:21:19+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Yara ASA",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 427,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Yara ASA. 427 aksjer."
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Bayerische Motoren Werke AG",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 1,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Bayerische Motoren Werke AG. 1 aksje."
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Tekna Holding ASA",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 3,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Tekna Holding ASA. 3 aksjer."
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Aker Horizons ASA",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 14,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Aker Horizons ASA. 14 aksjer."
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Equinor ASA",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 44,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Equinor ASA. 44 Aksjer."
+    },
+    {
+      "role": "Salg",
+      "body": null,
+      "organisation": "Aker Horizons ASA",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 14,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2025-10-07",
+      "end": null,
+      "on_leave": false,
+      "source_text": "07.10.2025   Salg          Aker Horizons ASA             ASA                              14         4,16"
+    },
+    {
+      "role": "Salg",
+      "body": null,
+      "organisation": "Equinor ASA",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 1,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2025-10-07",
+      "end": null,
+      "on_leave": false,
+      "source_text": "07.10.2025   Salg          Equinor ASA                   ASA                                1       252,6"
+    },
+    {
+      "role": "Salg",
+      "body": null,
+      "organisation": "Equinor ASA",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 43,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2025-10-07",
+      "end": null,
+      "on_leave": false,
+      "source_text": "07.10.2025   Salg          Equinor ASA                   ASA                              43       10862"
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": null, \"body\": null, \"organisation\": \"Yara ASA\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 427, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Yara ASA. 427 aksjer.\"}, {\"role\": null, \"body\": null, \"organisation\": \"Bayerische Motoren Werke AG\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 1, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Bayerische Motoren Werke AG. 1 aksje.\"}, {\"role\": null, \"body\": null, \"organisation\": \"Tekna Holding ASA\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 3, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Tekna Holding ASA. 3 aksjer.\"}, {\"role\": null, \"body\": null, \"organisation\": \"Aker Horizons ASA\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 14, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Aker Horizons ASA. 14 aksjer.\"}, {\"role\": null, \"body\": null, \"organisation\": \"Equinor ASA\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 44, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Equinor ASA. 44 Aksjer.\"}, {\"role\": \"Salg\", \"body\": null, \"organisation\": \"Aker Horizons ASA\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 14, \"share_percent\": null, \"held_via\": null, \"start\": \"2025-10-07\", \"end\": null, \"on_leave\": false, \"source_text\": \"07.10.2025   Salg          Aker Horizons ASA             ASA                              14         4,16\"}, {\"role\": \"Salg\", \"body\": null, \"organisation\": \"Equinor ASA\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 1, \"share_percent\": null, \"held_via\": null, \"start\": \"2025-10-07\", \"end\": null, \"on_leave\": false, \"source_text\": \"07.10.2025   Salg          Equinor ASA                   ASA                                1       252,6\"}, {\"role\": \"Salg\", \"body\": null, \"organisation\": \"Equinor ASA\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 43, \"share_percent\": null, \"held_via\": null, \"start\": \"2025-10-07\", \"end\": null, \"on_leave\": false, \"source_text\": \"07.10.2025   Salg          Equinor ASA                   ASA                              43       10862\"}]}"
+}

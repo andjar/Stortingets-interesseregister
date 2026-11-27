@@ -1,0 +1,96 @@
+{
+  "block_id": "6276cf10573ff967",
+  "person": "Strand, Marit Knutsdatter (Sp, Oppland)",
+  "section": "§2",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 31.7,
+  "usage": {
+    "prompt_tokens": 1983,
+    "completion_tokens": 1467,
+    "total_tokens": 3450,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 966,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-02T14:53:45+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": "Styreleder",
+      "body": null,
+      "organisation": "Senterpartiets Studieforbund",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2020",
+      "end": "2022",
+      "on_leave": false,
+      "source_text": "Styreleder for Senterpartiets Studieforbund 2020-2022 (godtgjørelse ved møter)"
+    },
+    {
+      "role": "Medlem",
+      "body": "Styret",
+      "organisation": "Voksenopplæringsforbundet",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2021",
+      "end": "2023",
+      "on_leave": false,
+      "source_text": "Medlem av Styret i Voksenopplæringsforbundet 2021-2023 (godtgjørelse ved møter)"
+    },
+    {
+      "role": "Styremedlem",
+      "body": null,
+      "organisation": "Valdres Sommersymfoni/Norsk Ressurssenter for Klassisk Musikk",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Styremedlem Valdres Sommersymfoni/Norsk Ressurssenter for Klassisk Musikk (godtgjørelse ved møter)"
+    },
+    {
+      "role": "medlem",
+      "body": "Rådet",
+      "organisation": "Likestillingssenteretet/Stiftelsen Kvinneuniversitetet",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Rådet Likestillingssenteretet/Stiftelsen Kvinneuniversitetet, medlem (godtgjørelse ved møter)"
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": \"Styreleder\", \"body\": null, \"organisation\": \"Senterpartiets Studieforbund\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2020\", \"end\": \"2022\", \"on_leave\": false, \"source_text\": \"Styreleder for Senterpartiets Studieforbund 2020-2022 (godtgjørelse ved møter)\"}, {\"role\": \"Medlem\", \"body\": \"Styret\", \"organisation\": \"Voksenopplæringsforbundet\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2021\", \"end\": \"2023\", \"on_leave\": false, \"source_text\": \"Medlem av Styret i Voksenopplæringsforbundet 2021-2023 (godtgjørelse ved møter)\"}, {\"role\": \"Styremedlem\", \"body\": null, \"organisation\": \"Valdres Sommersymfoni/Norsk Ressurssenter for Klassisk Musikk\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Styremedlem Valdres Sommersymfoni/Norsk Ressurssenter for Klassisk Musikk (godtgjørelse ved møter)\"}, {\"role\": \"medlem\", \"body\": \"Rådet\", \"organisation\": \"Likestillingssenteretet/Stiftelsen Kvinneuniversitetet\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Rådet Likestillingssenteretet/Stiftelsen Kvinneuniversitetet, medlem (godtgjørelse ved møter)\"}]}"
+}

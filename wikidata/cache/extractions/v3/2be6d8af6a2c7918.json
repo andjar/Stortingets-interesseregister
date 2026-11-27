@@ -1,0 +1,82 @@
+{
+  "block_id": "2be6d8af6a2c7918",
+  "person": "Limi, Hans Andreas (FrP, Akershus)",
+  "section": "§9",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 13.7,
+  "usage": {
+    "prompt_tokens": 1876,
+    "completion_tokens": 606,
+    "total_tokens": 2482,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 336,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-02T03:07:07+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Limi & Limi AS",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 50,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Limi & Limi AS 50 aksjer"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "EC-Play AS",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 223000,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "EC-Play AS 223000 aksjer"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Rec Silicon ASA",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 31,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Rec Silicon ASA 31 aksjer"
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": null, \"body\": null, \"organisation\": \"Limi & Limi AS\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 50, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Limi & Limi AS 50 aksjer\"}, {\"role\": null, \"body\": null, \"organisation\": \"EC-Play AS\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 223000, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"EC-Play AS 223000 aksjer\"}, {\"role\": null, \"body\": null, \"organisation\": \"Rec Silicon ASA\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 31, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Rec Silicon ASA 31 aksjer\"}]}"
+}

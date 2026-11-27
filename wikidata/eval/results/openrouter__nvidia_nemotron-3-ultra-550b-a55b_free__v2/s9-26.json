@@ -1,0 +1,10 @@
+{
+  "id": "§9-26",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v2",
+  "response_format": "json_schema",
+  "seconds": 34.5,
+  "served_by": "Nvidia",
+  "content": "{\"disclosures\": [{\"role\": null, \"organisation\": \"Aker ASA\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Aker ASA, Frontline, Norsk Hydro, MOWI\\nAlle: Eierandel mindre enn 1 %\"}, {\"role\": null, \"organisation\": \"Frontline\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Aker ASA, Frontline, Norsk Hydro, MOWI\\nAlle: Eierandel mindre enn 1 %\"}, {\"role\": null, \"organisation\": \"Norsk Hydro\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Aker ASA, Frontline, Norsk Hydro, MOWI\\nAlle: Eierandel mindre enn 1 %\"}, {\"role\": null, \"organisation\": \"MOWI\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Aker ASA, Frontline, Norsk Hydro, MOWI\\nAlle: Eierandel mindre enn 1 %\"}]}"
+}

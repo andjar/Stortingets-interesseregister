@@ -1,0 +1,82 @@
+{
+  "block_id": "fab35ba7752e429d",
+  "person": "Hoksrud, Bård (FrP, Telemark)",
+  "section": "§4",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 100.8,
+  "usage": {
+    "prompt_tokens": 1903,
+    "completion_tokens": 3917,
+    "total_tokens": 5820,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 3589,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-02T13:26:20+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": "Deltakelse 4-stjerners middag",
+      "body": null,
+      "organisation": null,
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2016",
+      "end": "2016",
+      "on_leave": false,
+      "source_text": "Deltakelse 4-stjerners middag (Honorar) (2016)"
+    },
+    {
+      "role": "Deltakelse i lomma på Silje",
+      "body": null,
+      "organisation": null,
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Deltakelse i lomma på Silje (Honorar)"
+    },
+    {
+      "role": "Deltakelse 4-stjerners middag",
+      "body": null,
+      "organisation": null,
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2020",
+      "end": "2020",
+      "on_leave": false,
+      "source_text": "Deltakelse 4-stjerners middag (Honorar) (2020)"
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": \"Deltakelse 4-stjerners middag\", \"body\": null, \"organisation\": null, \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2016\", \"end\": \"2016\", \"on_leave\": false, \"source_text\": \"Deltakelse 4-stjerners middag (Honorar) (2016)\"}, {\"role\": \"Deltakelse i lomma på Silje\", \"body\": null, \"organisation\": null, \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Deltakelse i lomma på Silje (Honorar)\"}, {\"role\": \"Deltakelse 4-stjerners middag\", \"body\": null, \"organisation\": null, \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2020\", \"end\": \"2020\", \"on_leave\": false, \"source_text\": \"Deltakelse 4-stjerners middag (Honorar) (2020)\"}]}"
+}

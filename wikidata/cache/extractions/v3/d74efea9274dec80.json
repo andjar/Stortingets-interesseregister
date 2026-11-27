@@ -1,0 +1,152 @@
+{
+  "block_id": "d74efea9274dec80",
+  "person": "Alvær, Konstanse Marie (A, Telemark)",
+  "section": "§2",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 102.9,
+  "usage": {
+    "prompt_tokens": 2137,
+    "completion_tokens": 2913,
+    "total_tokens": 5050,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1940,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-11-30T19:05:52+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": "Fylkestingsrepresentant",
+      "body": null,
+      "organisation": "Telemark fylkesting",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": true,
+      "source_text": "Fylkestingsrepresentant Telemark fylkesting, godtgjort (permisjon uten lønn mens jeg møter på stortinget)."
+    },
+    {
+      "role": "Medlem",
+      "body": "utvalg for utdanning, folkehelse og tannhelse",
+      "organisation": "Telemark fylkeskommune",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": true,
+      "source_text": "Medlem av utvalg for utdanning, folkehelse og tannhelse Telemark fylkeskommune, godtgjort (permisjon uten lønn mens jeg møter på Stortinget)."
+    },
+    {
+      "role": "Vara",
+      "body": "fylkesutvalget",
+      "organisation": "Telemark fylkeskommune",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": true,
+      "source_text": "Vara fylkesutvalget i Telemark fylkeskommune, godtgjort (permisjon uten lønn mens jeg møter på Stortinget)."
+    },
+    {
+      "role": "Vara",
+      "body": "Partssammensatt utvalg",
+      "organisation": "Telemark fylkeskommune",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": true,
+      "source_text": "Vara til Partssammensatt utvalg i Telemark fylkeskommune, godtgjort (permisjon uten lønn mens jeg møter på Stortinget)."
+    },
+    {
+      "role": "Leder",
+      "body": "ungdomsutvalget",
+      "organisation": "Fagforbundet Telemark",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": true,
+      "source_text": "Leder av ungdomsutvalget Fagforbundet Telemark, godtgjort (permisjon uten lønn mens jeg møter på Stortinget)."
+    },
+    {
+      "role": "Vara",
+      "body": null,
+      "organisation": "OKOS Telemark",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": true,
+      "source_text": "Vara OKOS Telemark, honorar (permisjon uten lønn mens jeg møter på Stortinget)."
+    },
+    {
+      "role": "Styremedlem",
+      "body": null,
+      "organisation": "Fagforbundet Telemark",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": true,
+      "source_text": "Styremedlem Fagforbundet Telemark, godtgjort (permisjon uten lønn mens jeg møter på Stortinget)."
+    },
+    {
+      "role": "Medlem",
+      "body": "ungdomsutvalg i Telemark",
+      "organisation": "LO",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": true,
+      "source_text": "Medlem av LOs ungdomsutvalg i Telemark, ikke godtgjort (permisjon uten lønn mens jeg møter på Stortinget)"
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": \"Fylkestingsrepresentant\", \"body\": null, \"organisation\": \"Telemark fylkesting\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": true, \"source_text\": \"Fylkestingsrepresentant Telemark fylkesting, godtgjort (permisjon uten lønn mens jeg møter på stortinget).\"}, {\"role\": \"Medlem\", \"body\": \"utvalg for utdanning, folkehelse og tannhelse\", \"organisation\": \"Telemark fylkeskommune\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": true, \"source_text\": \"Medlem av utvalg for utdanning, folkehelse og tannhelse Telemark fylkeskommune, godtgjort (permisjon uten lønn mens jeg møter på Stortinget).\"}, {\"role\": \"Vara\", \"body\": \"fylkesutvalget\", \"organisation\": \"Telemark fylkeskommune\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": true, \"source_text\": \"Vara fylkesutvalget i Telemark fylkeskommune, godtgjort (permisjon uten lønn mens jeg møter på Stortinget).\"}, {\"role\": \"Vara\", \"body\": \"Partssammensatt utvalg\", \"organisation\": \"Telemark fylkeskommune\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": true, \"source_text\": \"Vara til Partssammensatt utvalg i Telemark fylkeskommune, godtgjort (permisjon uten lønn mens jeg møter på Stortinget).\"}, {\"role\": \"Leder\", \"body\": \"ungdomsutvalget\", \"organisation\": \"Fagforbundet Telemark\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": true, \"source_text\": \"Leder av ungdomsutvalget Fagforbundet Telemark, godtgjort (permisjon uten lønn mens jeg møter på Stortinget).\"}, {\"role\": \"Vara\", \"body\": null, \"organisation\": \"OKOS Telemark\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": true, \"source_text\": \"Vara OKOS Telemark, honorar (permisjon uten lønn mens jeg møter på Stortinget).\"}, {\"role\": \"Styremedlem\", \"body\": null, \"organisation\": \"Fagforbundet Telemark\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": true, \"source_text\": \"Styremedlem Fagforbundet Telemark, godtgjort (permisjon uten lønn mens jeg møter på Stortinget).\"}, {\"role\": \"Medlem\", \"body\": \"ungdomsutvalg i Telemark\", \"organisation\": \"LO\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": true, \"source_text\": \"Medlem av LOs ungdomsutvalg i Telemark, ikke godtgjort (permisjon uten lønn mens jeg møter på Stortinget)\"}]}"
+}

@@ -1,0 +1,82 @@
+{
+  "block_id": "75fd32bb0b740ea6",
+  "person": "Martini, Ole-Ansger Nepomuk (V, Sogn og Fjordane)",
+  "section": "§9",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 23.8,
+  "usage": {
+    "prompt_tokens": 1921,
+    "completion_tokens": 944,
+    "total_tokens": 2865,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 600,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-01T10:44:39+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": null,
+      "body": null,
+      "organisation": "MOWI ASA",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 5,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2021-12-02",
+      "end": null,
+      "on_leave": false,
+      "source_text": "MOWI ASA (5 aksjar, per 02.12.2021)"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Voss Veksel- og Landmandsbank ASA",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 10,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2021-12-02",
+      "end": null,
+      "on_leave": false,
+      "source_text": "Voss Veksel- og Landmandsbank ASA (10 aksjar, per 02.12.2021)"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "SCATEC ASA",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 10,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2021-12-02",
+      "end": null,
+      "on_leave": false,
+      "source_text": "SCATEC ASA (10 aksjar, per 02.12.2021)"
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": null, \"body\": null, \"organisation\": \"MOWI ASA\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 5, \"share_percent\": null, \"held_via\": null, \"start\": \"2021-12-02\", \"end\": null, \"on_leave\": false, \"source_text\": \"MOWI ASA (5 aksjar, per 02.12.2021)\"}, {\"role\": null, \"body\": null, \"organisation\": \"Voss Veksel- og Landmandsbank ASA\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 10, \"share_percent\": null, \"held_via\": null, \"start\": \"2021-12-02\", \"end\": null, \"on_leave\": false, \"source_text\": \"Voss Veksel- og Landmandsbank ASA (10 aksjar, per 02.12.2021)\"}, {\"role\": null, \"body\": null, \"organisation\": \"SCATEC ASA\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 10, \"share_percent\": null, \"held_via\": null, \"start\": \"2021-12-02\", \"end\": null, \"on_leave\": false, \"source_text\": \"SCATEC ASA (10 aksjar, per 02.12.2021)\"}]}"
+}

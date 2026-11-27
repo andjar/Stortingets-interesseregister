@@ -1,0 +1,82 @@
+{
+  "block_id": "b73cfb811d1c2c97",
+  "person": "Sørensen, Malin Bye (A, Oslo)",
+  "section": "§2",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 13.1,
+  "usage": {
+    "prompt_tokens": 1897,
+    "completion_tokens": 995,
+    "total_tokens": 2892,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 680,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-01T00:46:08+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": "Styreleder",
+      "body": null,
+      "organisation": "Furuset IF",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Styreleder i Furuset IF (ulønnet)"
+    },
+    {
+      "role": "Medlem",
+      "body": "miljø- og byutviklingskomiteen",
+      "organisation": "bydel Alna",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Medlem av miljø- og byutviklingskomiteen i bydel Alna (honorar pr. møte)"
+    },
+    {
+      "role": "Varamedlem",
+      "body": "kontrollkomiteen",
+      "organisation": "Juristforbundet",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Varamedlem i kontrollkomiteen til Juristforbundet (årlig honorar)"
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": \"Styreleder\", \"body\": null, \"organisation\": \"Furuset IF\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Styreleder i Furuset IF (ulønnet)\"}, {\"role\": \"Medlem\", \"body\": \"miljø- og byutviklingskomiteen\", \"organisation\": \"bydel Alna\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Medlem av miljø- og byutviklingskomiteen i bydel Alna (honorar pr. møte)\"}, {\"role\": \"Varamedlem\", \"body\": \"kontrollkomiteen\", \"organisation\": \"Juristforbundet\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Varamedlem i kontrollkomiteen til Juristforbundet (årlig honorar)\"}]}"
+}

@@ -1,0 +1,110 @@
+{
+  "block_id": "7ec49cba93287649",
+  "person": "Gustavsen, Liv (FrP, Akershus)",
+  "section": "§2",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 47.5,
+  "usage": {
+    "prompt_tokens": 1998,
+    "completion_tokens": 2576,
+    "total_tokens": 4574,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1952,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-01T08:32:23+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": "FrP Kommunestyrerepresentant",
+      "body": null,
+      "organisation": "Nes Kommune Akershus",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2015",
+      "end": "2019",
+      "on_leave": false,
+      "source_text": "Nes Kommune Akershus, FrP Kommunestyrerepresentant 2015-2019."
+    },
+    {
+      "role": "Leder",
+      "body": "Kontrollutvalget",
+      "organisation": "Nes Kommune Akershus",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2015",
+      "end": "2019",
+      "on_leave": false,
+      "source_text": "Nes Kommune Akershus, Leder av Kontrollutvalget 2015-2019."
+    },
+    {
+      "role": "Leder",
+      "body": null,
+      "organisation": "Akershus FrP",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2015",
+      "end": "2018-06",
+      "on_leave": false,
+      "source_text": "Akershus FrP, Leder fra 2015-2018/juni."
+    },
+    {
+      "role": "1. vara",
+      "body": "Samferdsel",
+      "organisation": "Akershus Fylkestingsgruppe",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2015",
+      "end": "2019",
+      "on_leave": false,
+      "source_text": "Akershus Fylkestingsgruppe, 1.vara til Samferdsel og 1. vara til Plan&Næring, 2015-2019."
+    },
+    {
+      "role": "1. vara",
+      "body": "Plan&Næring",
+      "organisation": "Akershus Fylkestingsgruppe",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2015",
+      "end": "2019",
+      "on_leave": false,
+      "source_text": "Akershus Fylkestingsgruppe, 1.vara til Samferdsel og 1. vara til Plan&Næring, 2015-2019."
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": \"FrP Kommunestyrerepresentant\", \"body\": null, \"organisation\": \"Nes Kommune Akershus\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2015\", \"end\": \"2019\", \"on_leave\": false, \"source_text\": \"Nes Kommune Akershus, FrP Kommunestyrerepresentant 2015-2019.\"}, {\"role\": \"Leder\", \"body\": \"Kontrollutvalget\", \"organisation\": \"Nes Kommune Akershus\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2015\", \"end\": \"2019\", \"on_leave\": false, \"source_text\": \"Nes Kommune Akershus, Leder av Kontrollutvalget 2015-2019.\"}, {\"role\": \"Leder\", \"body\": null, \"organisation\": \"Akershus FrP\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2015\", \"end\": \"2018-06\", \"on_leave\": false, \"source_text\": \"Akershus FrP, Leder fra 2015-2018/juni.\"}, {\"role\": \"1. vara\", \"body\": \"Samferdsel\", \"organisation\": \"Akershus Fylkestingsgruppe\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2015\", \"end\": \"2019\", \"on_leave\": false, \"source_text\": \"Akershus Fylkestingsgruppe, 1.vara til Samferdsel og 1. vara til Plan&Næring, 2015-2019.\"}, {\"role\": \"1. vara\", \"body\": \"Plan&Næring\", \"organisation\": \"Akershus Fylkestingsgruppe\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2015\", \"end\": \"2019\", \"on_leave\": false, \"source_text\": \"Akershus Fylkestingsgruppe, 1.vara til Samferdsel og 1. vara til Plan&Næring, 2015-2019.\"}]}"
+}

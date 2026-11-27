@@ -1,0 +1,124 @@
+{
+  "block_id": "b172b4b64eeda8fa",
+  "person": "Stenvaag, Hanne Beate (R, Troms)",
+  "section": "§2",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 27.4,
+  "usage": {
+    "prompt_tokens": 2002,
+    "completion_tokens": 1969,
+    "total_tokens": 3971,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1285,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-01T00:29:00+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": "Styremedlem",
+      "body": null,
+      "organisation": "Domkirkens barnehage AS",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Styremedlem i Domkirkens barnehage AS. Ulønnet."
+    },
+    {
+      "role": "Styremedlem",
+      "body": null,
+      "organisation": "Domkirkens menighetspleie",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Styremedlem i Domkirkens menighetspleie. Ulønnet."
+    },
+    {
+      "role": "Styrets leder",
+      "body": null,
+      "organisation": "Støttegruppa i Tromsø",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Styrets leder i Støttegruppa i Tromsø. Ulønnet."
+    },
+    {
+      "role": "Nestleder",
+      "body": null,
+      "organisation": "St.Hanshaugen velforening",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Nestleder i St.Hanshaugen velforening. Ulønnet"
+    },
+    {
+      "role": "Varamedlem",
+      "body": "styret",
+      "organisation": "Støttesenteret mot incest og seksuelle overgrep",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": "2025",
+      "on_leave": false,
+      "source_text": "Varamedlem i styret for Støttesenteret mot incest og seksuelle overgrep. Har trådt ut av vervet i 2025, men det er ikke registrert ennå. Har vært lønnet med møtegodtgjørelse."
+    },
+    {
+      "role": "Kommunestyrerepresentant",
+      "body": null,
+      "organisation": "Tromsø kommune",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2025-10-01",
+      "end": null,
+      "on_leave": true,
+      "source_text": "Kommunestyrerepresentant i Tromsø kommune. Permisjon fra 1.oktober 2025"
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": \"Styremedlem\", \"body\": null, \"organisation\": \"Domkirkens barnehage AS\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Styremedlem i Domkirkens barnehage AS. Ulønnet.\"}, {\"role\": \"Styremedlem\", \"body\": null, \"organisation\": \"Domkirkens menighetspleie\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Styremedlem i Domkirkens menighetspleie. Ulønnet.\"}, {\"role\": \"Styrets leder\", \"body\": null, \"organisation\": \"Støttegruppa i Tromsø\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Styrets leder i Støttegruppa i Tromsø. Ulønnet.\"}, {\"role\": \"Nestleder\", \"body\": null, \"organisation\": \"St.Hanshaugen velforening\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Nestleder i St.Hanshaugen velforening. Ulønnet\"}, {\"role\": \"Varamedlem\", \"body\": \"styret\", \"organisation\": \"Støttesenteret mot incest og seksuelle overgrep\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": \"2025\", \"on_leave\": false, \"source_text\": \"Varamedlem i styret for Støttesenteret mot incest og seksuelle overgrep. Har trådt ut av vervet i 2025, men det er ikke registrert ennå. Har vært lønnet med møtegodtgjørelse.\"}, {\"role\": \"Kommunestyrerepresentant\", \"body\": null, \"organisation\": \"Tromsø kommune\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2025-10-01\", \"end\": null, \"on_leave\": true, \"source_text\": \"Kommunestyrerepresentant i Tromsø kommune. Permisjon fra 1.oktober 2025\"}]}"
+}

@@ -1,0 +1,110 @@
+{
+  "block_id": "c9a4ffa37b19734b",
+  "person": "Elvenes, Hårek (H, Akershus)",
+  "section": "§9",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 134.9,
+  "usage": {
+    "prompt_tokens": 2046,
+    "completion_tokens": 4933,
+    "total_tokens": 6979,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 4358,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-02T08:06:10+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Aker ASA",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Aker ASA"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Klavenes Combination Carriers",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Klavenes Combination Carriers"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "MOWI",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 3600,
+      "share_percent": 0.0001,
+      "held_via": null,
+      "start": "2024-09-02",
+      "end": null,
+      "on_leave": false,
+      "source_text": "02.09.2024    Salg      MOWI                            ASA                    0,0001  3600      665280"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Klavenes Combination Carriers",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 6100,
+      "share_percent": 0.0001,
+      "held_via": null,
+      "start": "2024-05-24",
+      "end": null,
+      "on_leave": false,
+      "source_text": "24.05.2024    Kjøp      Klavenes Combination            ASA                    0,0001  6100      632082\nCarriers"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Frontline",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 2300,
+      "share_percent": 1e-05,
+      "held_via": null,
+      "start": "2024-05-03",
+      "end": null,
+      "on_leave": false,
+      "source_text": "03.05.2024    Salg      Frontline                       AS                     1E-05   2300    621135,2"
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": null, \"body\": null, \"organisation\": \"Aker ASA\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Aker ASA\"}, {\"role\": null, \"body\": null, \"organisation\": \"Klavenes Combination Carriers\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Klavenes Combination Carriers\"}, {\"role\": null, \"body\": null, \"organisation\": \"MOWI\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 3600, \"share_percent\": 0.0001, \"held_via\": null, \"start\": \"2024-09-02\", \"end\": null, \"on_leave\": false, \"source_text\": \"02.09.2024    Salg      MOWI                            ASA                    0,0001  3600      665280\"}, {\"role\": null, \"body\": null, \"organisation\": \"Klavenes Combination Carriers\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 6100, \"share_percent\": 0.0001, \"held_via\": null, \"start\": \"2024-05-24\", \"end\": null, \"on_leave\": false, \"source_text\": \"24.05.2024    Kjøp      Klavenes Combination            ASA                    0,0001  6100      632082\\nCarriers\"}, {\"role\": null, \"body\": null, \"organisation\": \"Frontline\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 2300, \"share_percent\": 0.00001, \"held_via\": null, \"start\": \"2024-05-03\", \"end\": null, \"on_leave\": false, \"source_text\": \"03.05.2024    Salg      Frontline                       AS                     1E-05   2300    621135,2\"}]}"
+}

@@ -1,0 +1,124 @@
+{
+  "block_id": "261b847c9f54a930",
+  "person": "Lysbakken, Audun (SV, Hordaland)",
+  "section": "§3",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 92.4,
+  "usage": {
+    "prompt_tokens": 1990,
+    "completion_tokens": 3270,
+    "total_tokens": 5260,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2523,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-01T10:36:18+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": "Bokanmelder",
+      "body": null,
+      "organisation": "Bokmagasinet til Klassekampen",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Skrevet bokanmeldelser for Bokmagasinet til Klassekampen, honorar."
+    },
+    {
+      "role": "Bokanmelder",
+      "body": null,
+      "organisation": "Bergens Tidende",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Et tilsvarende oppdrag for Bergens Tidende."
+    },
+    {
+      "role": "Forfatter",
+      "body": null,
+      "organisation": "Aschehoug forlag",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2024-10-17",
+      "end": null,
+      "on_leave": false,
+      "source_text": "Inntekter fra salg av boken \"\"\"\"I alle dager\"\"\"\", utgitt på Aschehoug forlag 17.10.2024. Overstiger 50 000 kroner. Også honorar for innlesing av lydbok."
+    },
+    {
+      "role": "Foredragsholder",
+      "body": null,
+      "organisation": "Teateret i Kristiansand",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "I forbindelse med boken har Teateret i Kristiansand, Litteraturhuset i Trondheim og Litteraturhuset i Bergen dekket utgifter i forbindelse med reise til arrangementer på disse stedene."
+    },
+    {
+      "role": "Foredragsholder",
+      "body": null,
+      "organisation": "Litteraturhuset i Trondheim",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "I forbindelse med boken har Teateret i Kristiansand, Litteraturhuset i Trondheim og Litteraturhuset i Bergen dekket utgifter i forbindelse med reise til arrangementer på disse stedene."
+    },
+    {
+      "role": "Foredragsholder",
+      "body": null,
+      "organisation": "Litteraturhuset i Bergen",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "I forbindelse med boken har Teateret i Kristiansand, Litteraturhuset i Trondheim og Litteraturhuset i Bergen dekket utgifter i forbindelse med reise til arrangementer på disse stedene."
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": \"Bokanmelder\", \"body\": null, \"organisation\": \"Bokmagasinet til Klassekampen\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Skrevet bokanmeldelser for Bokmagasinet til Klassekampen, honorar.\"}, {\"role\": \"Bokanmelder\", \"body\": null, \"organisation\": \"Bergens Tidende\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Et tilsvarende oppdrag for Bergens Tidende.\"}, {\"role\": \"Forfatter\", \"body\": null, \"organisation\": \"Aschehoug forlag\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2024-10-17\", \"end\": null, \"on_leave\": false, \"source_text\": \"Inntekter fra salg av boken \\\"\\\"\\\"\\\"I alle dager\\\"\\\"\\\"\\\", utgitt på Aschehoug forlag 17.10.2024. Overstiger 50 000 kroner. Også honorar for innlesing av lydbok.\"}, {\"role\": \"Foredragsholder\", \"body\": null, \"organisation\": \"Teateret i Kristiansand\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"I forbindelse med boken har Teateret i Kristiansand, Litteraturhuset i Trondheim og Litteraturhuset i Bergen dekket utgifter i forbindelse med reise til arrangementer på disse stedene.\"}, {\"role\": \"Foredragsholder\", \"body\": null, \"organisation\": \"Litteraturhuset i Trondheim\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"I forbindelse med boken har Teateret i Kristiansand, Litteraturhuset i Trondheim og Litteraturhuset i Bergen dekket utgifter i forbindelse med reise til arrangementer på disse stedene.\"}, {\"role\": \"Foredragsholder\", \"body\": null, \"organisation\": \"Litteraturhuset i Bergen\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"I forbindelse med boken har Teateret i Kristiansand, Litteraturhuset i Trondheim og Litteraturhuset i Bergen dekket utgifter i forbindelse med reise til arrangementer på disse stedene.\"}]}"
+}

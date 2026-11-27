@@ -1,0 +1,54 @@
+{
+  "block_id": "e6373a0e9c537c39",
+  "person": "Kristensen, Turid (H, Akershus)",
+  "section": "§5",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 21.5,
+  "usage": {
+    "prompt_tokens": 1891,
+    "completion_tokens": 1118,
+    "total_tokens": 3009,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 947,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-01T09:58:13+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": "program- og ph.d.-konsulent",
+      "body": null,
+      "organisation": "Institutt for musikkvitenskap, Universitetet i Oslo",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2021-10-01",
+      "end": "2025-09-30",
+      "on_leave": true,
+      "source_text": "Ulønnet permisjon fra stilling som program- og ph.d.-konsulent ved Institutt for musikkvitenskap, Universitetet i Oslo, i perioden 01.10.21-30.09.25"
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": \"program- og ph.d.-konsulent\", \"body\": null, \"organisation\": \"Institutt for musikkvitenskap, Universitetet i Oslo\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2021-10-01\", \"end\": \"2025-09-30\", \"on_leave\": true, \"source_text\": \"Ulønnet permisjon fra stilling som program- og ph.d.-konsulent ved Institutt for musikkvitenskap, Universitetet i Oslo, i perioden 01.10.21-30.09.25\"}]}"
+}

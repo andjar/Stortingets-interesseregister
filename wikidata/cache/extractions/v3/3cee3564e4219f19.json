@@ -1,0 +1,54 @@
+{
+  "block_id": "3cee3564e4219f19",
+  "person": "Schou, Ingjerd Schie (H, Østfold)",
+  "section": "§5",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 99.9,
+  "usage": {
+    "prompt_tokens": 1860,
+    "completion_tokens": 2796,
+    "total_tokens": 4656,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2687,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-01T11:44:23+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Helse Sør Øst",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": "2025-10",
+      "on_leave": true,
+      "source_text": "Permisjon ulønnet, til oktober 2025, fra Helse Sør Øst"
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": null, \"body\": null, \"organisation\": \"Helse Sør Øst\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": \"2025-10\", \"on_leave\": true, \"source_text\": \"Permisjon ulønnet, til oktober 2025, fra Helse Sør Øst\"}]}"
+}

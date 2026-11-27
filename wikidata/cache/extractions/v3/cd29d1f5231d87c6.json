@@ -1,0 +1,82 @@
+{
+  "block_id": "cd29d1f5231d87c6",
+  "person": "Aasrud, Rigmor (A, Oppland)",
+  "section": "§2",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 42,
+  "usage": {
+    "prompt_tokens": 1932,
+    "completion_tokens": 2807,
+    "total_tokens": 4739,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2440,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-02T00:15:31+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": "Styremedlem",
+      "body": "styret",
+      "organisation": "Sameiet Sandødegården",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2016-02-01",
+      "end": null,
+      "on_leave": false,
+      "source_text": "01.02.2016 - Styremedlem Sameiet Sandødegården (bosted) - (godtgjørelse)"
+    },
+    {
+      "role": "Parlamentarisk leder",
+      "body": null,
+      "organisation": null,
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Parlamentarisk leder (godtgjørelse)"
+    },
+    {
+      "role": "Kommunestyremedlem",
+      "body": "kommunestyret",
+      "organisation": "Gran kommune",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2023-10-17",
+      "end": "2024-11-01",
+      "on_leave": true,
+      "source_text": "17.10.2023 Kommunestyremedlem i Gran kommune. (godtgjørelse). Permisjon fra 1. november 2024."
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": \"Styremedlem\", \"body\": \"styret\", \"organisation\": \"Sameiet Sandødegården\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2016-02-01\", \"end\": null, \"on_leave\": false, \"source_text\": \"01.02.2016 - Styremedlem Sameiet Sandødegården (bosted) - (godtgjørelse)\"}, {\"role\": \"Parlamentarisk leder\", \"body\": null, \"organisation\": null, \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Parlamentarisk leder (godtgjørelse)\"}, {\"role\": \"Kommunestyremedlem\", \"body\": \"kommunestyret\", \"organisation\": \"Gran kommune\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2023-10-17\", \"end\": \"2024-11-01\", \"on_leave\": true, \"source_text\": \"17.10.2023 Kommunestyremedlem i Gran kommune. (godtgjørelse). Permisjon fra 1. november 2024.\"}]}"
+}

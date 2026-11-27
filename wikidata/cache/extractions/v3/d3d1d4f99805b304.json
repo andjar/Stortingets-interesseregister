@@ -1,0 +1,96 @@
+{
+  "block_id": "d3d1d4f99805b304",
+  "person": "Støre, Jonas Gahr (A, Oslo)",
+  "section": "§2",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 20.7,
+  "usage": {
+    "prompt_tokens": 1881,
+    "completion_tokens": 1327,
+    "total_tokens": 3208,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 966,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-01T00:34:18+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": "Leder",
+      "body": null,
+      "organisation": "Arbeiderpartiet",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Leder i Arbeiderpartiet"
+    },
+    {
+      "role": "Styreleder",
+      "body": null,
+      "organisation": "Femstø AS",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Styreleder i Femstø AS (ulønnet)"
+    },
+    {
+      "role": "Medlem",
+      "body": "Samarbeidskomiteen",
+      "organisation": "LO-AP",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Medlem av Samarbeidskomiteen LO-AP (ulønnet)"
+    },
+    {
+      "role": "Leder",
+      "body": null,
+      "organisation": "SAMAK",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Leder SAMAK (ulønnet)"
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": \"Leder\", \"body\": null, \"organisation\": \"Arbeiderpartiet\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Leder i Arbeiderpartiet\"}, {\"role\": \"Styreleder\", \"body\": null, \"organisation\": \"Femstø AS\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Styreleder i Femstø AS (ulønnet)\"}, {\"role\": \"Medlem\", \"body\": \"Samarbeidskomiteen\", \"organisation\": \"LO-AP\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Medlem av Samarbeidskomiteen LO-AP (ulønnet)\"}, {\"role\": \"Leder\", \"body\": null, \"organisation\": \"SAMAK\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Leder SAMAK (ulønnet)\"}]}"
+}

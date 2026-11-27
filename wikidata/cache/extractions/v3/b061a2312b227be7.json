@@ -1,0 +1,110 @@
+{
+  "block_id": "b061a2312b227be7",
+  "person": "Gram, Bjørn Arild (Sp, Nord-Trøndelag)",
+  "section": "§9",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 43.4,
+  "usage": {
+    "prompt_tokens": 1906,
+    "completion_tokens": 3036,
+    "total_tokens": 4942,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2503,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-01T01:56:04+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": null,
+      "body": null,
+      "organisation": "AS Nord-Trøndelag",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 24,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "24 aksjer i AS Nord-Trøndelag"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "AS Bøndernes Hus",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 3,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "3 aksjer i AS Bøndernes Hus"
+    },
+    {
+      "role": "Medlem/Andelseier",
+      "body": null,
+      "organisation": "Felleskjøpet",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Medlem/Andelseier i Felleskjøpet, Allskog, og Steinkjer kornsilo i forbindelse med gårdsdrifta (ulønnet)."
+    },
+    {
+      "role": "Medlem/Andelseier",
+      "body": null,
+      "organisation": "Allskog",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Medlem/Andelseier i Felleskjøpet, Allskog, og Steinkjer kornsilo i forbindelse med gårdsdrifta (ulønnet)."
+    },
+    {
+      "role": "Medlem/Andelseier",
+      "body": null,
+      "organisation": "Steinkjer kornsilo",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Medlem/Andelseier i Felleskjøpet, Allskog, og Steinkjer kornsilo i forbindelse med gårdsdrifta (ulønnet)."
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": null, \"body\": null, \"organisation\": \"AS Nord-Trøndelag\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 24, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"24 aksjer i AS Nord-Trøndelag\"}, {\"role\": null, \"body\": null, \"organisation\": \"AS Bøndernes Hus\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 3, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"3 aksjer i AS Bøndernes Hus\"}, {\"role\": \"Medlem/Andelseier\", \"body\": null, \"organisation\": \"Felleskjøpet\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Medlem/Andelseier i Felleskjøpet, Allskog, og Steinkjer kornsilo i forbindelse med gårdsdrifta (ulønnet).\"}, {\"role\": \"Medlem/Andelseier\", \"body\": null, \"organisation\": \"Allskog\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Medlem/Andelseier i Felleskjøpet, Allskog, og Steinkjer kornsilo i forbindelse med gårdsdrifta (ulønnet).\"}, {\"role\": \"Medlem/Andelseier\", \"body\": null, \"organisation\": \"Steinkjer kornsilo\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Medlem/Andelseier i Felleskjøpet, Allskog, og Steinkjer kornsilo i forbindelse med gårdsdrifta (ulønnet).\"}]}"
+}

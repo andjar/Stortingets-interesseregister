@@ -1,0 +1,82 @@
+{
+  "block_id": "89cfe563c5dda5b2",
+  "person": "Myrli, Sverre (A, Akershus)",
+  "section": "§2",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 22,
+  "usage": {
+    "prompt_tokens": 1939,
+    "completion_tokens": 1169,
+    "total_tokens": 3108,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 807,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-02T01:57:30+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": "Styremedlem",
+      "body": "styret",
+      "organisation": "Pensjonskassen for fylkene Akershus, Buskerud og Østfold",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Styremedlem i Pensjonskassen for fylkene Akershus, Buskerud og Østfold (fast årlig godtgjørelse og godtgjørelse pr møte samt ett gratis avisabonnement)."
+    },
+    {
+      "role": "Styreleder",
+      "body": "styret",
+      "organisation": "Den norsk-tyske Willy Brandt-stiftelsen",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Styreleder i Den norsk-tyske Willy Brandt-stiftelsen (ingen godtgjørelse)."
+    },
+    {
+      "role": "Medlem",
+      "body": "kommunestyret",
+      "organisation": "Lillestrøm kommune",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Medlem av Lillestrøm kommunestyre (godtgjørelse pr møte)."
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": \"Styremedlem\", \"body\": \"styret\", \"organisation\": \"Pensjonskassen for fylkene Akershus, Buskerud og Østfold\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Styremedlem i Pensjonskassen for fylkene Akershus, Buskerud og Østfold (fast årlig godtgjørelse og godtgjørelse pr møte samt ett gratis avisabonnement).\"}, {\"role\": \"Styreleder\", \"body\": \"styret\", \"organisation\": \"Den norsk-tyske Willy Brandt-stiftelsen\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Styreleder i Den norsk-tyske Willy Brandt-stiftelsen (ingen godtgjørelse).\"}, {\"role\": \"Medlem\", \"body\": \"kommunestyret\", \"organisation\": \"Lillestrøm kommune\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Medlem av Lillestrøm kommunestyre (godtgjørelse pr møte).\"}]}"
+}

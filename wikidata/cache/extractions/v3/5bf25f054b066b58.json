@@ -1,0 +1,96 @@
+{
+  "block_id": "5bf25f054b066b58",
+  "person": "Øvstegård, Freddy André (SV, Østfold)",
+  "section": "§2",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 67.7,
+  "usage": {
+    "prompt_tokens": 1907,
+    "completion_tokens": 2119,
+    "total_tokens": 4026,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1726,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-01T13:20:58+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": "Medlem",
+      "body": "kontrollutvalget",
+      "organisation": "Foreningen Norden",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Medlem i kontrollutvalget, Foreningen Norden. Ikke honorert."
+    },
+    {
+      "role": "Styremedlem",
+      "body": null,
+      "organisation": "Manifest tankesmie",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Styremedlem i Manifest tankesmie, ikke honorert."
+    },
+    {
+      "role": "Styremedlem",
+      "body": null,
+      "organisation": "Scenekunstbruket",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Styremedlem i Scenekunstbruket, honorert."
+    },
+    {
+      "role": "Vara",
+      "body": "styret",
+      "organisation": "eget borettslag",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "(Ikke møtende) vara i styret i eget borettslag, ikke honorert."
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": \"Medlem\", \"body\": \"kontrollutvalget\", \"organisation\": \"Foreningen Norden\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Medlem i kontrollutvalget, Foreningen Norden. Ikke honorert.\"}, {\"role\": \"Styremedlem\", \"body\": null, \"organisation\": \"Manifest tankesmie\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Styremedlem i Manifest tankesmie, ikke honorert.\"}, {\"role\": \"Styremedlem\", \"body\": null, \"organisation\": \"Scenekunstbruket\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Styremedlem i Scenekunstbruket, honorert.\"}, {\"role\": \"Vara\", \"body\": \"styret\", \"organisation\": \"eget borettslag\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"(Ikke møtende) vara i styret i eget borettslag, ikke honorert.\"}]}"
+}

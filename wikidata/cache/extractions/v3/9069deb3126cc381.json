@@ -1,0 +1,152 @@
+{
+  "block_id": "9069deb3126cc381",
+  "person": "Gulati, Himanshu (FrP, Akershus)",
+  "section": "§2",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 41.8,
+  "usage": {
+    "prompt_tokens": 1980,
+    "completion_tokens": 2459,
+    "total_tokens": 4439,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1677,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-01T03:07:21+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": "Styreleder",
+      "body": null,
+      "organisation": "My Nordic Travel AS",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Styreleder i My Nordic Travel AS (ikke-lønnet verv)."
+    },
+    {
+      "role": "Styreleder",
+      "body": null,
+      "organisation": "Alternative Development Organisation",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Styreleder i Alternative Development Organisation (ikke-lønnet verv)."
+    },
+    {
+      "role": "Styremedlem",
+      "body": null,
+      "organisation": "stiftelsen India Center",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Styremedlem i stiftelsen India Center (ikke-lønnet verv)."
+    },
+    {
+      "role": "Nestleder",
+      "body": null,
+      "organisation": "World Foundation for Peace and Sustainibility",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Nestleder i World Foundation for Peace and Sustainibility (ikke-lønnet verv)"
+    },
+    {
+      "role": "Medinitativtaker/cofounder",
+      "body": null,
+      "organisation": "Pharmint",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Medinitativtaker/cofounder i Pharmint (ikke-lønnet verv)"
+    },
+    {
+      "role": "Advisory board member",
+      "body": null,
+      "organisation": "WERT-international",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Advisory board member of WERT-international (ikke-lønnet verv)"
+    },
+    {
+      "role": "Styremedlem",
+      "body": null,
+      "organisation": "The Northern Lights AS",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Styremedlem i The Northern Lights AS (ikke-lønnet verv)"
+    },
+    {
+      "role": "Styremedlem",
+      "body": null,
+      "organisation": "norsk-kurdisk handelskammer",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Styremedlem i norsk-kurdisk handelskammer (ikke-lønnet verv)"
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": \"Styreleder\", \"body\": null, \"organisation\": \"My Nordic Travel AS\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Styreleder i My Nordic Travel AS (ikke-lønnet verv).\"}, {\"role\": \"Styreleder\", \"body\": null, \"organisation\": \"Alternative Development Organisation\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Styreleder i Alternative Development Organisation (ikke-lønnet verv).\"}, {\"role\": \"Styremedlem\", \"body\": null, \"organisation\": \"stiftelsen India Center\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Styremedlem i stiftelsen India Center (ikke-lønnet verv).\"}, {\"role\": \"Nestleder\", \"body\": null, \"organisation\": \"World Foundation for Peace and Sustainibility\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Nestleder i World Foundation for Peace and Sustainibility (ikke-lønnet verv)\"}, {\"role\": \"Medinitativtaker/cofounder\", \"body\": null, \"organisation\": \"Pharmint\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Medinitativtaker/cofounder i Pharmint (ikke-lønnet verv)\"}, {\"role\": \"Advisory board member\", \"body\": null, \"organisation\": \"WERT-international\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Advisory board member of WERT-international (ikke-lønnet verv)\"}, {\"role\": \"Styremedlem\", \"body\": null, \"organisation\": \"The Northern Lights AS\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Styremedlem i The Northern Lights AS (ikke-lønnet verv)\"}, {\"role\": \"Styremedlem\", \"body\": null, \"organisation\": \"norsk-kurdisk handelskammer\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Styremedlem i norsk-kurdisk handelskammer (ikke-lønnet verv)\"}]}"
+}

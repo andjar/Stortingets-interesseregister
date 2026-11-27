@@ -1,0 +1,82 @@
+{
+  "block_id": "b2af314a2d3f07f4",
+  "person": "Iversen, Geir Adelsten (Sp, Finnmark)",
+  "section": "§2",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 70.4,
+  "usage": {
+    "prompt_tokens": 1893,
+    "completion_tokens": 2163,
+    "total_tokens": 4056,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1866,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-02T12:02:03+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": "Leder",
+      "body": null,
+      "organisation": "Sørøy Havfiskeklubb",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Leder Sørøy Havfiskeklubb ikke lønnet"
+    },
+    {
+      "role": "Styremedlem",
+      "body": null,
+      "organisation": "Vefik",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Styremedlem Vefik ikke lønnet. Godtgjørelse."
+    },
+    {
+      "role": "Kommunestyrerepresentant",
+      "body": null,
+      "organisation": "Hasvik kommune",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Kommunestyrerepresentant i Hasvik kommune. Godtgjørelse."
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": \"Leder\", \"body\": null, \"organisation\": \"Sørøy Havfiskeklubb\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Leder Sørøy Havfiskeklubb ikke lønnet\"}, {\"role\": \"Styremedlem\", \"body\": null, \"organisation\": \"Vefik\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Styremedlem Vefik ikke lønnet. Godtgjørelse.\"}, {\"role\": \"Kommunestyrerepresentant\", \"body\": null, \"organisation\": \"Hasvik kommune\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Kommunestyrerepresentant i Hasvik kommune. Godtgjørelse.\"}]}"
+}

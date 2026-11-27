@@ -1,0 +1,54 @@
+{
+  "block_id": "15d950c0f6357f71",
+  "person": "Stoltenberg, Jens (A)",
+  "section": "§2",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 29.9,
+  "usage": {
+    "prompt_tokens": 1857,
+    "completion_tokens": 1064,
+    "total_tokens": 2921,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 940,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-01T03:04:45+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": "Medlem",
+      "body": null,
+      "organisation": "Sikkerhetskonferansen i Münchens Foundation Council",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2025-11",
+      "end": null,
+      "on_leave": false,
+      "source_text": "Medlem av Sikkerhetskonferansen i Münchens Foundation Council. Oppstart november 2025."
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": \"Medlem\", \"body\": null, \"organisation\": \"Sikkerhetskonferansen i Münchens Foundation Council\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2025-11\", \"end\": null, \"on_leave\": false, \"source_text\": \"Medlem av Sikkerhetskonferansen i Münchens Foundation Council. Oppstart november 2025.\"}]}"
+}

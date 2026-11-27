@@ -1,0 +1,124 @@
+{
+  "block_id": "2ae61e4045458c6a",
+  "person": "Kollstrand, Amalie (H, Aust-Agder)",
+  "section": "§9",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 24.1,
+  "usage": {
+    "prompt_tokens": 1914,
+    "completion_tokens": 1440,
+    "total_tokens": 3354,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 903,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-11-30T22:05:07+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Fynboer AS",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": 50,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Fynboer AS (50 %)"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Norse Atlantic ASA",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Norse Atlantic ASA (mindre enn 1 %)"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Agdir Drift AS",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Agdir Drift AS (mindre enn 1 %)"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Wilhelm Wilhelmsen Holding ASA",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Wilhelm Wilhelmsen Holding ASA (mindre enn 1 %)"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Norske Skog ASA",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Norske Skog ASA (mindre enn 1 %)"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Arendals Fossekompani",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Arendals Fossekompani (mindre enn 1 %)"
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": null, \"body\": null, \"organisation\": \"Fynboer AS\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": 50, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Fynboer AS (50 %)\"}, {\"role\": null, \"body\": null, \"organisation\": \"Norse Atlantic ASA\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Norse Atlantic ASA (mindre enn 1 %)\"}, {\"role\": null, \"body\": null, \"organisation\": \"Agdir Drift AS\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Agdir Drift AS (mindre enn 1 %)\"}, {\"role\": null, \"body\": null, \"organisation\": \"Wilhelm Wilhelmsen Holding ASA\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Wilhelm Wilhelmsen Holding ASA (mindre enn 1 %)\"}, {\"role\": null, \"body\": null, \"organisation\": \"Norske Skog ASA\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Norske Skog ASA (mindre enn 1 %)\"}, {\"role\": null, \"body\": null, \"organisation\": \"Arendals Fossekompani\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Arendals Fossekompani (mindre enn 1 %)\"}]}"
+}

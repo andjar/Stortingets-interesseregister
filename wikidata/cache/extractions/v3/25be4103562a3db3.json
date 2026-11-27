@@ -1,0 +1,96 @@
+{
+  "block_id": "25be4103562a3db3",
+  "person": "Lied, Per Ivar (Sp, Møre og Romsdal)",
+  "section": "§2",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 35.4,
+  "usage": {
+    "prompt_tokens": 1929,
+    "completion_tokens": 1719,
+    "total_tokens": 3648,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1294,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-01T10:22:46+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": "Medlem",
+      "body": "formannskap og kommunestyre",
+      "organisation": "Ørsta kommune",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Medlem formannskap og kommunestyre, Ørsta kommune (godtgjørelse per møte)."
+    },
+    {
+      "role": "Medlem",
+      "body": "fylkestinget",
+      "organisation": "Møre og Romsdal",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Medlem fylkestinget Møre og Romsdal (44 pst. stilling - godtgjørelse)."
+    },
+    {
+      "role": "Styremedlem",
+      "body": null,
+      "organisation": "Østa skisenter",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Styremedlem Østa skisenter (ikke godtgjørelse)."
+    },
+    {
+      "role": "Styremedlem",
+      "body": null,
+      "organisation": "Rovdefjordsambandet",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Styremedlem Rovdefjordsambandet (ikke godtgjørelse)."
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": \"Medlem\", \"body\": \"formannskap og kommunestyre\", \"organisation\": \"Ørsta kommune\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Medlem formannskap og kommunestyre, Ørsta kommune (godtgjørelse per møte).\"}, {\"role\": \"Medlem\", \"body\": \"fylkestinget\", \"organisation\": \"Møre og Romsdal\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Medlem fylkestinget Møre og Romsdal (44 pst. stilling - godtgjørelse).\"}, {\"role\": \"Styremedlem\", \"body\": null, \"organisation\": \"Østa skisenter\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Styremedlem Østa skisenter (ikke godtgjørelse).\"}, {\"role\": \"Styremedlem\", \"body\": null, \"organisation\": \"Rovdefjordsambandet\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Styremedlem Rovdefjordsambandet (ikke godtgjørelse).\"}]}"
+}

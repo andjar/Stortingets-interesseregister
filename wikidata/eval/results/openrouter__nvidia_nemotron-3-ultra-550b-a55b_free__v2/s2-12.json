@@ -1,0 +1,10 @@
+{
+  "id": "§2-12",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v2",
+  "response_format": "json_schema",
+  "seconds": 17.2,
+  "served_by": "Nvidia",
+  "content": "{\"disclosures\": [{\"role\": \"Styreleder\", \"organisation\": \"Karl-Ove Bjørnstad Eiendom AS\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Styreleder, Karl-Ove Bjørnstad Eiendom AS. Ikke lønnet.\"}, {\"role\": \"Styremedlem\", \"organisation\": \"Sameiet Haldensgt. 2\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Styremedlem, Sameiet Haldensgt. 2. Ikke lønnet.\"}, {\"role\": \"Styremedlem\", \"organisation\": \"Sameiet Festningsgt. 15\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Styremedlem, Sameiet Festningsgt. 15. Ikke lønnet.\"}, {\"role\": \"Styremedlem\", \"organisation\": \"SMP Eiendom AS\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Styremedlem, SMP Eiendom AS. Ikke lønnet.\"}]}"
+}

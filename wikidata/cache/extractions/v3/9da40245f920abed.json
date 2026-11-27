@@ -1,0 +1,124 @@
+{
+  "block_id": "9da40245f920abed",
+  "person": "Sve, Frank Edvard (FrP, Møre og Romsdal)",
+  "section": "§2",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 29.5,
+  "usage": {
+    "prompt_tokens": 1942,
+    "completion_tokens": 1823,
+    "total_tokens": 3765,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1232,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-02T12:07:21+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": "Fylkestingsrepresentant",
+      "body": "Fylkestinget",
+      "organisation": "Møre og Romsdal",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Fylkestinget i Møre og Romsdal - betalt verv"
+    },
+    {
+      "role": "Medlem",
+      "body": "Kommunestyret",
+      "organisation": "Stranda kommune",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Kommunestyret i Stranda kommune -betalt verv"
+    },
+    {
+      "role": "Medlem",
+      "body": "Utvalg",
+      "organisation": "Møre og Romsdal Fylkeskommune",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Utvalg i Møre og Romsdal Fylkeskommune- betalt verv"
+    },
+    {
+      "role": "Nestleiar",
+      "body": null,
+      "organisation": "Stranda Hamnevesen",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Nestleiar i Stranda Hamnevesen - betalt verv"
+    },
+    {
+      "role": "Styremedlem",
+      "body": null,
+      "organisation": "Svorka energi",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Styremedlem i Svorka energi - betalt verv"
+    },
+    {
+      "role": "Styreleiar",
+      "body": null,
+      "organisation": "Åknes/Tafjord IKS",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Styreleiar i Åknes/Tafjord IKS - betalt verv"
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": \"Fylkestingsrepresentant\", \"body\": \"Fylkestinget\", \"organisation\": \"Møre og Romsdal\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Fylkestinget i Møre og Romsdal - betalt verv\"}, {\"role\": \"Medlem\", \"body\": \"Kommunestyret\", \"organisation\": \"Stranda kommune\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Kommunestyret i Stranda kommune -betalt verv\"}, {\"role\": \"Medlem\", \"body\": \"Utvalg\", \"organisation\": \"Møre og Romsdal Fylkeskommune\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Utvalg i Møre og Romsdal Fylkeskommune- betalt verv\"}, {\"role\": \"Nestleiar\", \"body\": null, \"organisation\": \"Stranda Hamnevesen\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Nestleiar i Stranda Hamnevesen - betalt verv\"}, {\"role\": \"Styremedlem\", \"body\": null, \"organisation\": \"Svorka energi\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Styremedlem i Svorka energi - betalt verv\"}, {\"role\": \"Styreleiar\", \"body\": null, \"organisation\": \"Åknes/Tafjord IKS\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Styreleiar i Åknes/Tafjord IKS - betalt verv\"}]}"
+}

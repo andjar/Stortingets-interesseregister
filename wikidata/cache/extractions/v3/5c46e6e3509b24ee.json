@@ -1,0 +1,96 @@
+{
+  "block_id": "5c46e6e3509b24ee",
+  "person": "Tybring-Gjedde, Christian (Uav, Oslo)",
+  "section": "§9",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 140.3,
+  "usage": {
+    "prompt_tokens": 1974,
+    "completion_tokens": 4542,
+    "total_tokens": 6516,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 4083,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-01T12:45:45+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Etrinell",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 2000,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Etrinell - antall 2000 - verdi 0,00 - utbytte 1500,00 (2022)"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "SnowCastle Games",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 130,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "SnowCastle Games - antall 130 - verdi 13 827, Utbytte 0,00"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Vestfjorden Vann og Avløp",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 1,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Vestfjorden Vann og Avløp - 1 aksje - verdi 11, 075,88"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Vestfjorden Vann og avløp 10 (B-aksjer)",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 10,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Vestfjorden Vann og avløp 10 (B-aksjer) - verdi 110 758, 76"
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": null, \"body\": null, \"organisation\": \"Etrinell\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 2000, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Etrinell - antall 2000 - verdi 0,00 - utbytte 1500,00 (2022)\"}, {\"role\": null, \"body\": null, \"organisation\": \"SnowCastle Games\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 130, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"SnowCastle Games - antall 130 - verdi 13 827, Utbytte 0,00\"}, {\"role\": null, \"body\": null, \"organisation\": \"Vestfjorden Vann og Avløp\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 1, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Vestfjorden Vann og Avløp - 1 aksje - verdi 11, 075,88\"}, {\"role\": null, \"body\": null, \"organisation\": \"Vestfjorden Vann og avløp 10 (B-aksjer)\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 10, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Vestfjorden Vann og avløp 10 (B-aksjer) - verdi 110 758, 76\"}]}"
+}

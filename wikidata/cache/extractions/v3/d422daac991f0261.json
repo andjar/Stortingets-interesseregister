@@ -1,0 +1,96 @@
+{
+  "block_id": "d422daac991f0261",
+  "person": "Kierulf, Henrik Gottfries (H, Sør-Trøndelag)",
+  "section": "§2",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 39.5,
+  "usage": {
+    "prompt_tokens": 1954,
+    "completion_tokens": 2276,
+    "total_tokens": 4230,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1825,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-01T06:34:35+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": "Styremedlem",
+      "body": null,
+      "organisation": "Vangslia Alpinklubb",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Styremedlem Vangslia Alpinklubb. Årlig godtgjørelse på 5000 kroner."
+    },
+    {
+      "role": "Styremedlem",
+      "body": null,
+      "organisation": "Vitensenteret i Trondheim",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Styremedlem Vitensenteret i Trondheim. Årlig godtgjørelse på 5000 kroner."
+    },
+    {
+      "role": "Medlem",
+      "body": "generalforsamling",
+      "organisation": "Sparebankstiftelsen SMN",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Medlem Sparebankstiftelsen SMN sin generalforsamling. Årlig godtgjørelse på 5000 kroner."
+    },
+    {
+      "role": "Styremedlem",
+      "body": null,
+      "organisation": "Ungt Entreprenørskap Trøndelag",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Styremedlem Ungt Entreprenørskap Trøndelag. Ingen godtgjørelse."
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": \"Styremedlem\", \"body\": null, \"organisation\": \"Vangslia Alpinklubb\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Styremedlem Vangslia Alpinklubb. Årlig godtgjørelse på 5000 kroner.\"}, {\"role\": \"Styremedlem\", \"body\": null, \"organisation\": \"Vitensenteret i Trondheim\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Styremedlem Vitensenteret i Trondheim. Årlig godtgjørelse på 5000 kroner.\"}, {\"role\": \"Medlem\", \"body\": \"generalforsamling\", \"organisation\": \"Sparebankstiftelsen SMN\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Medlem Sparebankstiftelsen SMN sin generalforsamling. Årlig godtgjørelse på 5000 kroner.\"}, {\"role\": \"Styremedlem\", \"body\": null, \"organisation\": \"Ungt Entreprenørskap Trøndelag\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Styremedlem Ungt Entreprenørskap Trøndelag. Ingen godtgjørelse.\"}]}"
+}

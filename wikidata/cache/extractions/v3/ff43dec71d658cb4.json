@@ -1,0 +1,110 @@
+{
+  "block_id": "ff43dec71d658cb4",
+  "person": "Farahmand, Mahmoud (H, Telemark)",
+  "section": "§2",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 75.3,
+  "usage": {
+    "prompt_tokens": 1942,
+    "completion_tokens": 3055,
+    "total_tokens": 4997,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2528,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-02T13:03:18+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": "Bystyremedlem",
+      "body": "bystyret",
+      "organisation": "Porsgrunn kommune",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": true,
+      "source_text": "Bystyremedlem i Porsgrunn kommune (fritak)"
+    },
+    {
+      "role": "Fylkestingsmedlem",
+      "body": null,
+      "organisation": "Vestfold Telemark fylkesting",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Fylkestingsmedlem i Vestfold Telemark fylkesting"
+    },
+    {
+      "role": "Utvalgsmedlem",
+      "body": "hovedutvalg for kultur, folkehelse, tannhelse og idrett",
+      "organisation": null,
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": true,
+      "source_text": "Utvalgsmedlem i hovedutvalg for kultur, folkehelse, tannhelse og idrett (fritak)"
+    },
+    {
+      "role": "Styremedlem",
+      "body": null,
+      "organisation": "Teater Ibsen",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": true,
+      "source_text": "Styremedlem Teater Ibsen (fritak)"
+    },
+    {
+      "role": "Varamedlem",
+      "body": null,
+      "organisation": "Mekonomen Rabbenkroken",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Varamedlem til Mekonomen Rabbenkroken (ulønnet)"
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": \"Bystyremedlem\", \"body\": \"bystyret\", \"organisation\": \"Porsgrunn kommune\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": true, \"source_text\": \"Bystyremedlem i Porsgrunn kommune (fritak)\"}, {\"role\": \"Fylkestingsmedlem\", \"body\": null, \"organisation\": \"Vestfold Telemark fylkesting\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Fylkestingsmedlem i Vestfold Telemark fylkesting\"}, {\"role\": \"Utvalgsmedlem\", \"body\": \"hovedutvalg for kultur, folkehelse, tannhelse og idrett\", \"organisation\": null, \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": true, \"source_text\": \"Utvalgsmedlem i hovedutvalg for kultur, folkehelse, tannhelse og idrett (fritak)\"}, {\"role\": \"Styremedlem\", \"body\": null, \"organisation\": \"Teater Ibsen\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": true, \"source_text\": \"Styremedlem Teater Ibsen (fritak)\"}, {\"role\": \"Varamedlem\", \"body\": null, \"organisation\": \"Mekonomen Rabbenkroken\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Varamedlem til Mekonomen Rabbenkroken (ulønnet)\"}]}"
+}

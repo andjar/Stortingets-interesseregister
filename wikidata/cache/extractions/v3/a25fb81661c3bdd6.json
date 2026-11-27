@@ -1,0 +1,96 @@
+{
+  "block_id": "a25fb81661c3bdd6",
+  "person": "Kristiansen, Jørgen H. (KrF, Aust-Agder)",
+  "section": "§9",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 56.3,
+  "usage": {
+    "prompt_tokens": 2021,
+    "completion_tokens": 2751,
+    "total_tokens": 4772,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2275,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-01T05:31:36+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": null,
+      "body": null,
+      "organisation": "NRC Group ASA",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 1200,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Ticker Oslo Børs: NRC. Selskapsnavn: NRC Group ASA. Antall\naksjer 1200"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "SpareBank1 Sør Norge AS",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 1603,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Ticker Oslo Børs: SB1NO. Selskapsnavn: SpareBank1 Sør Norge AS.\nAntall aksjer 1603"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Sparebanken Norge",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 133,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Ticker Oslo Børs: SBNOR. Selskapsnavn: Sparebanken Norge. Antall\naksjer 133"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Sparebank 1 Sør-Norge",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 59,
+      "share_percent": 1e-05,
+      "held_via": null,
+      "start": "2025-11-12",
+      "end": null,
+      "on_leave": false,
+      "source_text": "12.11.2025   Kjøp      Sparebank 1 Sør-Norge         ASA                   1E-05     59       10300"
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": null, \"body\": null, \"organisation\": \"NRC Group ASA\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 1200, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Ticker Oslo Børs: NRC. Selskapsnavn: NRC Group ASA. Antall\\naksjer 1200\"}, {\"role\": null, \"body\": null, \"organisation\": \"SpareBank1 Sør Norge AS\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 1603, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Ticker Oslo Børs: SB1NO. Selskapsnavn: SpareBank1 Sør Norge AS.\\nAntall aksjer 1603\"}, {\"role\": null, \"body\": null, \"organisation\": \"Sparebanken Norge\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 133, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Ticker Oslo Børs: SBNOR. Selskapsnavn: Sparebanken Norge. Antall\\naksjer 133\"}, {\"role\": null, \"body\": null, \"organisation\": \"Sparebank 1 Sør-Norge\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 59, \"share_percent\": 0.00001, \"held_via\": null, \"start\": \"2025-11-12\", \"end\": null, \"on_leave\": false, \"source_text\": \"12.11.2025   Kjøp      Sparebank 1 Sør-Norge         ASA                   1E-05     59       10300\"}]}"
+}

@@ -1,0 +1,110 @@
+{
+  "block_id": "50f85fdc5d69ce42",
+  "person": "Rafaelsen, Sigurd Kvammen (A, Finnmark)",
+  "section": "§2",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 41.9,
+  "usage": {
+    "prompt_tokens": 1964,
+    "completion_tokens": 2058,
+    "total_tokens": 4022,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1525,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-02T01:58:59+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": "Ordfører",
+      "body": null,
+      "organisation": "Lebesby Kommune",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Ordfører Lebesby Kommune. Lønnet"
+    },
+    {
+      "role": "Varamedlem",
+      "body": "styret",
+      "organisation": "Landssammenslutningen for vannkraftkommuner",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Varamedlem til styret i Landssammenslutningen for vannkraftkommuner. Honorar ved oppmøte."
+    },
+    {
+      "role": "Styremedlem",
+      "body": null,
+      "organisation": "LNVK(Landsammenslutningen for vindkraftkommuner)",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Styremedlem i LNVK(Landsammenslutningen for vindkraftkommuner). Ulønnet"
+    },
+    {
+      "role": "Styremedlem",
+      "body": null,
+      "organisation": "Finnmark Havfiske AS",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Styremedlem i Finnmark Havfiske AS. Godtgjørelse mottas ikke, gis til andre formål."
+    },
+    {
+      "role": "Styremedlem",
+      "body": null,
+      "organisation": "Fiskeribygg AS",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Styremedlem i Fiskeribygg AS. Ulønnet"
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": \"Ordfører\", \"body\": null, \"organisation\": \"Lebesby Kommune\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Ordfører Lebesby Kommune. Lønnet\"}, {\"role\": \"Varamedlem\", \"body\": \"styret\", \"organisation\": \"Landssammenslutningen for vannkraftkommuner\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Varamedlem til styret i Landssammenslutningen for vannkraftkommuner. Honorar ved oppmøte.\"}, {\"role\": \"Styremedlem\", \"body\": null, \"organisation\": \"LNVK(Landsammenslutningen for vindkraftkommuner)\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Styremedlem i LNVK(Landsammenslutningen for vindkraftkommuner). Ulønnet\"}, {\"role\": \"Styremedlem\", \"body\": null, \"organisation\": \"Finnmark Havfiske AS\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Styremedlem i Finnmark Havfiske AS. Godtgjørelse mottas ikke, gis til andre formål.\"}, {\"role\": \"Styremedlem\", \"body\": null, \"organisation\": \"Fiskeribygg AS\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Styremedlem i Fiskeribygg AS. Ulønnet\"}]}"
+}

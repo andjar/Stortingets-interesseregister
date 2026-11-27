@@ -1,0 +1,124 @@
+{
+  "block_id": "44a7487232d25666",
+  "person": "Micaelsen, Torgeir (A)",
+  "section": "§9",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 103.9,
+  "usage": {
+    "prompt_tokens": 2178,
+    "completion_tokens": 5798,
+    "total_tokens": 7976,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 4957,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-11-30T22:56:16+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Hageveien Invest AS",
+      "org_number": "920135560",
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": 100,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Hageveien Invest AS - org.nr. 920 135 560. Selskapet eies 100% av Torgeir Micaelsen."
+    },
+    {
+      "role": "Leder",
+      "body": "styret",
+      "organisation": "Hageveien Invest AS",
+      "org_number": "920135560",
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Micaelsen er også styrets leder."
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Nap Norway Invest 1 AS",
+      "org_number": "921222483",
+      "paid": "unknown",
+      "share_count": 18,
+      "share_percent": 2.38,
+      "held_via": "Hageveien Invest AS",
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Nap Norway Invest 1 AS - org.nr. 921 222 483. Antall aksjer: 18, som tilsvarer 2,38% av totalt antall aksjer i selskapet."
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Hotelonline AS",
+      "org_number": "889615702",
+      "paid": "unknown",
+      "share_count": 4388,
+      "share_percent": 0.034,
+      "held_via": "Hageveien Invest AS",
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Hotelonline AS - org.nr. 889 615 702. Antall aksjer: 4 388, som tilsvarer 0,034% av totalt antall aksjer i selskapet."
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Nyby AS",
+      "org_number": "916333994",
+      "paid": "unknown",
+      "share_count": 527,
+      "share_percent": 0.082,
+      "held_via": "Hageveien Invest AS",
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Nyby AS - org.nr. 916 333 994. Antall aksjer: 527, som tilsvarer 0,082% av totalt antall aksjer i selskapet."
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Cxs Growth AS",
+      "org_number": "917635293",
+      "paid": "unknown",
+      "share_count": 1159,
+      "share_percent": 3.929,
+      "held_via": "Hageveien Invest AS",
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Cxs Growth AS - org.nr. 917 635 293. Antall aksjer: 1 159, som tilsvarer 3,929% av totalt antall aksjer i selskapet."
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": null, \"body\": null, \"organisation\": \"Hageveien Invest AS\", \"org_number\": \"920135560\", \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": 100, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Hageveien Invest AS - org.nr. 920 135 560. Selskapet eies 100% av Torgeir Micaelsen.\"}, {\"role\": \"Leder\", \"body\": \"styret\", \"organisation\": \"Hageveien Invest AS\", \"org_number\": \"920135560\", \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Micaelsen er også styrets leder.\"}, {\"role\": null, \"body\": null, \"organisation\": \"Nap Norway Invest 1 AS\", \"org_number\": \"921222483\", \"paid\": \"unknown\", \"share_count\": 18, \"share_percent\": 2.38, \"held_via\": \"Hageveien Invest AS\", \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Nap Norway Invest 1 AS - org.nr. 921 222 483. Antall aksjer: 18, som tilsvarer 2,38% av totalt antall aksjer i selskapet.\"}, {\"role\": null, \"body\": null, \"organisation\": \"Hotelonline AS\", \"org_number\": \"889615702\", \"paid\": \"unknown\", \"share_count\": 4388, \"share_percent\": 0.034, \"held_via\": \"Hageveien Invest AS\", \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Hotelonline AS - org.nr. 889 615 702. Antall aksjer: 4 388, som tilsvarer 0,034% av totalt antall aksjer i selskapet.\"}, {\"role\": null, \"body\": null, \"organisation\": \"Nyby AS\", \"org_number\": \"916333994\", \"paid\": \"unknown\", \"share_count\": 527, \"share_percent\": 0.082, \"held_via\": \"Hageveien Invest AS\", \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Nyby AS - org.nr. 916 333 994. Antall aksjer: 527, som tilsvarer 0,082% av totalt antall aksjer i selskapet.\"}, {\"role\": null, \"body\": null, \"organisation\": \"Cxs Growth AS\", \"org_number\": \"917635293\", \"paid\": \"unknown\", \"share_count\": 1159, \"share_percent\": 3.929, \"held_via\": \"Hageveien Invest AS\", \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Cxs Growth AS - org.nr. 917 635 293. Antall aksjer: 1 159, som tilsvarer 3,929% av totalt antall aksjer i selskapet.\"}]}"
+}

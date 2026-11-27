@@ -1,0 +1,10 @@
+{
+  "id": "§9-25",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v2",
+  "response_format": "json_schema",
+  "seconds": 11.5,
+  "served_by": "Nvidia",
+  "content": "{\"disclosures\": [{\"role\": null, \"organisation\": \"Fjell-Ljom AS\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 2, \"share_percent\": 0.219, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Fjell-Ljom AS, 2 aksjer. Total eierandel:0,219 %\"}]}"
+}

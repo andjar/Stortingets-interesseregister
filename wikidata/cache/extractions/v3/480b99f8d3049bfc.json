@@ -1,0 +1,138 @@
+{
+  "block_id": "480b99f8d3049bfc",
+  "person": "Eidesen, Tor Inge (Sp, Rogaland)",
+  "section": "§2",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 80.7,
+  "usage": {
+    "prompt_tokens": 1978,
+    "completion_tokens": 4430,
+    "total_tokens": 6408,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 3526,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-02T07:41:40+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": "Bystyremedlem",
+      "body": "bystyret",
+      "organisation": "Haugesund kommune",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2019",
+      "end": "2023",
+      "on_leave": false,
+      "source_text": "Bystyremedlem, formannskapsmedlem, utvalgsleder og gruppeleder\nHaugesund kommune, alle verv gir rett til godtgjørelse"
+    },
+    {
+      "role": "Formannskapsmedlem",
+      "body": "formannskapet",
+      "organisation": "Haugesund kommune",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2019",
+      "end": "2023",
+      "on_leave": false,
+      "source_text": "Bystyremedlem, formannskapsmedlem, utvalgsleder og gruppeleder\nHaugesund kommune, alle verv gir rett til godtgjørelse"
+    },
+    {
+      "role": "Utvalgsleder",
+      "body": null,
+      "organisation": "Haugesund kommune",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2019",
+      "end": "2023",
+      "on_leave": false,
+      "source_text": "Bystyremedlem, formannskapsmedlem, utvalgsleder og gruppeleder\nHaugesund kommune, alle verv gir rett til godtgjørelse"
+    },
+    {
+      "role": "Gruppeleder",
+      "body": null,
+      "organisation": "Haugesund kommune",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2019",
+      "end": "2023",
+      "on_leave": false,
+      "source_text": "Bystyremedlem, formannskapsmedlem, utvalgsleder og gruppeleder\nHaugesund kommune, alle verv gir rett til godtgjørelse"
+    },
+    {
+      "role": "Leder",
+      "body": "interkommunalt Hjorteviltutvalg",
+      "organisation": null,
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2019",
+      "end": "2023",
+      "on_leave": false,
+      "source_text": "Leder av interkommunalt Hjorteviltutvalg, Godtgjørelse\nAlle verv følger bystyreperioden 2019-2023"
+    },
+    {
+      "role": "Varamedlem",
+      "body": "styret",
+      "organisation": "Rogaland Revisjon",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2019",
+      "end": "2023",
+      "on_leave": false,
+      "source_text": "Rogaland Revisjon, varamedlem til styret\nAlle verv følger bystyreperioden 2019-2023"
+    },
+    {
+      "role": "Fast møtende vararepresentant",
+      "body": null,
+      "organisation": null,
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2023-08-04",
+      "end": null,
+      "on_leave": false,
+      "source_text": "Fast møtende vararepresentant fra 4.8.2023, dersom gjenvalg til bystyre vil jeg søke permisjon fra kommunale verv."
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": \"Bystyremedlem\", \"body\": \"bystyret\", \"organisation\": \"Haugesund kommune\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2019\", \"end\": \"2023\", \"on_leave\": false, \"source_text\": \"Bystyremedlem, formannskapsmedlem, utvalgsleder og gruppeleder\\nHaugesund kommune, alle verv gir rett til godtgjørelse\"}, {\"role\": \"Formannskapsmedlem\", \"body\": \"formannskapet\", \"organisation\": \"Haugesund kommune\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2019\", \"end\": \"2023\", \"on_leave\": false, \"source_text\": \"Bystyremedlem, formannskapsmedlem, utvalgsleder og gruppeleder\\nHaugesund kommune, alle verv gir rett til godtgjørelse\"}, {\"role\": \"Utvalgsleder\", \"body\": null, \"organisation\": \"Haugesund kommune\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2019\", \"end\": \"2023\", \"on_leave\": false, \"source_text\": \"Bystyremedlem, formannskapsmedlem, utvalgsleder og gruppeleder\\nHaugesund kommune, alle verv gir rett til godtgjørelse\"}, {\"role\": \"Gruppeleder\", \"body\": null, \"organisation\": \"Haugesund kommune\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2019\", \"end\": \"2023\", \"on_leave\": false, \"source_text\": \"Bystyremedlem, formannskapsmedlem, utvalgsleder og gruppeleder\\nHaugesund kommune, alle verv gir rett til godtgjørelse\"}, {\"role\": \"Leder\", \"body\": \"interkommunalt Hjorteviltutvalg\", \"organisation\": null, \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2019\", \"end\": \"2023\", \"on_leave\": false, \"source_text\": \"Leder av interkommunalt Hjorteviltutvalg, Godtgjørelse\\nAlle verv følger bystyreperioden 2019-2023\"}, {\"role\": \"Varamedlem\", \"body\": \"styret\", \"organisation\": \"Rogaland Revisjon\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2019\", \"end\": \"2023\", \"on_leave\": false, \"source_text\": \"Rogaland Revisjon, varamedlem til styret\\nAlle verv følger bystyreperioden 2019-2023\"}, {\"role\": \"Fast møtende vararepresentant\", \"body\": null, \"organisation\": null, \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2023-08-04\", \"end\": null, \"on_leave\": false, \"source_text\": \"Fast møtende vararepresentant fra 4.8.2023, dersom gjenvalg til bystyre vil jeg søke permisjon fra kommunale verv.\"}]}"
+}

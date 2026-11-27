@@ -1,0 +1,110 @@
+{
+  "block_id": "9cbaeb4f73720161",
+  "person": "Eriksen, Even (A, Hedmark)",
+  "section": "§2",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 28.6,
+  "usage": {
+    "prompt_tokens": 2011,
+    "completion_tokens": 2103,
+    "total_tokens": 4114,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1527,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-02T00:32:05+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": "fylkestingsrepresentant",
+      "body": null,
+      "organisation": "Innlandet fylkeskommune",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": true,
+      "source_text": "Permisjon fra vervet som fylkestingsrepresentant og tilhørende verv i Innlandet fylkeskommune i den tid jeg fungerer som stortingsrepresentant. Mottar ikke godtgjørelse i denne perioden."
+    },
+    {
+      "role": "kommunestyrerepresentant",
+      "body": null,
+      "organisation": "Trysil kommune",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": true,
+      "source_text": "Permisjon fra vervet som kommunestyrerepresentant og tilhørende verv i Trysil kommune i den tid jeg fungerer som stortingsrepresentant. Mottar ikke godtgjørelse i denne perioden."
+    },
+    {
+      "role": "Nestleder",
+      "body": null,
+      "organisation": "Østby Idrettslag",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Nestleder, Østby Idrettslag. Ulønnet."
+    },
+    {
+      "role": "Sekretær",
+      "body": null,
+      "organisation": "Østby/Løradal Arbeiderlag",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Sekretær, Østby/Løradal Arbeiderlag. Ulønnet."
+    },
+    {
+      "role": "Rådsmedlem",
+      "body": null,
+      "organisation": "Likestillingssenteret på Hamar",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Rådsmedlem, Likestillingssenteret på Hamar. Ulønnet."
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": \"fylkestingsrepresentant\", \"body\": null, \"organisation\": \"Innlandet fylkeskommune\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": true, \"source_text\": \"Permisjon fra vervet som fylkestingsrepresentant og tilhørende verv i Innlandet fylkeskommune i den tid jeg fungerer som stortingsrepresentant. Mottar ikke godtgjørelse i denne perioden.\"}, {\"role\": \"kommunestyrerepresentant\", \"body\": null, \"organisation\": \"Trysil kommune\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": true, \"source_text\": \"Permisjon fra vervet som kommunestyrerepresentant og tilhørende verv i Trysil kommune i den tid jeg fungerer som stortingsrepresentant. Mottar ikke godtgjørelse i denne perioden.\"}, {\"role\": \"Nestleder\", \"body\": null, \"organisation\": \"Østby Idrettslag\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Nestleder, Østby Idrettslag. Ulønnet.\"}, {\"role\": \"Sekretær\", \"body\": null, \"organisation\": \"Østby/Løradal Arbeiderlag\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Sekretær, Østby/Løradal Arbeiderlag. Ulønnet.\"}, {\"role\": \"Rådsmedlem\", \"body\": null, \"organisation\": \"Likestillingssenteret på Hamar\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Rådsmedlem, Likestillingssenteret på Hamar. Ulønnet.\"}]}"
+}

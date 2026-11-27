@@ -1,0 +1,124 @@
+{
+  "block_id": "a1f5e2fc01f09dc8",
+  "person": "Sollie, Anita (H, Nordland)",
+  "section": "§2",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 103.9,
+  "usage": {
+    "prompt_tokens": 2059,
+    "completion_tokens": 7392,
+    "total_tokens": 9451,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 6584,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-01T00:23:27+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": "Varaordfører",
+      "body": null,
+      "organisation": "Rana kommune",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": true,
+      "source_text": "Varaordfører i Rana kommune på 7.ende året. 100% stilling (godtgjørelse). Har søkt om permisjon for perioden jeg skal være vara på Stortinget og skal ikke ha godtgjørelse fra kommunen i denne perioden (3.11-18.12.26)."
+    },
+    {
+      "role": "leder i Nordland",
+      "body": null,
+      "organisation": "KS",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": true,
+      "source_text": "KS leder i Nordland og i hovedstyret i KS. Årlig godtgjørelse. Har søkt om permisjon derfra i denne perioden (3.11-18.12.26)."
+    },
+    {
+      "role": "medlem",
+      "body": "hovedstyret",
+      "organisation": "KS",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": true,
+      "source_text": "KS leder i Nordland og i hovedstyret i KS. Årlig godtgjørelse. Har søkt om permisjon derfra i denne perioden (3.11-18.12.26)."
+    },
+    {
+      "role": "medlem",
+      "body": "landsstyre",
+      "organisation": "Landssamanslutninga av Vasskraftkommunar (LVK)",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Er nyvalgt inn i Landssamanslutninga av Vasskraftkommunar (LVK) sitt landsstyre og i AU. Er usikker på om det er lønnet eller ikke."
+    },
+    {
+      "role": "medlem",
+      "body": "AU",
+      "organisation": "Landssamanslutninga av Vasskraftkommunar (LVK)",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Er nyvalgt inn i Landssamanslutninga av Vasskraftkommunar (LVK) sitt landsstyre og i AU. Er usikker på om det er lønnet eller ikke."
+    },
+    {
+      "role": "fylkestingrepresentant",
+      "body": null,
+      "organisation": "Nordland",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": "2026-12",
+      "on_leave": false,
+      "source_text": "Er fylkestingrepresentant i Nordland (møtegodtgjørelse). Jeg har meldt forfall til det fylkestinget som er i denne perioden (desember 2026)."
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": \"Varaordfører\", \"body\": null, \"organisation\": \"Rana kommune\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": true, \"source_text\": \"Varaordfører i Rana kommune på 7.ende året. 100% stilling (godtgjørelse). Har søkt om permisjon for perioden jeg skal være vara på Stortinget og skal ikke ha godtgjørelse fra kommunen i denne perioden (3.11-18.12.26).\"}, {\"role\": \"leder i Nordland\", \"body\": null, \"organisation\": \"KS\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": true, \"source_text\": \"KS leder i Nordland og i hovedstyret i KS. Årlig godtgjørelse. Har søkt om permisjon derfra i denne perioden (3.11-18.12.26).\"}, {\"role\": \"medlem\", \"body\": \"hovedstyret\", \"organisation\": \"KS\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": true, \"source_text\": \"KS leder i Nordland og i hovedstyret i KS. Årlig godtgjørelse. Har søkt om permisjon derfra i denne perioden (3.11-18.12.26).\"}, {\"role\": \"medlem\", \"body\": \"landsstyre\", \"organisation\": \"Landssamanslutninga av Vasskraftkommunar (LVK)\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Er nyvalgt inn i Landssamanslutninga av Vasskraftkommunar (LVK) sitt landsstyre og i AU. Er usikker på om det er lønnet eller ikke.\"}, {\"role\": \"medlem\", \"body\": \"AU\", \"organisation\": \"Landssamanslutninga av Vasskraftkommunar (LVK)\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Er nyvalgt inn i Landssamanslutninga av Vasskraftkommunar (LVK) sitt landsstyre og i AU. Er usikker på om det er lønnet eller ikke.\"}, {\"role\": \"fylkestingrepresentant\", \"body\": null, \"organisation\": \"Nordland\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": \"2026-12\", \"on_leave\": false, \"source_text\": \"Er fylkestingrepresentant i Nordland (møtegodtgjørelse). Jeg har meldt forfall til det fylkestinget som er i denne perioden (desember 2026).\"}]}"
+}

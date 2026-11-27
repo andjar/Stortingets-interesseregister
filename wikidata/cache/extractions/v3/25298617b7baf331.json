@@ -1,0 +1,110 @@
+{
+  "block_id": "25298617b7baf331",
+  "person": "Aspaas, Kjell-Arve (A, Sør-Trøndelag)",
+  "section": "§2",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 40.1,
+  "usage": {
+    "prompt_tokens": 1939,
+    "completion_tokens": 1289,
+    "total_tokens": 3228,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 772,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-11-30T19:16:46+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": "Styreleder",
+      "body": null,
+      "organisation": "Fellesforbundet avd. 16 Midtnorsk Transportarbeiderforening",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Styreleder Fellesforbundet avd. 16 Midtnorsk Transportarbeiderforening (lønnet)."
+    },
+    {
+      "role": "Styremedlem",
+      "body": null,
+      "organisation": "Industriaksjonen",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Styremedlem Industriaksjonen ( ulønnet)."
+    },
+    {
+      "role": "Varamedlem",
+      "body": "styret",
+      "organisation": "LO Trondheim og omegn",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Varamedlem styret i LO Trondheim og omegn (ulønnet)."
+    },
+    {
+      "role": "Medlem",
+      "body": "regionråd",
+      "organisation": "LO Trøndelag",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Medlem i LO Trøndelag regionråd (ulønnet)."
+    },
+    {
+      "role": "Medlem",
+      "body": "representantskapet",
+      "organisation": "Fellesforbundet",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": "2027",
+      "on_leave": false,
+      "source_text": "Medlem i representantskapet i Fellesforbundet fram til 2027 (ulønnet)."
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": \"Styreleder\", \"body\": null, \"organisation\": \"Fellesforbundet avd. 16 Midtnorsk Transportarbeiderforening\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Styreleder Fellesforbundet avd. 16 Midtnorsk Transportarbeiderforening (lønnet).\"}, {\"role\": \"Styremedlem\", \"body\": null, \"organisation\": \"Industriaksjonen\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Styremedlem Industriaksjonen ( ulønnet).\"}, {\"role\": \"Varamedlem\", \"body\": \"styret\", \"organisation\": \"LO Trondheim og omegn\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Varamedlem styret i LO Trondheim og omegn (ulønnet).\"}, {\"role\": \"Medlem\", \"body\": \"regionråd\", \"organisation\": \"LO Trøndelag\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Medlem i LO Trøndelag regionråd (ulønnet).\"}, {\"role\": \"Medlem\", \"body\": \"representantskapet\", \"organisation\": \"Fellesforbundet\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": \"2027\", \"on_leave\": false, \"source_text\": \"Medlem i representantskapet i Fellesforbundet fram til 2027 (ulønnet).\"}]}"
+}

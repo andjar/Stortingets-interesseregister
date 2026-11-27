@@ -1,0 +1,10 @@
+{
+  "id": "§9-23",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "seconds": 41.6,
+  "served_by": "Nvidia",
+  "content": "{\"disclosures\": [{\"role\": null, \"body\": null, \"organisation\": \"International Consolidated Airlines Group SA\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 2200, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"International Consolidated Airlines Group SA. 2200 aksjer. Notert på børsen i London.\"}]}"
+}

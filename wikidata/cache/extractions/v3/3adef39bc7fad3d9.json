@@ -1,0 +1,152 @@
+{
+  "block_id": "3adef39bc7fad3d9",
+  "person": "Valderhaug, Harry (KrF, Møre og Romsdal)",
+  "section": "§2",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 56.8,
+  "usage": {
+    "prompt_tokens": 2134,
+    "completion_tokens": 3559,
+    "total_tokens": 5693,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2601,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-01T00:57:28+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": "Styremedlem",
+      "body": null,
+      "organisation": "Brisk AS",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "- Styremedlem Brisk AS (styrehonorar pr møte jeg deltar på)."
+    },
+    {
+      "role": "Styreleder",
+      "body": null,
+      "organisation": "Sunnmøre Begravelsebyrå AS",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "- Styreleder Sunnmøre Begravelsebyrå AS (ulønnet)."
+    },
+    {
+      "role": "Styreleder",
+      "body": null,
+      "organisation": "Valderhaug Holding AS",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "- Styreleder Valderhaug Holding AS (ulønnet)."
+    },
+    {
+      "role": "Styreleder",
+      "body": null,
+      "organisation": "Møre Forsikring AS",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "- Styreleder Møre Forsikring AS (ulønnet) (lønnet for arbeid fram til okt 2025)."
+    },
+    {
+      "role": "Styremedlem",
+      "body": null,
+      "organisation": "Magda Sævik Stiftelse",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "- Styremedlem Magda Sævik Stiftelse (ulønnet)."
+    },
+    {
+      "role": "Medlem",
+      "body": "Fylkestinget",
+      "organisation": "Møre og Romsdal fylkeskommune",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2025-10-15",
+      "end": null,
+      "on_leave": false,
+      "source_text": "- Medlem Fylkestinget KrF, Møre og Romsdal fylkeskommune - Godtgjørelse pr. møte og grunngodtgjørelse etter 15.oktober 2025 - datoen for fylkestingsvedtak om fritak for alle verv utenom medlem i fylkestinget."
+    },
+    {
+      "role": "Medlem",
+      "body": "kommunestyret",
+      "organisation": "Giske kommune",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2025-10-23",
+      "end": null,
+      "on_leave": false,
+      "source_text": "- Medlem i kommunestyret KrF, Giske kommune - Godtgjørelse pr. møte etter 23.oktober 2025 - datoen for k-styre sitt vedtak om fritak fra varaordførar-verv."
+    },
+    {
+      "role": "2. varamedlem",
+      "body": null,
+      "organisation": "Attvin AS",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2025-10",
+      "end": null,
+      "on_leave": false,
+      "source_text": "- 2. varamedlem Attvin AS - pr. okt 2025. Lønnet styrehonorar pr. styremøte jeg møter som vararepr."
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": \"Styremedlem\", \"body\": null, \"organisation\": \"Brisk AS\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"- Styremedlem Brisk AS (styrehonorar pr møte jeg deltar på).\"}, {\"role\": \"Styreleder\", \"body\": null, \"organisation\": \"Sunnmøre Begravelsebyrå AS\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"- Styreleder Sunnmøre Begravelsebyrå AS (ulønnet).\"}, {\"role\": \"Styreleder\", \"body\": null, \"organisation\": \"Valderhaug Holding AS\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"- Styreleder Valderhaug Holding AS (ulønnet).\"}, {\"role\": \"Styreleder\", \"body\": null, \"organisation\": \"Møre Forsikring AS\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"- Styreleder Møre Forsikring AS (ulønnet) (lønnet for arbeid fram til okt 2025).\"}, {\"role\": \"Styremedlem\", \"body\": null, \"organisation\": \"Magda Sævik Stiftelse\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"- Styremedlem Magda Sævik Stiftelse (ulønnet).\"}, {\"role\": \"Medlem\", \"body\": \"Fylkestinget\", \"organisation\": \"Møre og Romsdal fylkeskommune\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2025-10-15\", \"end\": null, \"on_leave\": false, \"source_text\": \"- Medlem Fylkestinget KrF, Møre og Romsdal fylkeskommune - Godtgjørelse pr. møte og grunngodtgjørelse etter 15.oktober 2025 - datoen for fylkestingsvedtak om fritak for alle verv utenom medlem i fylkestinget.\"}, {\"role\": \"Medlem\", \"body\": \"kommunestyret\", \"organisation\": \"Giske kommune\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2025-10-23\", \"end\": null, \"on_leave\": false, \"source_text\": \"- Medlem i kommunestyret KrF, Giske kommune - Godtgjørelse pr. møte etter 23.oktober 2025 - datoen for k-styre sitt vedtak om fritak fra varaordførar-verv.\"}, {\"role\": \"2. varamedlem\", \"body\": null, \"organisation\": \"Attvin AS\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2025-10\", \"end\": null, \"on_leave\": false, \"source_text\": \"- 2. varamedlem Attvin AS - pr. okt 2025. Lønnet styrehonorar pr. styremøte jeg møter som vararepr.\"}]}"
+}

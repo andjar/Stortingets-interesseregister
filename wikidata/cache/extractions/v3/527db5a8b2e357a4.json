@@ -1,0 +1,110 @@
+{
+  "block_id": "527db5a8b2e357a4",
+  "person": "Prestbakmo, Ivar B. (Sp, Troms)",
+  "section": "§2",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 104.3,
+  "usage": {
+    "prompt_tokens": 2031,
+    "completion_tokens": 4192,
+    "total_tokens": 6223,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 3584,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-01T11:16:12+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": "styreleder",
+      "body": null,
+      "organisation": "Astafjord Utvikling AS",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "- styreleder, Astafjord Utvikling AS, godtgjøring"
+    },
+    {
+      "role": "styremedlem",
+      "body": "Hovedstyret",
+      "organisation": "KS",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2021-10-19",
+      "end": null,
+      "on_leave": true,
+      "source_text": "- styremedlem Hovedstyret KS, godtgjøring. Søkt og fått innvilget permisjon uten godtgjøring 19 oktober 2021. Gjelder og underliggende selskaper."
+    },
+    {
+      "role": "styremedlem",
+      "body": null,
+      "organisation": "Tromsø Havn KF",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2021-10-25",
+      "end": null,
+      "on_leave": true,
+      "source_text": "- styremedlem Tromsø Havn KF, godtgjøring. Permisjon uten godtgjøring fra 25 oktober 2021. Gjelder og underliggende selskaper"
+    },
+    {
+      "role": "Fylkestingsrepresentant",
+      "body": null,
+      "organisation": "Troms og Finnmark fylkeskommune",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2019",
+      "end": "2023",
+      "on_leave": true,
+      "source_text": "- Fylkestingsrepresentant Troms og Finnmark fylkeskommune 2019-2023), permisjon uten godtgjøring."
+    },
+    {
+      "role": "Kommunestyrerepresentant",
+      "body": null,
+      "organisation": "Salangen kommune",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "- Kommunestyrerepresentant Salangen kommune, møtegodtgjøring"
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": \"styreleder\", \"body\": null, \"organisation\": \"Astafjord Utvikling AS\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"- styreleder, Astafjord Utvikling AS, godtgjøring\"}, {\"role\": \"styremedlem\", \"body\": \"Hovedstyret\", \"organisation\": \"KS\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2021-10-19\", \"end\": null, \"on_leave\": true, \"source_text\": \"- styremedlem Hovedstyret KS, godtgjøring. Søkt og fått innvilget permisjon uten godtgjøring 19 oktober 2021. Gjelder og underliggende selskaper.\"}, {\"role\": \"styremedlem\", \"body\": null, \"organisation\": \"Tromsø Havn KF\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2021-10-25\", \"end\": null, \"on_leave\": true, \"source_text\": \"- styremedlem Tromsø Havn KF, godtgjøring. Permisjon uten godtgjøring fra 25 oktober 2021. Gjelder og underliggende selskaper\"}, {\"role\": \"Fylkestingsrepresentant\", \"body\": null, \"organisation\": \"Troms og Finnmark fylkeskommune\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2019\", \"end\": \"2023\", \"on_leave\": true, \"source_text\": \"- Fylkestingsrepresentant Troms og Finnmark fylkeskommune 2019-2023), permisjon uten godtgjøring.\"}, {\"role\": \"Kommunestyrerepresentant\", \"body\": null, \"organisation\": \"Salangen kommune\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"- Kommunestyrerepresentant Salangen kommune, møtegodtgjøring\"}]}"
+}

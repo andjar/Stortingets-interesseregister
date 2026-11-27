@@ -1,0 +1,10 @@
+{
+  "id": "§3-22",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "seconds": 101.5,
+  "served_by": "Nvidia",
+  "content": "{\"disclosures\": [{\"role\": \"Bokutgivelse\", \"body\": null, \"organisation\": \"J.M. Stenersens forlag\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2021\", \"end\": null, \"on_leave\": false, \"source_text\": \"Bokutgivelse: \\\"22. juli - og alle dagene etterpå\\\" (2021), bok og lydbok. J.M. Stenersens forlag.\"}]}"
+}

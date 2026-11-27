@@ -1,0 +1,10 @@
+{
+  "id": "§2-04",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "seconds": 28,
+  "served_by": "Nvidia",
+  "content": "{\"disclosures\": [{\"role\": \"Medlem\", \"body\": \"kommunestyret\", \"organisation\": \"Moss kommune\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Medlem av kommunestyret, Moss kommune, møtegodtgjørelse.\"}, {\"role\": \"Medlem\", \"body\": \"hovedutvalg for helse og mestring\", \"organisation\": \"Moss kommune\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Medlem av hovedutvalg for helse og mestring, Moss kommune, møtegodtgjørelse.\"}, {\"role\": \"Varamedlem\", \"body\": \"formannskap\", \"organisation\": \"Moss kommune\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Varamedlem formannskap, Moss kommune, møtegodtgjørelse.\"}, {\"role\": \"Varamedlem\", \"body\": \"hovedutvalg for plan, bygg og teknisk\", \"organisation\": \"Moss kommune\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Varamedlem hovedutvalg for plan, bygg og teknisk, Moss kommune, møtegodtgjørelse.\"}, {\"role\": \"Plasstillitsvalgt\", \"body\": null, \"organisation\": \"Fagforbundet\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Plasstillitsvalgt for Fagforbundet, Kirkens bymisjon, Virksomhet Familieforum Øst, ikke godtgjørelse.\"}]}"
+}

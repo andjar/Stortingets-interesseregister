@@ -1,0 +1,152 @@
+{
+  "block_id": "d7a3627223d3226e",
+  "person": "Vestre, Jan Christian (A, Oslo)",
+  "section": "§9",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 63.4,
+  "usage": {
+    "prompt_tokens": 1921,
+    "completion_tokens": 4510,
+    "total_tokens": 6431,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 3796,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-01T01:17:52+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Vestre AS",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": 70,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Vestre AS Eierandel: 70 %."
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "The Plus AS (No)",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": 100,
+      "held_via": "Vestre AS",
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "The Plus AS (No)"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Vestre Produksjon AS (No)",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": 100,
+      "held_via": "Vestre AS",
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Vestre Produksjon AS (No)"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Vestre Sverige AB (Se)",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": 100,
+      "held_via": "Vestre AS",
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Vestre Sverige AB (Se)"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Vestre Production AB (Se)",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": 100,
+      "held_via": "Vestre AS",
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Vestre Production AB (Se)"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Vestre GMBH (De)",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": 100,
+      "held_via": "Vestre AS",
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Vestre GMBH (De)"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Vestre INC. (USA)",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": 100,
+      "held_via": "Vestre AS",
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Vestre INC. (USA)"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Vestre Ltd. (UK)",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": 100,
+      "held_via": "Vestre AS",
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Vestre Ltd. (UK)"
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": null, \"body\": null, \"organisation\": \"Vestre AS\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": 70, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Vestre AS Eierandel: 70 %.\"}, {\"role\": null, \"body\": null, \"organisation\": \"The Plus AS (No)\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": 100, \"held_via\": \"Vestre AS\", \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"The Plus AS (No)\"}, {\"role\": null, \"body\": null, \"organisation\": \"Vestre Produksjon AS (No)\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": 100, \"held_via\": \"Vestre AS\", \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Vestre Produksjon AS (No)\"}, {\"role\": null, \"body\": null, \"organisation\": \"Vestre Sverige AB (Se)\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": 100, \"held_via\": \"Vestre AS\", \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Vestre Sverige AB (Se)\"}, {\"role\": null, \"body\": null, \"organisation\": \"Vestre Production AB (Se)\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": 100, \"held_via\": \"Vestre AS\", \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Vestre Production AB (Se)\"}, {\"role\": null, \"body\": null, \"organisation\": \"Vestre GMBH (De)\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": 100, \"held_via\": \"Vestre AS\", \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Vestre GMBH (De)\"}, {\"role\": null, \"body\": null, \"organisation\": \"Vestre INC. (USA)\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": 100, \"held_via\": \"Vestre AS\", \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Vestre INC. (USA)\"}, {\"role\": null, \"body\": null, \"organisation\": \"Vestre Ltd. (UK)\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": 100, \"held_via\": \"Vestre AS\", \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Vestre Ltd. (UK)\"}]}"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "§4-14",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v2",
+  "response_format": "json_schema",
+  "seconds": 11.3,
+  "served_by": "Nvidia",
+  "content": "{\"disclosures\": [{\"role\": \"Sales manager Scandianvia\", \"organisation\": \"SAPPI EUROPE\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Jeg er ansatt ved SAPPI EUROPE, i Brussel. Sales manager Scandianvia. 100% stilling. www.sappi.com\"}]}"
+}

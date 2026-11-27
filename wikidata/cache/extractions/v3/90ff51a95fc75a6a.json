@@ -1,0 +1,82 @@
+{
+  "block_id": "90ff51a95fc75a6a",
+  "person": "Staahle, Tom (FrP, Akershus)",
+  "section": "§2",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 97.5,
+  "usage": {
+    "prompt_tokens": 1923,
+    "completion_tokens": 4134,
+    "total_tokens": 6057,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 3778,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-01T05:57:00+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": "Medlem",
+      "body": "kommunestyret",
+      "organisation": "Ullensaker kommune",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2023",
+      "end": "2027",
+      "on_leave": false,
+      "source_text": "Kommunestyremedlem Ullensaker kommune 2023-2027 (Godtgjørelse)"
+    },
+    {
+      "role": "Medlem",
+      "body": "formannskapet",
+      "organisation": "Ullensaker kommune",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2023",
+      "end": "2027",
+      "on_leave": false,
+      "source_text": "Medlem formannskapet Ullensaker kommune 2023-2027 (Godtgjørelse)"
+    },
+    {
+      "role": "Gruppeleder",
+      "body": "kommunestyregruppen",
+      "organisation": null,
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2023",
+      "end": "2027",
+      "on_leave": false,
+      "source_text": "Gruppeleder for kommunestyregruppen kommune 2023-2027 (Godtgjørelse)"
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": \"Medlem\", \"body\": \"kommunestyret\", \"organisation\": \"Ullensaker kommune\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2023\", \"end\": \"2027\", \"on_leave\": false, \"source_text\": \"Kommunestyremedlem Ullensaker kommune 2023-2027 (Godtgjørelse)\"}, {\"role\": \"Medlem\", \"body\": \"formannskapet\", \"organisation\": \"Ullensaker kommune\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2023\", \"end\": \"2027\", \"on_leave\": false, \"source_text\": \"Medlem formannskapet Ullensaker kommune 2023-2027 (Godtgjørelse)\"}, {\"role\": \"Gruppeleder\", \"body\": \"kommunestyregruppen\", \"organisation\": null, \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2023\", \"end\": \"2027\", \"on_leave\": false, \"source_text\": \"Gruppeleder for kommunestyregruppen kommune 2023-2027 (Godtgjørelse)\"}]}"
+}

@@ -1,0 +1,82 @@
+{
+  "block_id": "47a63f1164596252",
+  "person": "Solberg, Erna (H, Hordaland)",
+  "section": "§2",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 37.6,
+  "usage": {
+    "prompt_tokens": 1945,
+    "completion_tokens": 1803,
+    "total_tokens": 3748,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1402,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-01T00:17:30+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": "Styremedlem",
+      "body": null,
+      "organisation": "Global Citizen",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2022",
+      "end": "2025",
+      "on_leave": false,
+      "source_text": "Styremedlem i Global Citizen, 2022 - (ubetalt) -2025"
+    },
+    {
+      "role": "Leder",
+      "body": null,
+      "organisation": "FNs høynivåpanel for flerdimensjonal sårbarhetsindeks for SIDS-land",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2022",
+      "end": "2024",
+      "on_leave": false,
+      "source_text": "Leder av FNs høynivåpanel for flerdimensjonal sårbarhetsindeks for SIDS-land, 2022 - (ubetalt)2024"
+    },
+    {
+      "role": "Styreleder",
+      "body": null,
+      "organisation": "The Global Fund (til bekjempelse av Malaria, tuberkulose og AIDS)",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2026-10-29",
+      "end": null,
+      "on_leave": false,
+      "source_text": "Fra 29. oktober 2026 styreleder The Global Fund (til bekjempelse av Malaria, tuberkulose og AIDS) - lønnet."
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": \"Styremedlem\", \"body\": null, \"organisation\": \"Global Citizen\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2022\", \"end\": \"2025\", \"on_leave\": false, \"source_text\": \"Styremedlem i Global Citizen, 2022 - (ubetalt) -2025\"}, {\"role\": \"Leder\", \"body\": null, \"organisation\": \"FNs høynivåpanel for flerdimensjonal sårbarhetsindeks for SIDS-land\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2022\", \"end\": \"2024\", \"on_leave\": false, \"source_text\": \"Leder av FNs høynivåpanel for flerdimensjonal sårbarhetsindeks for SIDS-land, 2022 - (ubetalt)2024\"}, {\"role\": \"Styreleder\", \"body\": null, \"organisation\": \"The Global Fund (til bekjempelse av Malaria, tuberkulose og AIDS)\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2026-10-29\", \"end\": null, \"on_leave\": false, \"source_text\": \"Fra 29. oktober 2026 styreleder The Global Fund (til bekjempelse av Malaria, tuberkulose og AIDS) - lønnet.\"}]}"
+}

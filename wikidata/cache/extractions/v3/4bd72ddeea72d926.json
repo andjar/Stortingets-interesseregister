@@ -1,0 +1,138 @@
+{
+  "block_id": "4bd72ddeea72d926",
+  "person": "Gram, Bjørn Arild (Sp, Nord-Trøndelag)",
+  "section": "§9",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 70.9,
+  "usage": {
+    "prompt_tokens": 2013,
+    "completion_tokens": 3540,
+    "total_tokens": 5553,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2764,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-01T01:40:26+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": null,
+      "body": null,
+      "organisation": "AS Nord-Trøndelag",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 31,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "31 aksjer i AS Nord-Trøndelag"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "AS Bøndernes Hus",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 3,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "3 aksjer i AS Bøndernes Hus"
+    },
+    {
+      "role": "Medlem/Andelseier",
+      "body": null,
+      "organisation": "Felleskjøpet",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Medlem/Andelseier i Felleskjøpet, Allskog, og Steinkjer kornsilo i forbindelse med gårdsdrifta (ulønnet)."
+    },
+    {
+      "role": "Medlem/Andelseier",
+      "body": null,
+      "organisation": "Allskog",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Medlem/Andelseier i Felleskjøpet, Allskog, og Steinkjer kornsilo i forbindelse med gårdsdrifta (ulønnet)."
+    },
+    {
+      "role": "Medlem/Andelseier",
+      "body": null,
+      "organisation": "Steinkjer kornsilo",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Medlem/Andelseier i Felleskjøpet, Allskog, og Steinkjer kornsilo i forbindelse med gårdsdrifta (ulønnet)."
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "AS Nord-Trøndelag",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 7,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2026-08-17",
+      "end": null,
+      "on_leave": false,
+      "source_text": "17.08.2026    Kjøp      AS Nord-Trøndelag               AS                                  7    105000"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "AS Nord-Trøndelag",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 4,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2026-08-12",
+      "end": null,
+      "on_leave": false,
+      "source_text": "12.08.2026    Kjøp      AS Nord-Trøndelag               AS                                  4      60000"
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": null, \"body\": null, \"organisation\": \"AS Nord-Trøndelag\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 31, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"31 aksjer i AS Nord-Trøndelag\"}, {\"role\": null, \"body\": null, \"organisation\": \"AS Bøndernes Hus\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 3, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"3 aksjer i AS Bøndernes Hus\"}, {\"role\": \"Medlem/Andelseier\", \"body\": null, \"organisation\": \"Felleskjøpet\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Medlem/Andelseier i Felleskjøpet, Allskog, og Steinkjer kornsilo i forbindelse med gårdsdrifta (ulønnet).\"}, {\"role\": \"Medlem/Andelseier\", \"body\": null, \"organisation\": \"Allskog\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Medlem/Andelseier i Felleskjøpet, Allskog, og Steinkjer kornsilo i forbindelse med gårdsdrifta (ulønnet).\"}, {\"role\": \"Medlem/Andelseier\", \"body\": null, \"organisation\": \"Steinkjer kornsilo\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Medlem/Andelseier i Felleskjøpet, Allskog, og Steinkjer kornsilo i forbindelse med gårdsdrifta (ulønnet).\"}, {\"role\": null, \"body\": null, \"organisation\": \"AS Nord-Trøndelag\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 7, \"share_percent\": null, \"held_via\": null, \"start\": \"2026-08-17\", \"end\": null, \"on_leave\": false, \"source_text\": \"17.08.2026    Kjøp      AS Nord-Trøndelag               AS                                  7    105000\"}, {\"role\": null, \"body\": null, \"organisation\": \"AS Nord-Trøndelag\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 4, \"share_percent\": null, \"held_via\": null, \"start\": \"2026-08-12\", \"end\": null, \"on_leave\": false, \"source_text\": \"12.08.2026    Kjøp      AS Nord-Trøndelag               AS                                  4      60000\"}]}"
+}

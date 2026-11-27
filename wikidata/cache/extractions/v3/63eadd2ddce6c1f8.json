@@ -1,0 +1,96 @@
+{
+  "block_id": "63eadd2ddce6c1f8",
+  "person": "Flo, Sven (H, Sogn og Fjordane)",
+  "section": "§2",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 28.1,
+  "usage": {
+    "prompt_tokens": 1899,
+    "completion_tokens": 1416,
+    "total_tokens": 3315,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1026,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-01T08:07:37+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": "Styreleder",
+      "body": null,
+      "organisation": "Nordfjord Miljøverk",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Styreleder Nordfjord Miljøverk (lønnet)"
+    },
+    {
+      "role": "Nestleder",
+      "body": "styret",
+      "organisation": "Nordfjord Havn",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Nestleder styret Nordfjord Havn (lønnet)"
+    },
+    {
+      "role": "Nestleder",
+      "body": "styret",
+      "organisation": "Stryn Røde Kors",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Nestleder styret Stryn Røde Kors (ulønnet)"
+    },
+    {
+      "role": "styremedlem",
+      "body": null,
+      "organisation": "Stryn Luftsport",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "styremedlem Stryn Luftsport (ulønnet)"
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": \"Styreleder\", \"body\": null, \"organisation\": \"Nordfjord Miljøverk\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Styreleder Nordfjord Miljøverk (lønnet)\"}, {\"role\": \"Nestleder\", \"body\": \"styret\", \"organisation\": \"Nordfjord Havn\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Nestleder styret Nordfjord Havn (lønnet)\"}, {\"role\": \"Nestleder\", \"body\": \"styret\", \"organisation\": \"Stryn Røde Kors\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Nestleder styret Stryn Røde Kors (ulønnet)\"}, {\"role\": \"styremedlem\", \"body\": null, \"organisation\": \"Stryn Luftsport\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"styremedlem Stryn Luftsport (ulønnet)\"}]}"
+}

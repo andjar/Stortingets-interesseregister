@@ -1,0 +1,152 @@
+{
+  "block_id": "8b7981135d1406fc",
+  "person": "Trellevik, Ove (H, Hordaland)",
+  "section": "§9",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 106.4,
+  "usage": {
+    "prompt_tokens": 2090,
+    "completion_tokens": 3293,
+    "total_tokens": 5383,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2407,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-01T15:16:35+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Equinor ASA",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 44,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "44 aksjer i Equinor ASA."
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Aker BP",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 400,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "400 aksjer i Aker BP"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Okea",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 25200,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "25200 aksjer i Okea"
+    },
+    {
+      "role": "Salg",
+      "body": null,
+      "organisation": "Kongsberg ASA",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 350,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2025-03-17",
+      "end": null,
+      "on_leave": false,
+      "source_text": "17.03.2025    Salg         Kongsberg ASA                   ASA                             350   533480,4"
+    },
+    {
+      "role": "Kjøp",
+      "body": null,
+      "organisation": "OKEA ASA",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 15000,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2025-03-17",
+      "end": null,
+      "on_leave": false,
+      "source_text": "17.03.2025    Kjøp         OKEA ASA                        ASA                           15000   277433,6"
+    },
+    {
+      "role": "Kjøp",
+      "body": null,
+      "organisation": "OKEA",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 5200,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2024-09-13",
+      "end": null,
+      "on_leave": false,
+      "source_text": "13.09.2024    Kjøp         OKEA                            ASA                            5200     103039"
+    },
+    {
+      "role": "Kjøp",
+      "body": null,
+      "organisation": "Aker BP",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 400,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2024-06-07",
+      "end": null,
+      "on_leave": false,
+      "source_text": "07.06.2024    Kjøp         Aker BP                         ASA                             400     100000"
+    },
+    {
+      "role": "Kjøp",
+      "body": null,
+      "organisation": "OKEA ASA",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 5000,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2024-06-07",
+      "end": null,
+      "on_leave": false,
+      "source_text": "07.06.2024    Kjøp         OKEA ASA                        ASA                            5000     120000"
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": null, \"body\": null, \"organisation\": \"Equinor ASA\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 44, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"44 aksjer i Equinor ASA.\"}, {\"role\": null, \"body\": null, \"organisation\": \"Aker BP\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 400, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"400 aksjer i Aker BP\"}, {\"role\": null, \"body\": null, \"organisation\": \"Okea\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 25200, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"25200 aksjer i Okea\"}, {\"role\": \"Salg\", \"body\": null, \"organisation\": \"Kongsberg ASA\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 350, \"share_percent\": null, \"held_via\": null, \"start\": \"2025-03-17\", \"end\": null, \"on_leave\": false, \"source_text\": \"17.03.2025    Salg         Kongsberg ASA                   ASA                             350   533480,4\"}, {\"role\": \"Kjøp\", \"body\": null, \"organisation\": \"OKEA ASA\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 15000, \"share_percent\": null, \"held_via\": null, \"start\": \"2025-03-17\", \"end\": null, \"on_leave\": false, \"source_text\": \"17.03.2025    Kjøp         OKEA ASA                        ASA                           15000   277433,6\"}, {\"role\": \"Kjøp\", \"body\": null, \"organisation\": \"OKEA\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 5200, \"share_percent\": null, \"held_via\": null, \"start\": \"2024-09-13\", \"end\": null, \"on_leave\": false, \"source_text\": \"13.09.2024    Kjøp         OKEA                            ASA                            5200     103039\"}, {\"role\": \"Kjøp\", \"body\": null, \"organisation\": \"Aker BP\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 400, \"share_percent\": null, \"held_via\": null, \"start\": \"2024-06-07\", \"end\": null, \"on_leave\": false, \"source_text\": \"07.06.2024    Kjøp         Aker BP                         ASA                             400     100000\"}, {\"role\": \"Kjøp\", \"body\": null, \"organisation\": \"OKEA ASA\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 5000, \"share_percent\": null, \"held_via\": null, \"start\": \"2024-06-07\", \"end\": null, \"on_leave\": false, \"source_text\": \"07.06.2024    Kjøp         OKEA ASA                        ASA                            5000     120000\"}]}"
+}

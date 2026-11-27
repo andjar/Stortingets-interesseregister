@@ -1,0 +1,82 @@
+{
+  "block_id": "c20a68688ad35ea5",
+  "person": "Sundnes, Trine Lise (A, Oslo)",
+  "section": "§2",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 15.4,
+  "usage": {
+    "prompt_tokens": 1930,
+    "completion_tokens": 1024,
+    "total_tokens": 2954,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 655,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-01T00:35:48+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": "Leder",
+      "body": null,
+      "organisation": "Europabevegelsen",
+      "org_number": "971022205",
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Leder i Europabevegelsen, org. nr. 971022205 - ulønnet."
+    },
+    {
+      "role": "Rådsmedlem",
+      "body": null,
+      "organisation": "Nei til Atomvåpens Råd",
+      "org_number": "971527676",
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Rådsmedlem i Nei til Atomvåpens Råd, org. nr. 971527676 - ulønnet."
+    },
+    {
+      "role": "Leder",
+      "body": null,
+      "organisation": "Internasjonalt Forum i Oslo Arbeiderparti",
+      "org_number": "884060362",
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Leder i Internasjonalt Forum i Oslo Arbeiderparti, org. nr. 884060362 - ulønnet"
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": \"Leder\", \"body\": null, \"organisation\": \"Europabevegelsen\", \"org_number\": \"971022205\", \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Leder i Europabevegelsen, org. nr. 971022205 - ulønnet.\"}, {\"role\": \"Rådsmedlem\", \"body\": null, \"organisation\": \"Nei til Atomvåpens Råd\", \"org_number\": \"971527676\", \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Rådsmedlem i Nei til Atomvåpens Råd, org. nr. 971527676 - ulønnet.\"}, {\"role\": \"Leder\", \"body\": null, \"organisation\": \"Internasjonalt Forum i Oslo Arbeiderparti\", \"org_number\": \"884060362\", \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Leder i Internasjonalt Forum i Oslo Arbeiderparti, org. nr. 884060362 - ulønnet\"}]}"
+}

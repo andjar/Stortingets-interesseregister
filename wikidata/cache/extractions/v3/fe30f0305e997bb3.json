@@ -1,0 +1,54 @@
+{
+  "block_id": "fe30f0305e997bb3",
+  "person": "Indgaard, Oda (MDG, Nord-Trøndelag)",
+  "section": "§9",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 26.6,
+  "usage": {
+    "prompt_tokens": 1897,
+    "completion_tokens": 1162,
+    "total_tokens": 3059,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1007,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-11-30T21:39:05+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Remarkable Employee Share Holding i AS",
+      "org_number": "924463120",
+      "paid": "unknown",
+      "share_count": 129,
+      "share_percent": 0.045,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Navn\nRemarkable Employee Share Holding i AS\nOrg nr 924 463 120\nAksjetype: B-aksjer\nAnt aksjer 129\nAndel: 0,045 %"
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": null, \"body\": null, \"organisation\": \"Remarkable Employee Share Holding i AS\", \"org_number\": \"924463120\", \"paid\": \"unknown\", \"share_count\": 129, \"share_percent\": 0.045, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Navn\\nRemarkable Employee Share Holding i AS\\nOrg nr 924 463 120\\nAksjetype: B-aksjer\\nAnt aksjer 129\\nAndel: 0,045 %\"}]}"
+}

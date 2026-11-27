@@ -1,0 +1,96 @@
+{
+  "block_id": "ae0c450ff28b3221",
+  "person": "Jaffery, Lubna Boby (A, Hordaland)",
+  "section": "§2",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 35.5,
+  "usage": {
+    "prompt_tokens": 2022,
+    "completion_tokens": 1352,
+    "total_tokens": 3374,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 863,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-02T14:35:23+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": "Styreleder",
+      "body": null,
+      "organisation": "Riksscenen",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "1. Styreleder i Riksscenen, den nasjonale scenen for folkemusikk og folkedans. Stiftelse stiftet av Juoigiid Searvi, FolkOrg, Noregs Ungdomslag og Samspill International Music Network. Vervet er honorert."
+    },
+    {
+      "role": "Styremedlem",
+      "body": null,
+      "organisation": "Voksenåsen-Nasjonalgaven",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "2. Styremedlem av Voksenåsen-Nasjonalgaven utnevnt av den svenska stat. Vervet er honorert."
+    },
+    {
+      "role": "Styremedlem",
+      "body": null,
+      "organisation": "Norsk Scenekunstbruk",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "3. Styremedlem Norsk Scenekunstbruk- nasjonal formidler av scenekunsr og et kompetansenettverk for scenekunstfeltet for barn og unge. Honoreres."
+    },
+    {
+      "role": "Styrelder",
+      "body": null,
+      "organisation": "Bergen Kjøtt",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "4. Styrelder Bergen Kjøtt, utnevnt av byrådet i Bergen. Honorert"
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": \"Styreleder\", \"body\": null, \"organisation\": \"Riksscenen\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"1. Styreleder i Riksscenen, den nasjonale scenen for folkemusikk og folkedans. Stiftelse stiftet av Juoigiid Searvi, FolkOrg, Noregs Ungdomslag og Samspill International Music Network. Vervet er honorert.\"}, {\"role\": \"Styremedlem\", \"body\": null, \"organisation\": \"Voksenåsen-Nasjonalgaven\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"2. Styremedlem av Voksenåsen-Nasjonalgaven utnevnt av den svenska stat. Vervet er honorert.\"}, {\"role\": \"Styremedlem\", \"body\": null, \"organisation\": \"Norsk Scenekunstbruk\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"3. Styremedlem Norsk Scenekunstbruk- nasjonal formidler av scenekunsr og et kompetansenettverk for scenekunstfeltet for barn og unge. Honoreres.\"}, {\"role\": \"Styrelder\", \"body\": null, \"organisation\": \"Bergen Kjøtt\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"4. Styrelder Bergen Kjøtt, utnevnt av byrådet i Bergen. Honorert\"}]}"
+}

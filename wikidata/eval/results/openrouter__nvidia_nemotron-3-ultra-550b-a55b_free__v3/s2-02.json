@@ -1,0 +1,10 @@
+{
+  "id": "§2-02",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "seconds": 22.1,
+  "served_by": "Nvidia",
+  "content": "{\"disclosures\": [{\"role\": \"Medlem\", \"body\": null, \"organisation\": \"Sikkerhetskonferansen i Münchens Foundation Council\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2025-11\", \"end\": null, \"on_leave\": false, \"source_text\": \"Medlem av Sikkerhetskonferansen i Münchens Foundation Council. Oppstart november 2025.\"}]}"
+}

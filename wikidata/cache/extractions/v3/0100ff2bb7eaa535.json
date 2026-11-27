@@ -1,0 +1,152 @@
+{
+  "block_id": "0100ff2bb7eaa535",
+  "person": "Frølich, Peter (H, Hordaland)",
+  "section": "§9",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 186.1,
+  "usage": {
+    "prompt_tokens": 2068,
+    "completion_tokens": 7882,
+    "total_tokens": 9950,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 7039,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-01T02:43:29+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Anthope AS",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 132,
+      "share_percent": 33,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Anthope AS, 33 pst. - 132 av 400 aksjer (B-aksjer uten stemmerett på generalforsamling)"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Equinor ASA",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 2931,
+      "share_percent": null,
+      "held_via": "Anthope AS",
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Equinor ASA, 2931 aksjer."
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Norsk Hydro ASA",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 4551,
+      "share_percent": null,
+      "held_via": "Anthope AS",
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Norsk Hydro ASA, 4551 aksjer."
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Yara International ASA",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 680,
+      "share_percent": null,
+      "held_via": "Anthope AS",
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Yara International ASA, 680 aksjer."
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "DI Norge II (aksjefond)",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 215584,
+      "share_percent": null,
+      "held_via": "Anthope AS",
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "DI Norge II (aksjefond) 21,5584 andeler."
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "REC Silicon",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 355341,
+      "share_percent": null,
+      "held_via": "Anthope AS",
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "REC Silicon (Antall: 355 341)"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "DNB Barnefond A",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": "Fond (for mine to barn)",
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "DNB Barnefond A"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "SafetyWing",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 2093873,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "SafetyWing (amerikansk unotert selskap som formidler forsikringer til freelancere). Antall aksjer: 2 093 873 (verdsatt av Carta Valuations LLC til 0.04$ per aksje, per 31.12.23)"
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": null, \"body\": null, \"organisation\": \"Anthope AS\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 132, \"share_percent\": 33, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Anthope AS, 33 pst. - 132 av 400 aksjer (B-aksjer uten stemmerett på generalforsamling)\"}, {\"role\": null, \"body\": null, \"organisation\": \"Equinor ASA\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 2931, \"share_percent\": null, \"held_via\": \"Anthope AS\", \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Equinor ASA, 2931 aksjer.\"}, {\"role\": null, \"body\": null, \"organisation\": \"Norsk Hydro ASA\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 4551, \"share_percent\": null, \"held_via\": \"Anthope AS\", \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Norsk Hydro ASA, 4551 aksjer.\"}, {\"role\": null, \"body\": null, \"organisation\": \"Yara International ASA\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 680, \"share_percent\": null, \"held_via\": \"Anthope AS\", \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Yara International ASA, 680 aksjer.\"}, {\"role\": null, \"body\": null, \"organisation\": \"DI Norge II (aksjefond)\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 215584, \"share_percent\": null, \"held_via\": \"Anthope AS\", \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"DI Norge II (aksjefond) 21,5584 andeler.\"}, {\"role\": null, \"body\": null, \"organisation\": \"REC Silicon\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 355341, \"share_percent\": null, \"held_via\": \"Anthope AS\", \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"REC Silicon (Antall: 355 341)\"}, {\"role\": null, \"body\": null, \"organisation\": \"DNB Barnefond A\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": \"Fond (for mine to barn)\", \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"DNB Barnefond A\"}, {\"role\": null, \"body\": null, \"organisation\": \"SafetyWing\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 2093873, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"SafetyWing (amerikansk unotert selskap som formidler forsikringer til freelancere). Antall aksjer: 2 093 873 (verdsatt av Carta Valuations LLC til 0.04$ per aksje, per 31.12.23)\"}]}"
+}

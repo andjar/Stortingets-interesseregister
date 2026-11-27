@@ -1,0 +1,152 @@
+{
+  "block_id": "cef0ca27579dcc11",
+  "person": "Hoksrud, Bård (FrP, Telemark)",
+  "section": "§2",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 117.4,
+  "usage": {
+    "prompt_tokens": 2092,
+    "completion_tokens": 5184,
+    "total_tokens": 7276,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 4233,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-01T09:13:01+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": "Medlem",
+      "body": null,
+      "organisation": "Bamble Kommunestyre",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2023",
+      "end": "2027",
+      "on_leave": false,
+      "source_text": "Medlem Bamble Kommunestyre 2023-2027 (møtegodtgjørelse)"
+    },
+    {
+      "role": "Varamedlem",
+      "body": null,
+      "organisation": "Bamble Formannskap",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2023",
+      "end": "2027",
+      "on_leave": false,
+      "source_text": "2. Varamedlem til Bamble Formannskap 2023-2027 (møtegodtgjørelse) Vedtatt å gå fra 1 varamedlem til 2 varamedlem i forbindelse med nyvalg den 08.09.25)"
+    },
+    {
+      "role": "Medlem",
+      "body": "Generalforsamlingen",
+      "organisation": "Grenland Brann og redning",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Medlem i Generalforsamlingen i Grenland Brann og redning (møtegodtgjørelse)"
+    },
+    {
+      "role": "Leder",
+      "body": null,
+      "organisation": "stiftelsen for utleieboliger i Bamble",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Leder av stiftelsen for utleieboliger i Bamble (Møtegodtgjørelse)"
+    },
+    {
+      "role": "Vara",
+      "body": "utvalg for Velferd",
+      "organisation": null,
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2023",
+      "end": "2027",
+      "on_leave": false,
+      "source_text": "Siste vara til utvalg for Velferd 2023-2027 (møtegodtgjørelse)"
+    },
+    {
+      "role": "President",
+      "body": null,
+      "organisation": "1000 klubben",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2024-09",
+      "end": null,
+      "on_leave": false,
+      "source_text": "President i 1000 klubben fra September 2024 (ulønnet)"
+    },
+    {
+      "role": "Varamedlem",
+      "body": null,
+      "organisation": "Stortingets utvalg for rettferdsvederlag",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Varamedlem Stortingets utvalg for rettferdsvederlag (godtgjøring)"
+    },
+    {
+      "role": "Parlamentarisk 2. nestleder",
+      "body": null,
+      "organisation": "Fremskrittspartiets stortingsgruppe",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2021-05-12",
+      "end": null,
+      "on_leave": false,
+      "source_text": "Parlamentarisk 2. nestleder Fremskrittspartiets stortingsgruppe (lønn) fra 12.05.21-"
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": \"Medlem\", \"body\": null, \"organisation\": \"Bamble Kommunestyre\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2023\", \"end\": \"2027\", \"on_leave\": false, \"source_text\": \"Medlem Bamble Kommunestyre 2023-2027 (møtegodtgjørelse)\"}, {\"role\": \"Varamedlem\", \"body\": null, \"organisation\": \"Bamble Formannskap\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2023\", \"end\": \"2027\", \"on_leave\": false, \"source_text\": \"2. Varamedlem til Bamble Formannskap 2023-2027 (møtegodtgjørelse) Vedtatt å gå fra 1 varamedlem til 2 varamedlem i forbindelse med nyvalg den 08.09.25)\"}, {\"role\": \"Medlem\", \"body\": \"Generalforsamlingen\", \"organisation\": \"Grenland Brann og redning\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Medlem i Generalforsamlingen i Grenland Brann og redning (møtegodtgjørelse)\"}, {\"role\": \"Leder\", \"body\": null, \"organisation\": \"stiftelsen for utleieboliger i Bamble\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Leder av stiftelsen for utleieboliger i Bamble (Møtegodtgjørelse)\"}, {\"role\": \"Vara\", \"body\": \"utvalg for Velferd\", \"organisation\": null, \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2023\", \"end\": \"2027\", \"on_leave\": false, \"source_text\": \"Siste vara til utvalg for Velferd 2023-2027 (møtegodtgjørelse)\"}, {\"role\": \"President\", \"body\": null, \"organisation\": \"1000 klubben\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2024-09\", \"end\": null, \"on_leave\": false, \"source_text\": \"President i 1000 klubben fra September 2024 (ulønnet)\"}, {\"role\": \"Varamedlem\", \"body\": null, \"organisation\": \"Stortingets utvalg for rettferdsvederlag\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Varamedlem Stortingets utvalg for rettferdsvederlag (godtgjøring)\"}, {\"role\": \"Parlamentarisk 2. nestleder\", \"body\": null, \"organisation\": \"Fremskrittspartiets stortingsgruppe\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2021-05-12\", \"end\": null, \"on_leave\": false, \"source_text\": \"Parlamentarisk 2. nestleder Fremskrittspartiets stortingsgruppe (lønn) fra 12.05.21-\"}]}"
+}

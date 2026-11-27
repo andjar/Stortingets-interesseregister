@@ -1,0 +1,124 @@
+{
+  "block_id": "9c48305118f0e7ee",
+  "person": "Jonsterhaug, Martin Virkesdal (FrP, Hordaland)",
+  "section": "§9",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 26,
+  "usage": {
+    "prompt_tokens": 1928,
+    "completion_tokens": 1463,
+    "total_tokens": 3391,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 913,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-01T06:21:28+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": null,
+      "body": null,
+      "organisation": "DOF Group ASA",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 11845,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "DOF Group ASA: 11 845 aksjer"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "LILBIT AS",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 50000,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "LILBIT AS: 50 000 aksjer"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Torghatten Aqua AS",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 300,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Torghatten Aqua AS: 300 aksjer"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Stack By Me AS",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 4500,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Stack By Me AS: 4 500 aksjer"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Bagid AS",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 500,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Bagid AS: 500 aksjer"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Lildog AS",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 50000,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Lildog AS: 50 000 aksjer"
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": null, \"body\": null, \"organisation\": \"DOF Group ASA\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 11845, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"DOF Group ASA: 11 845 aksjer\"}, {\"role\": null, \"body\": null, \"organisation\": \"LILBIT AS\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 50000, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"LILBIT AS: 50 000 aksjer\"}, {\"role\": null, \"body\": null, \"organisation\": \"Torghatten Aqua AS\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 300, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Torghatten Aqua AS: 300 aksjer\"}, {\"role\": null, \"body\": null, \"organisation\": \"Stack By Me AS\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 4500, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Stack By Me AS: 4 500 aksjer\"}, {\"role\": null, \"body\": null, \"organisation\": \"Bagid AS\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 500, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Bagid AS: 500 aksjer\"}, {\"role\": null, \"body\": null, \"organisation\": \"Lildog AS\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 50000, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Lildog AS: 50 000 aksjer\"}]}"
+}

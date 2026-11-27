@@ -1,0 +1,54 @@
+{
+  "block_id": "89c6e4d95a4ef0dc",
+  "person": "Stoltenberg, Jens (A)",
+  "section": "§5",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 55.7,
+  "usage": {
+    "prompt_tokens": 1863,
+    "completion_tokens": 1818,
+    "total_tokens": 3681,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1690,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-01T00:31:32+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": "førstekonsulent",
+      "body": null,
+      "organisation": "Statistisk Sentralbyrås forskningsavdeling",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": "1990",
+      "end": null,
+      "on_leave": true,
+      "source_text": "Permisjon siden 1990 fra stilling som førstekonsulent i Statistisk\nSentralbyrås forskningsavdeling."
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": \"førstekonsulent\", \"body\": null, \"organisation\": \"Statistisk Sentralbyrås forskningsavdeling\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"1990\", \"end\": null, \"on_leave\": true, \"source_text\": \"Permisjon siden 1990 fra stilling som førstekonsulent i Statistisk\\nSentralbyrås forskningsavdeling.\"}]}"
+}

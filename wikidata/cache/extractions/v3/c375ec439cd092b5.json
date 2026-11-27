@@ -1,0 +1,124 @@
+{
+  "block_id": "c375ec439cd092b5",
+  "person": "Moe, Ola Borten (Sp, Sør-Trøndelag)",
+  "section": "§2",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 24.8,
+  "usage": {
+    "prompt_tokens": 1932,
+    "completion_tokens": 1938,
+    "total_tokens": 3870,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1378,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-02T02:09:48+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": "Eier",
+      "body": null,
+      "organisation": "Skjefstad Vestre AS",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Eier Skjefstad Vestre AS. Ulønnet."
+    },
+    {
+      "role": "Styreleder",
+      "body": null,
+      "organisation": "Moe AS",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Styreleder Moe AS. Ulønnet"
+    },
+    {
+      "role": "Daglig leder",
+      "body": null,
+      "organisation": "Moe Korn AS",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Daglig leder Moe Korn AS. Ulønnet."
+    },
+    {
+      "role": "Styremedlem",
+      "body": null,
+      "organisation": "Xanabo AS",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Styremedlem Xanabo AS. Ulønnet"
+    },
+    {
+      "role": "Daglig leder",
+      "body": null,
+      "organisation": "Moe Minilager",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Daglig leder Moe Minilager. Ulønnet"
+    },
+    {
+      "role": "Daglig leder",
+      "body": null,
+      "organisation": "Skjefstad 166/1",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Daglig leder Skjefstad 166/1. Ulønnet"
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": \"Eier\", \"body\": null, \"organisation\": \"Skjefstad Vestre AS\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Eier Skjefstad Vestre AS. Ulønnet.\"}, {\"role\": \"Styreleder\", \"body\": null, \"organisation\": \"Moe AS\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Styreleder Moe AS. Ulønnet\"}, {\"role\": \"Daglig leder\", \"body\": null, \"organisation\": \"Moe Korn AS\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Daglig leder Moe Korn AS. Ulønnet.\"}, {\"role\": \"Styremedlem\", \"body\": null, \"organisation\": \"Xanabo AS\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Styremedlem Xanabo AS. Ulønnet\"}, {\"role\": \"Daglig leder\", \"body\": null, \"organisation\": \"Moe Minilager\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Daglig leder Moe Minilager. Ulønnet\"}, {\"role\": \"Daglig leder\", \"body\": null, \"organisation\": \"Skjefstad 166/1\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Daglig leder Skjefstad 166/1. Ulønnet\"}]}"
+}

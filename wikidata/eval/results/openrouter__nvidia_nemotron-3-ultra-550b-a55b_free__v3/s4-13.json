@@ -1,0 +1,10 @@
+{
+  "id": "§4-13",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "seconds": 26.9,
+  "served_by": "Nvidia",
+  "content": "{\"disclosures\": [{\"role\": \"advokat\", \"body\": null, \"organisation\": \"Advokatfirma Folkman AS\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Stilling som advokat, Advokatfirma Folkman AS\"}, {\"role\": \"regnskapsmedarbeider\", \"body\": null, \"organisation\": \"Zimmermann Økonomi og Regnskap AS\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Stilling som regnskapsmedarbeider, Zimmermann Økonomi og\\nRegnskap AS\"}]}"
+}

@@ -1,0 +1,54 @@
+{
+  "block_id": "0c4ea9c29641ad5d",
+  "person": "Bru, Tina (H, Rogaland)",
+  "section": "§9",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 12.7,
+  "usage": {
+    "prompt_tokens": 1855,
+    "completion_tokens": 792,
+    "total_tokens": 2647,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 685,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-01T07:41:07+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Kids og Kaffe AS",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": 33.3,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Medeier i Kids og Kaffe AS (eierandel 33,3 %)"
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": null, \"body\": null, \"organisation\": \"Kids og Kaffe AS\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": 33.3, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Medeier i Kids og Kaffe AS (eierandel 33,3 %)\"}]}"
+}

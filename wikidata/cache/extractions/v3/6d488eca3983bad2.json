@@ -1,0 +1,110 @@
+{
+  "block_id": "6d488eca3983bad2",
+  "person": "Nielsen, Monica (A, Finnmark)",
+  "section": "§9",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 74.6,
+  "usage": {
+    "prompt_tokens": 2210,
+    "completion_tokens": 2978,
+    "total_tokens": 5188,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2289,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-11-30T23:17:57+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Nielsenkaia AS",
+      "org_number": "982956625",
+      "paid": "unknown",
+      "share_count": 95,
+      "share_percent": 1.901,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Jeg eier 95 aksjer i selskapet, aksjetype B, som utgjør ca 1,901% av selskapets aksjer."
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Nielsenkaia AS",
+      "org_number": "982956625",
+      "paid": "unknown",
+      "share_count": 938,
+      "share_percent": 18.768,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Min far Finn Diedrik Nielsen eier 938 aksjer i selskapet aksjetype A, som utgjør ca. 18,768% av selskapets aksjer."
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Nielsenkaia AS",
+      "org_number": "982956625",
+      "paid": "unknown",
+      "share_count": 748,
+      "share_percent": 14.966,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Min far eier også 748 B aksjer i selskapet aksjetype B, som utgjør ca.14,966% av selskapets aksjer."
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Nielsenkaia AS",
+      "org_number": "982956625",
+      "paid": "unknown",
+      "share_count": 95,
+      "share_percent": 1.901,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Min søster Marianne Nielsen eier 95 aksjer, akjsetype B, som utgjør ca1,901% av selskapets aksjer."
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Orinor AS",
+      "org_number": "983251463",
+      "paid": "unknown",
+      "share_count": 30,
+      "share_percent": 0.076,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Nielsenkaia AS eier 30 stk aksjer i Orinor AS, organisasjonsnummer 983 251 463, dette utgjør ca, 0,076% av selskapets aksjer."
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": null, \"body\": null, \"organisation\": \"Nielsenkaia AS\", \"org_number\": \"982956625\", \"paid\": \"unknown\", \"share_count\": 95, \"share_percent\": 1.901, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Jeg eier 95 aksjer i selskapet, aksjetype B, som utgjør ca 1,901% av selskapets aksjer.\"}, {\"role\": null, \"body\": null, \"organisation\": \"Nielsenkaia AS\", \"org_number\": \"982956625\", \"paid\": \"unknown\", \"share_count\": 938, \"share_percent\": 18.768, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Min far Finn Diedrik Nielsen eier 938 aksjer i selskapet aksjetype A, som utgjør ca. 18,768% av selskapets aksjer.\"}, {\"role\": null, \"body\": null, \"organisation\": \"Nielsenkaia AS\", \"org_number\": \"982956625\", \"paid\": \"unknown\", \"share_count\": 748, \"share_percent\": 14.966, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Min far eier også 748 B aksjer i selskapet aksjetype B, som utgjør ca.14,966% av selskapets aksjer.\"}, {\"role\": null, \"body\": null, \"organisation\": \"Nielsenkaia AS\", \"org_number\": \"982956625\", \"paid\": \"unknown\", \"share_count\": 95, \"share_percent\": 1.901, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Min søster Marianne Nielsen eier 95 aksjer, akjsetype B, som utgjør ca1,901% av selskapets aksjer.\"}, {\"role\": null, \"body\": null, \"organisation\": \"Orinor AS\", \"org_number\": \"983251463\", \"paid\": \"unknown\", \"share_count\": 30, \"share_percent\": 0.076, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Nielsenkaia AS eier 30 stk aksjer i Orinor AS, organisasjonsnummer 983 251 463, dette utgjør ca, 0,076% av selskapets aksjer.\"}]}"
+}

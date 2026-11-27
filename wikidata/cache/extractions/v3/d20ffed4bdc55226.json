@@ -1,0 +1,110 @@
+{
+  "block_id": "d20ffed4bdc55226",
+  "person": "Rønaasen, Ole Mathias (Sp, Hedmark)",
+  "section": "§9",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 39.7,
+  "usage": {
+    "prompt_tokens": 1905,
+    "completion_tokens": 1342,
+    "total_tokens": 3247,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 885,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-01T11:31:18+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Ultimovacs ASA",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 4900,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Ultimovacs ASA 4 900 aksjer"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Photocure ASA",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 4200,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Photocure ASA 4 200 aksjer"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "PCI Biotech Holding ASA",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 20000,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "PCI Biotech Holding ASA 20 000 aksjer"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Grue Bygdeservice AS",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 15,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Grue Bygdeservice AS 15 aksjer"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "HRB Eiendom AS",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 75,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "HRB Eiendom AS 75 aksjer"
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": null, \"body\": null, \"organisation\": \"Ultimovacs ASA\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 4900, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Ultimovacs ASA 4 900 aksjer\"}, {\"role\": null, \"body\": null, \"organisation\": \"Photocure ASA\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 4200, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Photocure ASA 4 200 aksjer\"}, {\"role\": null, \"body\": null, \"organisation\": \"PCI Biotech Holding ASA\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 20000, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"PCI Biotech Holding ASA 20 000 aksjer\"}, {\"role\": null, \"body\": null, \"organisation\": \"Grue Bygdeservice AS\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 15, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Grue Bygdeservice AS 15 aksjer\"}, {\"role\": null, \"body\": null, \"organisation\": \"HRB Eiendom AS\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 75, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"HRB Eiendom AS 75 aksjer\"}]}"
+}

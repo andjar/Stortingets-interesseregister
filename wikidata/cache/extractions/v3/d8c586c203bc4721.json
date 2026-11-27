@@ -1,0 +1,96 @@
+{
+  "block_id": "d8c586c203bc4721",
+  "person": "Akselsen, Ulvar (A, Hordaland)",
+  "section": "§2",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 65.9,
+  "usage": {
+    "prompt_tokens": 1928,
+    "completion_tokens": 1979,
+    "total_tokens": 3907,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1551,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-11-30T19:01:58+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": "kommunestyrerepresentant",
+      "body": null,
+      "organisation": "Stord kommune",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Godtgjørelse/lønn kommunestyrerepresentant i Stord kommune"
+    },
+    {
+      "role": "medlem",
+      "body": "rehabilitering, helse og omsorgsutvalet",
+      "organisation": "Stord kommune",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Godtgjørelse/lønn medlem av rehabilitering, helse og omsorgsutvalet Stord kommune"
+    },
+    {
+      "role": "4. vararepresentant",
+      "body": "formannskapet",
+      "organisation": "Stord kommune",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Godtgjørelse/lønn ved møte, 4. vararepresentant formannskapet i Stord kommune."
+    },
+    {
+      "role": "styremedlem",
+      "body": null,
+      "organisation": "LO i Sunnhordland",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Ulønnet styremedlem i LO i Sunnhordland"
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": \"kommunestyrerepresentant\", \"body\": null, \"organisation\": \"Stord kommune\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Godtgjørelse/lønn kommunestyrerepresentant i Stord kommune\"}, {\"role\": \"medlem\", \"body\": \"rehabilitering, helse og omsorgsutvalet\", \"organisation\": \"Stord kommune\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Godtgjørelse/lønn medlem av rehabilitering, helse og omsorgsutvalet Stord kommune\"}, {\"role\": \"4. vararepresentant\", \"body\": \"formannskapet\", \"organisation\": \"Stord kommune\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Godtgjørelse/lønn ved møte, 4. vararepresentant formannskapet i Stord kommune.\"}, {\"role\": \"styremedlem\", \"body\": null, \"organisation\": \"LO i Sunnhordland\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Ulønnet styremedlem i LO i Sunnhordland\"}]}"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "§5-18",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v2",
+  "response_format": "json_schema",
+  "seconds": 42.5,
+  "served_by": "Nvidia",
+  "content": "{\"disclosures\": [{\"role\": \"vararepresentant\", \"organisation\": \"Econa\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": true, \"source_text\": \"80 % permisjon fra Econa ved møte som vararepresentant, med 20 % lønn. Dette for å kunne utføre nødvendige arbeidsoppgaver for Econa.\"}]}"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "§4-16",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "seconds": 34.3,
+  "served_by": "Nvidia",
+  "content": "{\"disclosures\": [{\"role\": \"Oppdragstaker\", \"body\": null, \"organisation\": \"Monkberry\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2014-06-19\", \"end\": null, \"on_leave\": false, \"source_text\": \"** Kontrakt inngått 19. juni 2014 med tv-produksjonsselskapet Monkberry om å utvikle og spille inn 3 episoder av nytt programkonsept som skal sendes på NRK. Honorar overstiger 50.000 kr.\"}, {\"role\": \"Forfatter\", \"body\": null, \"organisation\": \"Tiden forlag\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2020-10\", \"end\": null, \"on_leave\": false, \"source_text\": \"**Kontrakt med Tiden forlag om bokutgivelse oktober 2020. Honorar overstiger 50.000 kr.\"}]}"
+}

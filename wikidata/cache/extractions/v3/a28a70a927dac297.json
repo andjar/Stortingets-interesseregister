@@ -1,0 +1,138 @@
+{
+  "block_id": "a28a70a927dac297",
+  "person": "Tangen, Joakim Myklebost (FrP, Møre og Romsdal)",
+  "section": "§9",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 65.2,
+  "usage": {
+    "prompt_tokens": 2020,
+    "completion_tokens": 3012,
+    "total_tokens": 5032,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2306,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-01T02:28:30+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Gjensidige Forsikring",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 15,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Gjensidige Forsikring - 15 aksjer"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Protector Forsikring",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 21,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Protector Forsikring - 21 aksjer"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Sparebank 1 Nordmøre",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 58,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Sparebank 1 Nordmøre - 58 aksjer"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Sparebank 1 SMN",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 49,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Sparebank 1 SMN - 49 aksjer"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Øre Vilt SA",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 1,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Øre Vilt SA - 1 andel"
+    },
+    {
+      "role": "Salg",
+      "body": null,
+      "organisation": "Hoegh Autoliners AS",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 230,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2026-01-13",
+      "end": null,
+      "on_leave": false,
+      "source_text": "13.01.2026    Salg      Hoegh Autoliners               AS                              230        102,5"
+    },
+    {
+      "role": "Salg",
+      "body": null,
+      "organisation": "MPC Container Ships AS",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 563,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2025-12-30",
+      "end": null,
+      "on_leave": false,
+      "source_text": "30.12.2025    Salg      MPC Container Ships            AS                              563         17,5"
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": null, \"body\": null, \"organisation\": \"Gjensidige Forsikring\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 15, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Gjensidige Forsikring - 15 aksjer\"}, {\"role\": null, \"body\": null, \"organisation\": \"Protector Forsikring\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 21, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Protector Forsikring - 21 aksjer\"}, {\"role\": null, \"body\": null, \"organisation\": \"Sparebank 1 Nordmøre\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 58, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Sparebank 1 Nordmøre - 58 aksjer\"}, {\"role\": null, \"body\": null, \"organisation\": \"Sparebank 1 SMN\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 49, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Sparebank 1 SMN - 49 aksjer\"}, {\"role\": null, \"body\": null, \"organisation\": \"Øre Vilt SA\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 1, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Øre Vilt SA - 1 andel\"}, {\"role\": \"Salg\", \"body\": null, \"organisation\": \"Hoegh Autoliners AS\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 230, \"share_percent\": null, \"held_via\": null, \"start\": \"2026-01-13\", \"end\": null, \"on_leave\": false, \"source_text\": \"13.01.2026    Salg      Hoegh Autoliners               AS                              230        102,5\"}, {\"role\": \"Salg\", \"body\": null, \"organisation\": \"MPC Container Ships AS\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 563, \"share_percent\": null, \"held_via\": null, \"start\": \"2025-12-30\", \"end\": null, \"on_leave\": false, \"source_text\": \"30.12.2025    Salg      MPC Container Ships            AS                              563         17,5\"}]}"
+}

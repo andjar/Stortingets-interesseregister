@@ -1,0 +1,138 @@
+{
+  "block_id": "c7f8e5d1d7b6f26e",
+  "person": "Brandsdal, Marie-Helene H. (A, Sogn og Fjordane)",
+  "section": "§2",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 57.3,
+  "usage": {
+    "prompt_tokens": 1964,
+    "completion_tokens": 3096,
+    "total_tokens": 5060,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2405,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-01T07:36:46+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": "Medlem",
+      "body": "formannskapet",
+      "organisation": "Årdal kommune",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Formannskapet i Årdal kommune (godtgjørelse)."
+    },
+    {
+      "role": "Medlem",
+      "body": "kommunestyret",
+      "organisation": "Årdal kommune",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Kommunestyre Årdal kommune (godtgjørelse)."
+    },
+    {
+      "role": "Medlem",
+      "body": "Utvalg for tekniske tjenester og samfunnstryggleik",
+      "organisation": null,
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Utvalg for tekniske tjenester og samfunnstryggleik (godtgjørelse)."
+    },
+    {
+      "role": "Styremedlem",
+      "body": null,
+      "organisation": "LnK",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Styremedlem LnK (godtgjørelse)."
+    },
+    {
+      "role": "Varamedlem",
+      "body": "styret",
+      "organisation": "Årdal kraftlag",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Vara styremedlem Årdal kraftlag (godtgjørelse)."
+    },
+    {
+      "role": "Styremedlem",
+      "body": null,
+      "organisation": "Sogn og Fjordane fotballkrets",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Styremedlem Sogn og Fjordane fotballkrets (ulønnet)."
+    },
+    {
+      "role": "Tillitsvalgt",
+      "body": null,
+      "organisation": "FO",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Tillitsvalgt FO (ulønnet)."
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": \"Medlem\", \"body\": \"formannskapet\", \"organisation\": \"Årdal kommune\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Formannskapet i Årdal kommune (godtgjørelse).\"}, {\"role\": \"Medlem\", \"body\": \"kommunestyret\", \"organisation\": \"Årdal kommune\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Kommunestyre Årdal kommune (godtgjørelse).\"}, {\"role\": \"Medlem\", \"body\": \"Utvalg for tekniske tjenester og samfunnstryggleik\", \"organisation\": null, \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Utvalg for tekniske tjenester og samfunnstryggleik (godtgjørelse).\"}, {\"role\": \"Styremedlem\", \"body\": null, \"organisation\": \"LnK\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Styremedlem LnK (godtgjørelse).\"}, {\"role\": \"Varamedlem\", \"body\": \"styret\", \"organisation\": \"Årdal kraftlag\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Vara styremedlem Årdal kraftlag (godtgjørelse).\"}, {\"role\": \"Styremedlem\", \"body\": null, \"organisation\": \"Sogn og Fjordane fotballkrets\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Styremedlem Sogn og Fjordane fotballkrets (ulønnet).\"}, {\"role\": \"Tillitsvalgt\", \"body\": null, \"organisation\": \"FO\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Tillitsvalgt FO (ulønnet).\"}]}"
+}

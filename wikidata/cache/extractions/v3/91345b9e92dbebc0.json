@@ -1,0 +1,68 @@
+{
+  "block_id": "91345b9e92dbebc0",
+  "person": "Hammer, Marthe (SV, Hordaland)",
+  "section": "§9",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 13.1,
+  "usage": {
+    "prompt_tokens": 1925,
+    "completion_tokens": 716,
+    "total_tokens": 2641,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 442,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-11-30T21:13:10+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": null,
+      "body": null,
+      "organisation": "KLASSEKAMPEN AS",
+      "org_number": "925350605",
+      "paid": "unknown",
+      "share_count": 1,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "KLASSEKAMPEN AS - 925 350 605 - 1 aksje til verdi av kr 1 215,72"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "PALESTINABUTIKKEN I BERGEN AS",
+      "org_number": "919672137",
+      "paid": "unknown",
+      "share_count": 2,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "PALESTINABUTIKKEN I BERGEN AS - 919 672 137 2 aksjer til en verdi av kr 5 479,48"
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": null, \"body\": null, \"organisation\": \"KLASSEKAMPEN AS\", \"org_number\": \"925350605\", \"paid\": \"unknown\", \"share_count\": 1, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"KLASSEKAMPEN AS - 925 350 605 - 1 aksje til verdi av kr 1 215,72\"}, {\"role\": null, \"body\": null, \"organisation\": \"PALESTINABUTIKKEN I BERGEN AS\", \"org_number\": \"919672137\", \"paid\": \"unknown\", \"share_count\": 2, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"PALESTINABUTIKKEN I BERGEN AS - 919 672 137 2 aksjer til en verdi av kr 5 479,48\"}]}"
+}

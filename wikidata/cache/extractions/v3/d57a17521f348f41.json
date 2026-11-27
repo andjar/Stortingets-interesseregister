@@ -1,0 +1,68 @@
+{
+  "block_id": "d57a17521f348f41",
+  "person": "Nyholt, Hege Bae (R, Sør-Trøndelag)",
+  "section": "§5",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 115.2,
+  "usage": {
+    "prompt_tokens": 1902,
+    "completion_tokens": 4344,
+    "total_tokens": 6246,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 4118,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-01T11:02:17+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Trondheim kommune",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": true,
+      "source_text": "Ulønnet permisjon hos Trondheim kommune i stortingsperioden"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Trøndelag Fylkeskommune",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2021-10",
+      "end": null,
+      "on_leave": true,
+      "source_text": "Permisjon fra vervet i Trøndelag Fylkeskommune fra Oktober 2021, mottar ikke lenger godtgjørelse fra Trøndelag Fylkeskommune"
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": null, \"body\": null, \"organisation\": \"Trondheim kommune\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": true, \"source_text\": \"Ulønnet permisjon hos Trondheim kommune i stortingsperioden\"}, {\"role\": null, \"body\": null, \"organisation\": \"Trøndelag Fylkeskommune\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2021-10\", \"end\": null, \"on_leave\": true, \"source_text\": \"Permisjon fra vervet i Trøndelag Fylkeskommune fra Oktober 2021, mottar ikke lenger godtgjørelse fra Trøndelag Fylkeskommune\"}]}"
+}

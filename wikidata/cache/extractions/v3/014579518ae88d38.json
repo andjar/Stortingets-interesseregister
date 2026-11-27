@@ -1,0 +1,110 @@
+{
+  "block_id": "014579518ae88d38",
+  "person": "Sve, Frank Edvard (FrP, Møre og Romsdal)",
+  "section": "§2",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 61.9,
+  "usage": {
+    "prompt_tokens": 1929,
+    "completion_tokens": 2557,
+    "total_tokens": 4486,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2054,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-02T00:26:15+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": "Medlem",
+      "body": "Fylkestinget",
+      "organisation": "Møre og Romsdal",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Fylkestinget i Møre og Romsdal - betalt verv"
+    },
+    {
+      "role": "Medlem",
+      "body": "Kommunestyret",
+      "organisation": "Stranda kommune",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Kommunestyret i Stranda kommune -betalt verv"
+    },
+    {
+      "role": "Medlem",
+      "body": "Utvalg",
+      "organisation": "Møre og Romsdal Fylkeskommune",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Utvalg i Møre og Romsdal Fylkeskommune- betalt verv"
+    },
+    {
+      "role": "Styremedlem",
+      "body": "styret",
+      "organisation": "Svorka Holding AS",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Styremedlem i Svorka Holding AS - betalt verv"
+    },
+    {
+      "role": "Styremedlem",
+      "body": "styret",
+      "organisation": "Torggården Butikkdrift AS",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Styremedlem Torggården Butikkdrift AS (ikke lønnet)"
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": \"Medlem\", \"body\": \"Fylkestinget\", \"organisation\": \"Møre og Romsdal\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Fylkestinget i Møre og Romsdal - betalt verv\"}, {\"role\": \"Medlem\", \"body\": \"Kommunestyret\", \"organisation\": \"Stranda kommune\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Kommunestyret i Stranda kommune -betalt verv\"}, {\"role\": \"Medlem\", \"body\": \"Utvalg\", \"organisation\": \"Møre og Romsdal Fylkeskommune\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Utvalg i Møre og Romsdal Fylkeskommune- betalt verv\"}, {\"role\": \"Styremedlem\", \"body\": \"styret\", \"organisation\": \"Svorka Holding AS\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Styremedlem i Svorka Holding AS - betalt verv\"}, {\"role\": \"Styremedlem\", \"body\": \"styret\", \"organisation\": \"Torggården Butikkdrift AS\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Styremedlem Torggården Butikkdrift AS (ikke lønnet)\"}]}"
+}

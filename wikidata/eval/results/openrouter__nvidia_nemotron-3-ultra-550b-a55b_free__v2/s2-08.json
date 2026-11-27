@@ -1,0 +1,10 @@
+{
+  "id": "§2-08",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v2",
+  "response_format": "json_schema",
+  "seconds": 34.7,
+  "served_by": "Nvidia",
+  "content": "{\"disclosures\": [{\"role\": \"Fylkestingsrepresentant\", \"organisation\": null, \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Fylkestingsrepresentant - godtgjøring\"}, {\"role\": \"Styreleder\", \"organisation\": \"Risøbank IKS\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Styreleder Risøbank IKS - godtgjøring\"}, {\"role\": \"Nestleder\", \"organisation\": \"verneområdestyret for Oksøy, Ryvingen og Flekkefjord verneområde\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Nestleder i verneområdestyret for Oksøy, Ryvingen og Flekkefjord verneområde - godtgjøring\"}, {\"role\": \"Medlem\", \"organisation\": \"nasjonalparkstyret for Raet nasjonalpark\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Medlem nasjonalparkstyret for Raet nasjonalpark - godtgjøring\"}]}"
+}

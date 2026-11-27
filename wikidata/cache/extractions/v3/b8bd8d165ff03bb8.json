@@ -1,0 +1,68 @@
+{
+  "block_id": "b8bd8d165ff03bb8",
+  "person": "Vereide, Torbjørn (A, Sogn og Fjordane)",
+  "section": "§3",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 47.5,
+  "usage": {
+    "prompt_tokens": 1980,
+    "completion_tokens": 2276,
+    "total_tokens": 4256,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1988,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-01T01:12:33+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": "Småbruker",
+      "body": null,
+      "organisation": null,
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Småbruker: Har ikkje inntekt på bruket. Pakter bort graset til naboen uten vederlag."
+    },
+    {
+      "role": "Delpost i småkraftverk",
+      "body": null,
+      "organisation": null,
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "I tilknytning til småbruket vil eg få ein delpost av eit småkraftverk der det ved byggeslutt vert eit eingangsbeløp på 200 000 i vederlag, og deretter ei fast inntekt mellom 50 000-60 000 pr år. Desse beløpa er ikkje fastsett pr dags dato ettersom kontrakta ikkje er underteikna endå."
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": \"Småbruker\", \"body\": null, \"organisation\": null, \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Småbruker: Har ikkje inntekt på bruket. Pakter bort graset til naboen uten vederlag.\"}, {\"role\": \"Delpost i småkraftverk\", \"body\": null, \"organisation\": null, \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"I tilknytning til småbruket vil eg få ein delpost av eit småkraftverk der det ved byggeslutt vert eit eingangsbeløp på 200 000 i vederlag, og deretter ei fast inntekt mellom 50 000-60 000 pr år. Desse beløpa er ikkje fastsett pr dags dato ettersom kontrakta ikkje er underteikna endå.\"}]}"
+}

@@ -1,0 +1,96 @@
+{
+  "block_id": "dbac0278e59ee056",
+  "person": "Elseth, Anette Carnarius (FrP, Akershus)",
+  "section": "§2",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 93.5,
+  "usage": {
+    "prompt_tokens": 1949,
+    "completion_tokens": 3398,
+    "total_tokens": 5347,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2955,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-11-30T20:10:39+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": "Medlem",
+      "body": "kommunestyre",
+      "organisation": "Lillestrøm kommune",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Medlem kommunestyre Lillestrøm kommune, møtegodtgjørelse"
+    },
+    {
+      "role": "Vara",
+      "body": "utvalg",
+      "organisation": "Lillestrøm kommune",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Vara utvalg Lillestrøm kommune, møtegodtgjørelse dersom det er behov for å møte."
+    },
+    {
+      "role": "Vara",
+      "body": "bedriftsforsamling",
+      "organisation": "Vinmonopolet",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Vara bedriftsforsamling Vinmonopolet, møtegodtgjørelse dersom det er behov for å møte."
+    },
+    {
+      "role": "Medlem",
+      "body": "valgkomite",
+      "organisation": "Mira IKS, Lillestrøm parkering",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Valgkomite Mira IKS, Lillestrøm parkering, møtegodtgjørelse når behov for å møte."
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": \"Medlem\", \"body\": \"kommunestyre\", \"organisation\": \"Lillestrøm kommune\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Medlem kommunestyre Lillestrøm kommune, møtegodtgjørelse\"}, {\"role\": \"Vara\", \"body\": \"utvalg\", \"organisation\": \"Lillestrøm kommune\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Vara utvalg Lillestrøm kommune, møtegodtgjørelse dersom det er behov for å møte.\"}, {\"role\": \"Vara\", \"body\": \"bedriftsforsamling\", \"organisation\": \"Vinmonopolet\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Vara bedriftsforsamling Vinmonopolet, møtegodtgjørelse dersom det er behov for å møte.\"}, {\"role\": \"Medlem\", \"body\": \"valgkomite\", \"organisation\": \"Mira IKS, Lillestrøm parkering\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Valgkomite Mira IKS, Lillestrøm parkering, møtegodtgjørelse når behov for å møte.\"}]}"
+}

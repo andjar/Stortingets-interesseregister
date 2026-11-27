@@ -1,0 +1,110 @@
+{
+  "block_id": "272511fade5544fe",
+  "person": "Wara, Tor Mikkel (FrP, Oslo)",
+  "section": "§9",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 56.1,
+  "usage": {
+    "prompt_tokens": 1931,
+    "completion_tokens": 4584,
+    "total_tokens": 6515,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 4108,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-01T01:55:16+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Vaara AS",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": 100,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Vaara AS: Eies 100 pst. av Tor Mikkel Wara."
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Himalaya Shipping Ltd",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 10000,
+      "share_percent": null,
+      "held_via": "Vaara AS",
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Selskapet eier 10000 aksjer i Himalaya Shipping Ltd, HSHP"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Frontline",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 1000,
+      "share_percent": null,
+      "held_via": "Vaara AS",
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "1000 aksjer i Frontline"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Borr drilling",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": 5000,
+      "share_percent": null,
+      "held_via": "Vaara AS",
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "5000 aksjer i Borr drilling"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "King Kenny as",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": 100,
+      "held_via": "Vaara AS",
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "King Kenny as eies 100 pst av Vaara AS."
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": null, \"body\": null, \"organisation\": \"Vaara AS\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": 100, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Vaara AS: Eies 100 pst. av Tor Mikkel Wara.\"}, {\"role\": null, \"body\": null, \"organisation\": \"Himalaya Shipping Ltd\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 10000, \"share_percent\": null, \"held_via\": \"Vaara AS\", \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Selskapet eier 10000 aksjer i Himalaya Shipping Ltd, HSHP\"}, {\"role\": null, \"body\": null, \"organisation\": \"Frontline\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 1000, \"share_percent\": null, \"held_via\": \"Vaara AS\", \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"1000 aksjer i Frontline\"}, {\"role\": null, \"body\": null, \"organisation\": \"Borr drilling\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 5000, \"share_percent\": null, \"held_via\": \"Vaara AS\", \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"5000 aksjer i Borr drilling\"}, {\"role\": null, \"body\": null, \"organisation\": \"King Kenny as\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": 100, \"held_via\": \"Vaara AS\", \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"King Kenny as eies 100 pst av Vaara AS.\"}]}"
+}

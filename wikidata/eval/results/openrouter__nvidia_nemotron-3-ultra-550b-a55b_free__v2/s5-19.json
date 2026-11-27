@@ -1,0 +1,10 @@
+{
+  "id": "§5-19",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v2",
+  "response_format": "json_schema",
+  "seconds": 17.3,
+  "served_by": "Nvidia",
+  "content": "{\"disclosures\": [{\"role\": null, \"organisation\": \"Helse Sør Øst\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": \"2025-10\", \"on_leave\": true, \"source_text\": \"Permisjon ulønnet, til oktober 2025, fra Helse Sør Øst\"}]}"
+}

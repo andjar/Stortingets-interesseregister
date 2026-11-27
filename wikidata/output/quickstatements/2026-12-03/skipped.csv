@@ -1,0 +1,681 @@
+disclosure_id,person,section,role,organisation,status,reason
+18c8a8782b00,"Trellevik, Ove (H, Hordaland)",§9,"",Aker BP,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Trellevik, Ove (H, Hordaland): owner of Aker BP (Q25434685)"
+19d479f10627,"Nilsen, Marius Arion (FrP, Aust-Agder)",§9,"",Kongsberg Gruppen ASA,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Nilsen, Marius Arion (FrP, Aust-Agder): owner of Kongsberg Gruppen ASA (Q1770909)"
+261c8f84ef30,"Vamraak, Tore Grobæk (H, Akershus)",§9,"",ARENDALS FOSSEKOMPANI ASA,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Vamraak, Tore Grobæk (H, Akershus): owner of ARENDALS FOSSEKOMPANI ASA (Q4788971)"
+274937f09567,"Bjørnstad, Sivert (FrP, Sør-Trøndelag)",§9,"",Aker BP ASA,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Bjørnstad, Sivert (FrP, Sør-Trøndelag): owner of Aker BP ASA (Q25434685)"
+3703c5886e41,"Vamraak, Tore Grobæk (H, Akershus)",§9,"",NORSK HYDRO ASA,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Vamraak, Tore Grobæk (H, Akershus): owner of NORSK HYDRO ASA (Q511031)"
+389b2588ceee,"Nilsen, Marius Arion (FrP, Aust-Agder)",§9,"",TGS ASA,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Nilsen, Marius Arion (FrP, Aust-Agder): owner of TGS ASA (Q1476386)"
+3fc688463edf,"Vamraak, Tore Grobæk (H, Akershus)",§9,"",Flekkefjord Sparebank,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Vamraak, Tore Grobæk (H, Akershus): owner of Flekkefjord Sparebank (Q64217834)"
+40d890ceac85,"Elvenes, Hårek (H, Akershus)",§9,"",Norsk Hydro ASA,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Elvenes, Hårek (H, Akershus): owner of Norsk Hydro ASA (Q511031)"
+421b48eebb28,"Bjørnstad, Sivert (FrP, Sør-Trøndelag)",§9,"",Sparebank 1 SMN,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Bjørnstad, Sivert (FrP, Sør-Trøndelag): owner of Sparebank 1 SMN (Q7573579)"
+43498b6efc20,"Vamraak, Tore Grobæk (H, Akershus)",§9,"",Arendals fossekompani ASA,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Vamraak, Tore Grobæk (H, Akershus): owner of Arendals fossekompani ASA (Q4788971)"
+4b31f20c2bfa,"Vamraak, Tore Grobæk (H, Akershus)",§9,"",ARENDALS FOSSEKOMPANI,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Vamraak, Tore Grobæk (H, Akershus): owner of ARENDALS FOSSEKOMPANI (Q4788971)"
+4bd2b4c3be92,"Borgli, Pål Morten (FrP, Rogaland)",§9,"",Høegh Autoliners ASA,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Borgli, Pål Morten (FrP, Rogaland): owner of Høegh Autoliners ASA (Q131890885)"
+4d7447f03ce9,"Bjørnstad, Sivert (FrP, Sør-Trøndelag)",§9,"",Aker Solutions ASA,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Bjørnstad, Sivert (FrP, Sør-Trøndelag): owner of Aker Solutions ASA (Q417431)"
+5209b79520d1,"Vamraak, Tore Grobæk (H, Akershus)",§9,"",ARENDALS FOSSEKOMPANI ASA,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Vamraak, Tore Grobæk (H, Akershus): owner of ARENDALS FOSSEKOMPANI ASA (Q4788971)"
+585f5eecb44c,"Bjørnstad, Sivert (FrP, Sør-Trøndelag)",§9,"",Storebrand ASA,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Bjørnstad, Sivert (FrP, Sør-Trøndelag): owner of Storebrand ASA (Q1783279)"
+5a77c83e3c0c,"Vamraak, Tore Grobæk (H, Akershus)",§9,"",BORREGAARD ASA,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Vamraak, Tore Grobæk (H, Akershus): owner of BORREGAARD ASA (Q4402290)"
+5c7c4a10d246,"Nilsen, Marius Arion (FrP, Aust-Agder)",§9,"",Autostore,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Nilsen, Marius Arion (FrP, Aust-Agder): owner of Autostore (Q106457791)"
+63a8b7844a18,"Bjørnstad, Sivert (FrP, Sør-Trøndelag)",§9,"",Norwegian Air Shuttle ASA,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Bjørnstad, Sivert (FrP, Sør-Trøndelag): owner of Norwegian Air Shuttle ASA (Q215392)"
+64431881f2bf,"Nilsen, Marius Arion (FrP, Aust-Agder)",§9,"",Storebrand,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Nilsen, Marius Arion (FrP, Aust-Agder): owner of Storebrand (Q1783279)"
+64a6c3a17d64,"Bjørnstad, Sivert (FrP, Sør-Trøndelag)",§9,"",Crayon Group Holding,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Bjørnstad, Sivert (FrP, Sør-Trøndelag): owner of Crayon Group Holding (Q11977316)"
+658a94a4bfc4,"Nilsen, Marius Arion (FrP, Aust-Agder)",§9,"",Autostore,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Nilsen, Marius Arion (FrP, Aust-Agder): owner of Autostore (Q106457791)"
+685786eb208a,"Vamraak, Tore Grobæk (H, Akershus)",§9,"",VEIDEKKE ASA,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Vamraak, Tore Grobæk (H, Akershus): owner of VEIDEKKE ASA (Q7918631)"
+6b436d01e0a2,"Elvenes, Hårek (H, Akershus)",§9,"",Norsk Hydro,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Elvenes, Hårek (H, Akershus): owner of Norsk Hydro (Q511031)"
+6bc87ffde04e,"Sivertsen, Kristoffer (FrP, Rogaland)",§9,"",Aker Horizons ASA,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Sivertsen, Kristoffer (FrP, Rogaland): owner of Aker Horizons ASA (Q105975773)"
+6fd9da4f5ff4,"Kjølmoen, Per Vidar (A, Møre og Romsdal)",§9,"",Sunndal sparebank,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Kjølmoen, Per Vidar (A, Møre og Romsdal): owner of Sunndal sparebank (Q11960931)"
+70fa810dd350,"Tybring-Gjedde, Christian (Uav, Oslo)",§9,"",SnowCastle Games,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Tybring-Gjedde, Christian (Uav, Oslo): owner of SnowCastle Games (Q122335277)"
+73e8659617e4,"Bjørnstad, Sivert (FrP, Sør-Trøndelag)",§9,"",Sparebank 1 SMN,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Bjørnstad, Sivert (FrP, Sør-Trøndelag): owner of Sparebank 1 SMN (Q7573579)"
+751724657bc5,"Nilsen, Marius Arion (FrP, Aust-Agder)",§9,"",Autostore AS,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Nilsen, Marius Arion (FrP, Aust-Agder): owner of Autostore AS (Q106457791)"
+78625d98964b,"Vamraak, Tore Grobæk (H, Akershus)",§9,"",Arendals fossekompani ASA,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Vamraak, Tore Grobæk (H, Akershus): owner of Arendals fossekompani ASA (Q4788971)"
+796ad2b95b2d,"Kjølmoen, Per Vidar (A, Møre og Romsdal)",§9,"",Norsk Hydro,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Kjølmoen, Per Vidar (A, Møre og Romsdal): owner of Norsk Hydro (Q511031)"
+7a6dae1490cd,"Borgli, Pål Morten (FrP, Rogaland)",§9,"",Autostore AS,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Borgli, Pål Morten (FrP, Rogaland): owner of Autostore AS (Q106457791)"
+7a9f1915fb8e,"Elvenes, Hårek (H, Akershus)",§9,"",Aker BP AS,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Elvenes, Hårek (H, Akershus): owner of Aker BP AS (Q25434685)"
+7b37aba7bd66,"Elvenes, Hårek (H, Akershus)",§9,"",Norsk Hydro ASA,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Elvenes, Hårek (H, Akershus): owner of Norsk Hydro ASA (Q511031)"
+7e035df8f73a,"Thoresen, Kim (SV, Møre og Romsdal)",§2,"",Møre og Romsdal fylkesting,not_on_wikidata,role not matched in roles.csv: ''
+7fc5e89d242f,"Vamraak, Tore Grobæk (H, Akershus)",§9,"",TELENOR ASA,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Vamraak, Tore Grobæk (H, Akershus): owner of TELENOR ASA (Q845632)"
+87e9aef77187,"Nilsen, Marius Arion (FrP, Aust-Agder)",§9,"",Klaveness Combination Carriers AS,not_on_wikidata,extraction flagged: ORG_NOT_IN_TEXT
+88af62e8f75a,"Bjørnstad, Sivert (FrP, Sør-Trøndelag)",§9,"",Norwegian Air Shuttle,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Bjørnstad, Sivert (FrP, Sør-Trøndelag): owner of Norwegian Air Shuttle (Q215392)"
+8d6e894c75f4,"Elvenes, Hårek (H, Akershus)",§9,"",Aker BP,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Elvenes, Hårek (H, Akershus): owner of Aker BP (Q25434685)"
+8eefbf7c8e62,"Kjølmoen, Per Vidar (A, Møre og Romsdal)",§9,"",Okea,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Kjølmoen, Per Vidar (A, Møre og Romsdal): owner of Okea (Q25425861)"
+8ff537a3fe9f,"Vamraak, Tore Grobæk (H, Akershus)",§9,"",NORSK HYDRO ASA,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Vamraak, Tore Grobæk (H, Akershus): owner of NORSK HYDRO ASA (Q511031)"
+922975c14dd4,"Kristiansen, Jørgen H. (KrF, Aust-Agder)",§9,"",Scatec ASA,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Kristiansen, Jørgen H. (KrF, Aust-Agder): owner of Scatec ASA (Q7430576)"
+9a70a9270fbe,"Vamraak, Tore Grobæk (H, Akershus)",§9,"",ARENDALS FOSSEKOMPANI,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Vamraak, Tore Grobæk (H, Akershus): owner of ARENDALS FOSSEKOMPANI (Q4788971)"
+9c553cf361d0,"Trellevik, Ove (H, Hordaland)",§9,"",Aker BP,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Trellevik, Ove (H, Hordaland): owner of Aker BP (Q25434685)"
+9ca663f7bacf,"Elvenes, Hårek (H, Akershus)",§9,"",Norsk Hydro ASA,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Elvenes, Hårek (H, Akershus): owner of Norsk Hydro ASA (Q511031)"
+a471161c2ea1,"Kjølmoen, Per Vidar (A, Møre og Romsdal)",§9,"",Fabege AB,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Kjølmoen, Per Vidar (A, Møre og Romsdal): owner of Fabege AB (Q1390136)"
+a6fa5c8eea60,"Vamraak, Tore Grobæk (H, Akershus)",§9,"",ARENDALS FOSSEKOMPANI,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Vamraak, Tore Grobæk (H, Akershus): owner of ARENDALS FOSSEKOMPANI (Q4788971)"
+aa8a2db1d42d,"Vamraak, Tore Grobæk (H, Akershus)",§9,"",Flekkefjord Sparebank,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Vamraak, Tore Grobæk (H, Akershus): owner of Flekkefjord Sparebank (Q64217834)"
+ab0f46343dd3,"Vamraak, Tore Grobæk (H, Akershus)",§9,"",Norsk Hydro ASA,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Vamraak, Tore Grobæk (H, Akershus): owner of Norsk Hydro ASA (Q511031)"
+ade1567640ee,"Njåstad, Helge André (FrP, Hordaland)",§9,"",DOF Group,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Njåstad, Helge André (FrP, Hordaland): owner of DOF Group (Q5205861)"
+ae049a6b78a8,"Bjørnstad, Sivert (FrP, Sør-Trøndelag)",§9,"",Crayon Group Holding,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Bjørnstad, Sivert (FrP, Sør-Trøndelag): owner of Crayon Group Holding (Q11977316)"
+b2f7453003eb,"Bjørnstad, Sivert (FrP, Sør-Trøndelag)",§9,"",Höegh Autoliners ASA,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Bjørnstad, Sivert (FrP, Sør-Trøndelag): owner of Höegh Autoliners ASA (Q131890885)"
+b3ee16d7a103,"Nilsen, Marius Arion (FrP, Aust-Agder)",§9,"",Kongsberg Gruppen,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Nilsen, Marius Arion (FrP, Aust-Agder): owner of Kongsberg Gruppen (Q1770909)"
+b45d7881a6ca,"Vamraak, Tore Grobæk (H, Akershus)",§9,"",ARENDALS FOSSEKOMPANI,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Vamraak, Tore Grobæk (H, Akershus): owner of ARENDALS FOSSEKOMPANI (Q4788971)"
+b9ab7aa9a5a7,"Kjølmoen, Per Vidar (A, Møre og Romsdal)",§9,"",Borregaard ASA,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Kjølmoen, Per Vidar (A, Møre og Romsdal): owner of Borregaard ASA (Q4402290)"
+b9f46c83fd09,"Trellevik, Ove (H, Hordaland)",§9,"",Okea,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Trellevik, Ove (H, Hordaland): owner of Okea (Q25425861)"
+bb782ec2c425,"Njåstad, Helge André (FrP, Hordaland)",§9,"",Norsk Hydro,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Njåstad, Helge André (FrP, Hordaland): owner of Norsk Hydro (Q511031)"
+be445a63da0b,"Vamraak, Tore Grobæk (H, Akershus)",§9,"",Arendals fossekompani ASA,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Vamraak, Tore Grobæk (H, Akershus): owner of Arendals fossekompani ASA (Q4788971)"
+bf8652457d45,"Bjørnstad, Sivert (FrP, Sør-Trøndelag)",§9,"",Aker BP ASA,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Bjørnstad, Sivert (FrP, Sør-Trøndelag): owner of Aker BP ASA (Q25434685)"
+bfc9eeb8f307,"Nilsen, Marius Arion (FrP, Aust-Agder)",§9,"",Kongsberg Gruppen ASA,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Nilsen, Marius Arion (FrP, Aust-Agder): owner of Kongsberg Gruppen ASA (Q1770909)"
+c1fe1f1a6314,"Eilertsen, Kristian August (FrP, Troms)",§9,"",BlueNord,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Eilertsen, Kristian August (FrP, Troms): owner of BlueNord (Q13653905)"
+c2a84007bf80,"Bjørnstad, Sivert (FrP, Sør-Trøndelag)",§9,"",Norwegian Air Shuttle ASA,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Bjørnstad, Sivert (FrP, Sør-Trøndelag): owner of Norwegian Air Shuttle ASA (Q215392)"
+c65535af68e5,"Næss, Jørn Inge (FrP, Telemark)",§5,"",Skien kommune,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Næss, Jørn Inge (FrP, Telemark): employer Skien kommune (Q2272)"
+c694ae225098,"Vamraak, Tore Grobæk (H, Akershus)",§9,"",BORREGAARD ASA,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Vamraak, Tore Grobæk (H, Akershus): owner of BORREGAARD ASA (Q4402290)"
+c6de74e86d49,"Bjørnstad, Sivert (FrP, Sør-Trøndelag)",§9,"",Belships ASA,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Bjørnstad, Sivert (FrP, Sør-Trøndelag): owner of Belships ASA (Q816182)"
+c7db4da120c2,"Bjørnstad, Sivert (FrP, Sør-Trøndelag)",§9,"",Yara ASA,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Bjørnstad, Sivert (FrP, Sør-Trøndelag): owner of Yara ASA (Q901886)"
+cc25440ea236,"Nilsen, Marius Arion (FrP, Aust-Agder)",§9,"",Autostore AS,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Nilsen, Marius Arion (FrP, Aust-Agder): owner of Autostore AS (Q106457791)"
+cdae077e17dd,"Nilsen, Marius Arion (FrP, Aust-Agder)",§9,"",Kongsberg Gruppen,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Nilsen, Marius Arion (FrP, Aust-Agder): owner of Kongsberg Gruppen (Q1770909)"
+ce3217073de0,"Njåstad, Helge André (FrP, Hordaland)",§9,"",Austevoll Seafood AS,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Njåstad, Helge André (FrP, Hordaland): owner of Austevoll Seafood AS (Q11959708)"
+d2f5cb2e3bb7,"Sivertsen, Kristoffer (FrP, Rogaland)",§9,"",Take-Two Interactive Software,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Sivertsen, Kristoffer (FrP, Rogaland): owner of Take-Two Interactive Software (Q94933)"
+d3941d2c3113,"Schou, Ingjerd (H, Østfold)",§5,"",Helse Sør Øst,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Schou, Ingjerd (H, Østfold): employer Helse Sør Øst (Q7570642)"
+d540c6485e78,"Bjørnstad, Sivert (FrP, Sør-Trøndelag)",§9,"",Crayon Group Holding ASA,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Bjørnstad, Sivert (FrP, Sør-Trøndelag): owner of Crayon Group Holding ASA (Q11977316)"
+d75a3c44c6b6,"Nilsen, Marius Arion (FrP, Aust-Agder)",§9,"",Vend Marketplaces,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Nilsen, Marius Arion (FrP, Aust-Agder): owner of Vend Marketplaces (Q1309851)"
+dbc6bccd1aa2,"Vamraak, Tore Grobæk (H, Akershus)",§9,"",ARENDALS FOSSEKOMPANI ASA,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Vamraak, Tore Grobæk (H, Akershus): owner of ARENDALS FOSSEKOMPANI ASA (Q4788971)"
+dbf21482061a,"Bjørnstad, Sivert (FrP, Sør-Trøndelag)",§9,"",Veidekke ASA,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Bjørnstad, Sivert (FrP, Sør-Trøndelag): owner of Veidekke ASA (Q7918631)"
+dd894aa5f0ca,"Vamraak, Tore Grobæk (H, Akershus)",§9,"",Arendals fossekompani ASA,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Vamraak, Tore Grobæk (H, Akershus): owner of Arendals fossekompani ASA (Q4788971)"
+dfedc8580648,"Kristiansen, Jørgen H. (KrF, Aust-Agder)",§5,"",Sparebank 1 Sør-Norge ASA,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Kristiansen, Jørgen H. (KrF, Aust-Agder): employer Sparebank 1 Sør-Norge ASA (Q124155619)"
+e0606730bfee,"Elvenes, Hårek (H, Akershus)",§9,"",Aker BP ASA,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Elvenes, Hårek (H, Akershus): owner of Aker BP ASA (Q25434685)"
+e2485adc61f8,"Bjørnstad, Sivert (FrP, Sør-Trøndelag)",§9,"",Storebrand ASA,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Bjørnstad, Sivert (FrP, Sør-Trøndelag): owner of Storebrand ASA (Q1783279)"
+e5266ae350c3,"Bjørnstad, Sivert (FrP, Sør-Trøndelag)",§9,"",Hoegh Autoliners ASA,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Bjørnstad, Sivert (FrP, Sør-Trøndelag): owner of Hoegh Autoliners ASA (Q131890885)"
+e560b045ef02,"Nilsen, Marius Arion (FrP, Aust-Agder)",§9,"",Kongsberg Maritime,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Nilsen, Marius Arion (FrP, Aust-Agder): owner of Kongsberg Maritime (Q4574129)"
+e68df8dbe76b,"Nilsen, Marius Arion (FrP, Aust-Agder)",§9,"",Kongsberg Gruppen,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Nilsen, Marius Arion (FrP, Aust-Agder): owner of Kongsberg Gruppen (Q1770909)"
+ebe4efb44d3c,"Kjølmoen, Per Vidar (A, Møre og Romsdal)",§9,"",Golar LNG,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Kjølmoen, Per Vidar (A, Møre og Romsdal): owner of Golar LNG (Q5578424)"
+ec8178fa775c,"Kjølmoen, Per Vidar (A, Møre og Romsdal)",§9,"",Zaptec,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Kjølmoen, Per Vidar (A, Møre og Romsdal): owner of Zaptec (Q30260160)"
+ec87e7759d81,"Bjørnstad, Sivert (FrP, Sør-Trøndelag)",§9,"",Lerøy Seafood Group ASA,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Bjørnstad, Sivert (FrP, Sør-Trøndelag): owner of Lerøy Seafood Group ASA (Q19379243)"
+ed2a2a380600,"Nilsen, Marius Arion (FrP, Aust-Agder)",§9,"",Storebrand ASA,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Nilsen, Marius Arion (FrP, Aust-Agder): owner of Storebrand ASA (Q1783279)"
+ed9ce42917a6,"Kristiansen, Jørgen H. (KrF, Aust-Agder)",§5,"",Sparebank 1 Sør-Norge ASA,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Kristiansen, Jørgen H. (KrF, Aust-Agder): employer Sparebank 1 Sør-Norge ASA (Q124155619)"
+ef4fc40063ad,"Elvenes, Hårek (H, Akershus)",§9,"",Norsk Hydro,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Elvenes, Hårek (H, Akershus): owner of Norsk Hydro (Q511031)"
+f23ddc112933,"Vamraak, Tore Grobæk (H, Akershus)",§9,"",ARENDALS FOSSEKOMPANI ASA,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Vamraak, Tore Grobæk (H, Akershus): owner of ARENDALS FOSSEKOMPANI ASA (Q4788971)"
+f826c63f907b,"Elvenes, Hårek (H, Akershus)",§9,"",Aker BP,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Elvenes, Hårek (H, Akershus): owner of Aker BP (Q25434685)"
+fa6a8f06ca92,"Vamraak, Tore Grobæk (H, Akershus)",§9,"",Arendals fossekompani ASA,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Vamraak, Tore Grobæk (H, Akershus): owner of Arendals fossekompani ASA (Q4788971)"
+fb74b744c98d,"Bjørnstad, Sivert (FrP, Sør-Trøndelag)",§9,"",Norwegian Air Shuttle,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Bjørnstad, Sivert (FrP, Sør-Trøndelag): owner of Norwegian Air Shuttle (Q215392)"
+355fdebccaa6,"Fosser, Lars Vegard (Sp, Østfold)",§2,2. nestleder,Østfold Senterparti,not_on_wikidata,role not matched in roles.csv: '2. nestleder'
+579007639eff,"Haarr, Margrethe (Sp, Hedmark)",§2,2. varamedlem,Kongsvinger kommune,not_on_wikidata,role not matched in roles.csv: '2. varamedlem'
+dc5bde0a17b4,"Akselsen, Ulvar (A, Hordaland)",§2,4. vararepresentant,Stord kommune,not_on_wikidata,role not matched in roles.csv: '4. vararepresentant'
+6598eda4f3c7,"Lystad, Rita Hirsum (A, Akershus)",§4,adm. direktør,Studentsamskipnaden i Østfold,ended_still_open,person left the register: no snapshot to bound the end
+f727a7b50a92,"Sivertsen, Kristoffer (FrP, Rogaland)",§3,advokat,Elden Advokatfirma,not_on_wikidata,section §3 not in WD$qs_sections
+568dd8163d86,"Askjer, Hans Edvard (KrF, Telemark)",§5,Ansatt,Modulservice AS,ended_still_open,several statements Q25427191 P39 Q2824523 on Wikidata: QuickStatements can't pick the right one; edit Q25427191-9d182c47-4c13-cee7-d6ae-3c53ab780463 by hand
+63cb778a41a6,"Linnestad, Anne Kristine (H, Akershus)",§6,Ansatt,Nordre Follo kommune,not_on_wikidata,section §6 not in WD$qs_sections
+c5fdad306f3f,"Ostad, Torunn (H, Aust-Agder)",§4,ansatt,Agder fylkeskommune,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Ostad, Torunn (H, Aust-Agder): employer Agder fylkeskommune (Q100707270)"
+ed837869f8d6,"Funderud, Kjerstin Wøyen (Sp, Østfold)",§5,Ansatt,Skatteetaten,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Funderud, Kjerstin Wøyen (Sp, Østfold): employer Skatteetaten (Q6515524)"
+6fe7736de0da,"Sundnes, Trine Lise (A, Oslo)",§6,Ansettelsesforhold,Landsorganisasjonen i Norge,not_on_wikidata,section §6 not in WD$qs_sections
+299239ef7e89,"Solberg, Erna (H, Hordaland)",§3,Avtale om memoarer,Kagge Forlag,not_on_wikidata,section §3 not in WD$qs_sections
+101a8845131d,"Tajik, Hadia (A, Rogaland)",§3,Bidragsyter,NRK P2,not_on_wikidata,section §3 not in WD$qs_sections
+f16a6687f59b,"Tajik, Hadia (A, Rogaland)",§3,Bidragsyter,NRK P2,not_on_wikidata,section §3 not in WD$qs_sections
+fb056fd0ca23,"Lysbakken, Audun (SV, Hordaland)",§3,Bokanmelder,Bergens Tidende,not_on_wikidata,section §3 not in WD$qs_sections
+37cc8089a1b2,"Brenna, Tonje (A, Akershus)",§3,Bokutgivelse,J.M. Stenersens forlag,not_on_wikidata,section §3 not in WD$qs_sections
+95e428127763,"Tajik, Hadia (A, Rogaland)",§3,Bokutgivelse,Tiden Norsk Forlag,not_on_wikidata,section §3 not in WD$qs_sections
+9afaa494e2df,"Solberg, Erna (H, Hordaland)",§3,Bokutgivelse,Kagge Forlag,not_on_wikidata,section §3 not in WD$qs_sections
+c4e66c539e1f,"Tajik, Hadia (A, Rogaland)",§3,Bokutgivelse,Tiden Norsk Forlag,not_on_wikidata,section §3 not in WD$qs_sections
+e2c680fc414e,"Abdi, Hashim (A, Østfold)",§2,by styremedlem,Fredrikstad kommune,not_on_wikidata,role not matched in roles.csv: 'by styremedlem'
+3cb218a436b5,"Vea, Marit (V, Oslo)",§2,Byråd for miljø og samferdsel,Oslo kommune,not_on_wikidata,role not matched in roles.csv: 'Byråd for miljø og samferdsel'
+1746c693bac5,"Solberg, Eirik Lae (H, Oslo)",§2,Bystyremedlem,Oslo kommune,ended_still_open,person left the register: no snapshot to bound the end
+18c60c98c5f5,"Farahmand, Mahmoud (H, Telemark)",§2,Bystyremedlem,Porsgrunn kommune,not_on_wikidata,role not matched in roles.csv: 'Bystyremedlem'
+2f181b25e3e0,"Sivertsen, Kristoffer (FrP, Rogaland)",§2,Bystyremedlem,Stavanger kommune,not_on_wikidata,role not matched in roles.csv: 'Bystyremedlem'
+588af8d3f249,"Næss, Marianne Klever (H, Østfold)",§2,Bystyremedlem,Fredrikstad kommune,not_on_wikidata,role not matched in roles.csv: 'Bystyremedlem'
+7bc5d6ec55a3,"Farahmand, Mahmoud (H, Telemark)",§2,Bystyremedlem,Porsgrunn kommune,not_on_wikidata,role not matched in roles.csv: 'Bystyremedlem'
+8b9bb410a80f,"Laabak, Bjørnar (FrP, Østfold)",§2,Bystyremedlem,Fredrikstad kommune,not_on_wikidata,role not matched in roles.csv: 'Bystyremedlem'
+a827b69113d0,"Eidesen, Tor Inge (Sp, Rogaland)",§2,Bystyremedlem,Haugesund kommune,not_on_wikidata,role not matched in roles.csv: 'Bystyremedlem'
+f79ae9a6aa52,"Eidesen, Tor Inge (Sp, Rogaland)",§2,Bystyremedlem,Haugesund kommune,not_on_wikidata,role not matched in roles.csv: 'Bystyremedlem'
+20f7fceea47f,"Nordli, Ramani (A, Aust-Agder)",§2,Bystyrerepresentant,Arendal kommune,not_on_wikidata,extraction flagged: SOURCE_NOT_IN_TEXT
+afa18ce78dde,"Kierulf, Lavrans (FrP, Buskerud)",§2,Bystyrerepresentant,Drammen kommune,not_on_wikidata,role not matched in roles.csv: 'Bystyrerepresentant'
+2f36e6c68a3b,"Røkkum, Naomi Ichihara (V, Oslo)",§4,Daglig leder /CEO,Construction City Cluster,ended_still_open,person left the register: no snapshot to bound the end
+33418d885b89,"Martini, Ole-Ansger Nepomuk (V, Sogn og Fjordane)",§2,Delegat,Velferdstinget Vest,not_on_wikidata,role not matched in roles.csv: 'Delegat'
+869618472b4a,"Hoksrud, Bård (FrP, Telemark)",§3,Deltakelse,TVNorge,not_on_wikidata,section §3 not in WD$qs_sections
+ea44da885c45,"Kaski, Kari Elisabeth (SV, Oslo)",§3,Deltakelse,TVNorge,not_on_wikidata,section §3 not in WD$qs_sections
+fd7a3917856c,"Hoksrud, Bård (FrP, Telemark)",§3,Deltakelse,TVNorge,not_on_wikidata,section §3 not in WD$qs_sections
+041da99f3433,"Høgestøl, Sofie (V, Oslo)",§3,Deltaker,Alle mot alle,not_on_wikidata,section §3 not in WD$qs_sections
+204736c306bd,"Trettebergstuen, Anette (A, Hedmark)",§3,Deltaker,Kompani Lauritzen,not_on_wikidata,section §3 not in WD$qs_sections
+2464b81aa022,"Tajik, Hadia (A, Rogaland)",§3,Deltaker,Nordisk Banijay,not_on_wikidata,section §3 not in WD$qs_sections
+53c1f9458260,"Tajik, Hadia (A, Rogaland)",§3,Deltaker,Seefood TV,not_on_wikidata,section §3 not in WD$qs_sections
+8dce3b554932,"Kristjánsson, Mímir (R, Rogaland)",§3,Deltaker,Alle mot alle,not_on_wikidata,section §3 not in WD$qs_sections
+9a88dae1e4ab,"Trettebergstuen, Anette (A, Hedmark)",§3,Deltaker,TVNorge,not_on_wikidata,section §3 not in WD$qs_sections
+c03d94b37b69,"Kristjánsson, Mímir (R, Rogaland)",§3,Deltaker,24 stjerners julekalender,not_on_wikidata,section §3 not in WD$qs_sections
+cc48cff9cffc,"Raja, Abid (V, Akershus)",§3,Deltaker,Maskorama,not_on_wikidata,section §3 not in WD$qs_sections
+f579c58a5664,"Trettebergstuen, Anette (A, Hedmark)",§3,Deltaker,Alle Mot Alle,not_on_wikidata,section §3 not in WD$qs_sections
+f8831b954c52,"Bollestad, Olaug Vervik (KrF, Rogaland)",§3,Deltaker,Monster Entertainment AS,not_on_wikidata,section §3 not in WD$qs_sections
+9d8be6336638,"Tajik, Hadia (A, Rogaland)",§3,Deltaker på TV-program,Seefood TV,not_on_wikidata,section §3 not in WD$qs_sections
+c39e735bd5d9,"Tajik, Hadia (A, Rogaland)",§3,Deltaker på TV-program,Nordisk Banijay,not_on_wikidata,section §3 not in WD$qs_sections
+023dd3792861,"Østeberg, Karsten (A, Hedmark)",§3,Eier,Karsten Østeberg,not_on_wikidata,section §3 not in WD$qs_sections
+98d3bf7ca0f3,"Poppe, Haagen (H, Aust-Agder)",§3,Eier,Haagen Poppe,not_on_wikidata,section §3 not in WD$qs_sections
+a4d6ddb0c12e,"Molvær, Monica (H, Møre og Romsdal)",§3,Eier,Enkeltmannsforetak,not_on_wikidata,section §3 not in WD$qs_sections
+d086b0426607,"Trettebergstuen, Anette (A, Hedmark)",§3,Eier,Trettebergstuen,not_on_wikidata,section §3 not in WD$qs_sections
+e9c315fcf0f6,"Usland, Birte (A, Vest-Agder)",§3,Eier,Enkeltmannsforetak,not_on_wikidata,section §3 not in WD$qs_sections
+44945a2199e9,"Lagesen, May Britt (A, Nord-Trøndelag)",§2,Eierrepresentant,Filminvest,not_on_wikidata,role not matched in roles.csv: 'Eierrepresentant'
+6d98b38a30a1,"Lagesen, May Britt (A, Nord-Trøndelag)",§2,Eierrepresentant,Trøndelag Teater,not_on_wikidata,role not matched in roles.csv: 'Eierrepresentant'
+70c9fa1be8b9,"Larsen, Erlend (H, Vestfold)",§3,eneeier,E-forlag,not_on_wikidata,section §3 not in WD$qs_sections
+6fa9c5ad37e1,"Helleland, Linda Hofstad (H, Sør-Trøndelag)",§6,Engasjement,Thon Hotels,not_on_wikidata,section §6 not in WD$qs_sections
+2fed6be6d7cf,"Brekke, Camilla Maria (A, Vestfold)",§2,Fast medlem,Holmestrand kommune,not_on_wikidata,role not matched in roles.csv: 'Fast medlem'
+3a98982427e5,"Brekke, Camilla Maria (A, Vestfold)",§2,Fast medlem,Holmestrand kommune,not_on_wikidata,role not matched in roles.csv: 'Fast medlem'
+86714a980a84,"Haugen, Line Marlene (FrP, Telemark)",§2,Fast medlem,Notodden kommune,not_on_wikidata,role not matched in roles.csv: 'Fast medlem'
+94081ea3bb23,"Brekke, Camilla Maria (A, Vestfold)",§2,Fast medlem,Holmestrand kommune,not_on_wikidata,role not matched in roles.csv: 'Fast medlem'
+b9bc66348b49,"Haugen, Line Marlene (FrP, Telemark)",§2,Fast medlem,Notodden kommune,not_on_wikidata,role not matched in roles.csv: 'Fast medlem'
+dd67b55c3086,"Haugen, Line Marlene (FrP, Telemark)",§2,Fast medlem,Notodden kommune,not_on_wikidata,role not matched in roles.csv: 'Fast medlem'
+60951b3f88d9,"Myrvold, Hans Inge (Sp, Hordaland)",§2,fast representant,Kvinnherad kommune,not_on_wikidata,role not matched in roles.csv: 'fast representant'
+b4d08491ff90,"Vereide, Torbjørn (A, Sogn og Fjordane)",§2,folkevald,Vestland Fylkeskommune,not_on_wikidata,role not matched in roles.csv: 'folkevald'
+0fdb7a17a06a,"Østensen, Kai Steffen (A, Vest-Agder)",§2,Folkevalgt,Agder fylkesting,not_on_wikidata,role not matched in roles.csv: 'Folkevalgt'
+4edbcf436647,"Østensen, Kai Steffen (A, Vest-Agder)",§2,Folkevalgt,Agder fylkesting,not_on_wikidata,role not matched in roles.csv: 'Folkevalgt'
+59ca66f855e1,"Stokkebø, Aleksander (H, Rogaland)",§2,Folkevalgt,Stavanger kommune,not_on_wikidata,role not matched in roles.csv: 'Folkevalgt'
+6a3109f53a2e,"Kylland, Oddbjørn (Sp, Aust-Agder)",§2,Folkevalgt,Lillesand kommune,not_on_wikidata,role not matched in roles.csv: 'Folkevalgt'
+6d8d102c042f,"Tønnesen, Berit (A, Møre og Romsdal)",§2,Folkevalgt,Kristiansund kommune,not_on_wikidata,role not matched in roles.csv: 'Folkevalgt'
+a377d2880341,"Østensen, Kai Steffen (A, Vest-Agder)",§2,Folkevalgt,Agder fylkesting,not_on_wikidata,role not matched in roles.csv: 'Folkevalgt'
+ac6e8bc545a9,"Kylland, Oddbjørn (Sp, Aust-Agder)",§2,Folkevalgt,AGDER FYLKESKOMMUNE,not_on_wikidata,role not matched in roles.csv: 'Folkevalgt'
+0592dfb4f490,"Raja, Abid (V, Akershus)",§3,Foredragsholder,Skedsmo kommune,not_on_wikidata,section §3 not in WD$qs_sections
+0d59a5c3b250,"Lysbakken, Audun (SV, Hordaland)",§3,Foredragsholder,Litteraturhuset i Trondheim,not_on_wikidata,section §3 not in WD$qs_sections
+3afb5ce6a95f,"Tajik, Hadia (A, Rogaland)",§3,Foredragsholder,SR-Bank,not_on_wikidata,section §3 not in WD$qs_sections
+49d9d2a4197b,"Raja, Abid (V, Akershus)",§3,Foredragsholder,Z-event,not_on_wikidata,extraction flagged: SOURCE_NOT_IN_TEXT
+79719bcd8e36,"Raja, Abid (V, Akershus)",§3,Foredragsholder,Festiviteten Haugesund,not_on_wikidata,section §3 not in WD$qs_sections
+853d18873815,"Raja, Abid (V, Akershus)",§3,Foredragsholder,Confex,not_on_wikidata,section §3 not in WD$qs_sections
+b552c8758d19,"Raja, Abid (V, Akershus)",§3,Foredragsholder,Maskorama,not_on_wikidata,section §3 not in WD$qs_sections
+ca17d0eb65fb,"Tajik, Hadia (A, Rogaland)",§3,Foredragsholder,NRK P2,not_on_wikidata,section §3 not in WD$qs_sections
+0d6c69aa7793,"Brenna, Tonje (A, Akershus)",§3,Forfatter,Kagge Forlag,not_on_wikidata,section §3 not in WD$qs_sections
+1661eba76860,"Giske, Trond (A, Sør-Trøndelag)",§3,Forfatter,Kagge Forlag AS,not_on_wikidata,section §3 not in WD$qs_sections
+2e4964459144,"Tajik, Hadia (A, Rogaland)",§3,Forfatter,Tiden Norsk Forlag,not_on_wikidata,section §3 not in WD$qs_sections
+3548db38ee9d,"Kristjánsson, Mímir (R, Rogaland)",§3,Forfatter,Kagge forlag,not_on_wikidata,section §3 not in WD$qs_sections
+36bc698af4e5,"Kristjánsson, Mímir (R, Rogaland)",§3,Forfatter,Forlaget Manifest,not_on_wikidata,section §3 not in WD$qs_sections
+3cc4fcd3ba89,"Kristjánsson, Mímir (R, Rogaland)",§3,Forfatter,Kagge Forlag,not_on_wikidata,section §3 not in WD$qs_sections
+52349e235fac,"Tajik, Hadia (A, Rogaland)",§3,Forfatter,Lydbokforlaget,not_on_wikidata,section §3 not in WD$qs_sections
+5c0fbc138f32,"Solberg, Erna (H, Hordaland)",§3,Forfatter,Kagge Forlag,not_on_wikidata,section §3 not in WD$qs_sections
+67573c2bf247,"Solberg, Erna (H, Hordaland)",§3,Forfatter,Kagge Forlag,not_on_wikidata,section §3 not in WD$qs_sections
+70c54a527274,"Kristjánsson, Mímir (R, Rogaland)",§3,Forfatter,Kagge forlag,not_on_wikidata,section §3 not in WD$qs_sections
+965f341b01b3,"Tajik, Hadia (A, Rogaland)",§3,Forfatter,Gyldendal Norsk Forlag,not_on_wikidata,section §3 not in WD$qs_sections
+980647868d4a,"Tajik, Hadia (A, Rogaland)",§3,Forfatter,Tiden Norsk Forlag,not_on_wikidata,section §3 not in WD$qs_sections
+9983c580527c,"Kristjánsson, Mímir (R, Rogaland)",§3,Forfatter,Manifest forlag,not_on_wikidata,section §3 not in WD$qs_sections
+9fb80470b960,"Kristjánsson, Mímir (R, Rogaland)",§3,Forfatter,Kagge forlag,not_on_wikidata,section §3 not in WD$qs_sections
+dad41f1646c3,"Øvstegård, Freddy André (SV, Østfold)",§3,Forfatter,Forlaget Manifest,not_on_wikidata,section §3 not in WD$qs_sections
+eda08c6b1bd6,"Listhaug, Sylvi (FrP, Møre og Romsdal)",§3,Forfatter,Kagge Forlag,not_on_wikidata,section §3 not in WD$qs_sections
+f48215165241,"Høgestøl, Sofie (V, Oslo)",§3,Forfatter,Bergens Tidende,not_on_wikidata,section §3 not in WD$qs_sections
+0c3695f698c5,"Gunaratnam, Kamzy (A, Oslo)",§3,Forfatteroppdrag,OsloMet,not_on_wikidata,section §3 not in WD$qs_sections
+98c6b4d0daee,"Larsen, Erlend (H, Vestfold)",§4,forlag,E-forlag,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Larsen, Erlend (H, Vestfold): employer E-forlag (Q12309191)"
+de455b125ab0,"Larsen, Erlend (H, Vestfold)",§3,forlag,E-forlag,not_on_wikidata,section §3 not in WD$qs_sections
+0b1e2b21cf6a,"Eidesen, Tor Inge (Sp, Rogaland)",§2,Formannskapsmedlem,Haugesund kommune,not_on_wikidata,role not matched in roles.csv: 'Formannskapsmedlem'
+3b4185ea74e3,"Eidesen, Tor Inge (Sp, Rogaland)",§2,Formannskapsmedlem,Haugesund kommune,not_on_wikidata,role not matched in roles.csv: 'Formannskapsmedlem'
+59d474b34fb6,"Kristjánsson, Mímir (R, Rogaland)",§2,Formannskapsmedlem,Stavanger kommune,not_on_wikidata,role not matched in roles.csv: 'Formannskapsmedlem'
+5cf015389fd0,"Røed, Even A. (A, Buskerud)",§2,Formannskapsmedlem,Kongsberg kommune,not_on_wikidata,role not matched in roles.csv: 'Formannskapsmedlem'
+733d21ca1d53,"Laabak, Bjørnar (FrP, Østfold)",§2,Formannskapsmedlem,Fredrikstad kommune,not_on_wikidata,role not matched in roles.csv: 'Formannskapsmedlem'
+ca4a59e9e2f9,"Lagesen, May Britt (A, Nord-Trøndelag)",§2,formannskapsmedlem,Steinkjer kommune,not_on_wikidata,role not matched in roles.csv: 'formannskapsmedlem'
+e3f2fbb931be,"Bjørnstad, Kjersti (Sp, Oppland)",§2,Formannskapsmedlem,Gjøvik kommune,not_on_wikidata,role not matched in roles.csv: 'Formannskapsmedlem'
+fb351870376f,"Sætre, Yngve (H, Hedmark)",§2,Formannskapsmedlem,Elverum kommune,not_on_wikidata,role not matched in roles.csv: 'Formannskapsmedlem'
+d934e9519633,"Anti, Nancy P. (Sp, Finnmark)",§3,Freelance tolk,Domstoladministrasjonen,not_on_wikidata,section §3 not in WD$qs_sections
+ee3237c99eca,"Tajik, Hadia (A, Rogaland)",§3,Fremedragsholder,SR-Bank,not_on_wikidata,section §3 not in WD$qs_sections
+b0c2a202584b,"Kierulf, Henrik Gottfries (H, Sør-Trøndelag)",§2,frikjøpt politiker,Trøndelag fylkesting,not_on_wikidata,role not matched in roles.csv: 'frikjøpt politiker'
+45b0b0c5bfa8,"Pederssen, Tonje Lavik (FrP, Akershus)",§2,Fylkeråd for finans og organisasjon,Akershus fylkeskommune,not_on_wikidata,role not matched in roles.csv: 'Fylkeråd for finans og organisasjon'
+fd8211e2b354,"Prestbakmo, Ivar B. (Sp, Troms)",§2,Fylkesordfører,Troms og Finnmark fylkeskommune,not_on_wikidata,role not matched in roles.csv: 'Fylkesordfører'
+2675d1307791,"Staahle, Tom (FrP, Akershus)",§2,Fylkesråd for finans,Akershus,not_on_wikidata,role not matched in roles.csv: 'Fylkesråd for finans'
+bc9f7542015e,"Schytz, Solveig (V, Akershus)",§2,"Fylkesråd for plan, kulturminner, klima og miljø",Akershus,not_on_wikidata,"role not matched in roles.csv: 'Fylkesråd for plan, kulturminner, klima og miljø'"
+e0e49ee697ae,"Sæle, Lise-May (H, Hordaland)",§2,Fylkestingsmedlem,Vestland fylkeskommune,not_on_wikidata,role not matched in roles.csv: 'Fylkestingsmedlem'
+e6c171aaa8dc,"Ytrevik, Sebastian Saltrø (FrP, Vestfold)",§2,Fylkestingsmedlem,Vestfold fylkeskommune,not_on_wikidata,role not matched in roles.csv: 'Fylkestingsmedlem'
+da5fd671db49,"Myhr, Ingrid Tønseth (A, Oppland)",§2,Fylkestingspolitiker,Innlandet Fylkeskommune,not_on_wikidata,role not matched in roles.csv: 'Fylkestingspolitiker'
+0f3132905a35,"Klovning, Marte Eide (A, Rogaland)",§2,Fylkestingsrepresentant,Rogaland Fylkeskommune,not_on_wikidata,role not matched in roles.csv: 'Fylkestingsrepresentant'
+338a92ef5972,"Ostad, Torunn (H, Aust-Agder)",§2,Fylkestingsrepresentant,Agder,not_on_wikidata,role not matched in roles.csv: 'Fylkestingsrepresentant'
+52d90e5da29d,"Alvær, Konstanse Marie (A, Telemark)",§2,Fylkestingsrepresentant,Telemark fylkesting,not_on_wikidata,role not matched in roles.csv: 'Fylkestingsrepresentant'
+5cc1777bce15,"Prestbakmo, Ivar B. (Sp, Troms)",§2,Fylkestingsrepresentant,Troms og Finnmark fylkeskommune,not_on_wikidata,role not matched in roles.csv: 'Fylkestingsrepresentant'
+6ab4e5a7902e,"Kierulf, Lavrans (FrP, Buskerud)",§2,Fylkestingsrepresentant,Buskerud fylkeskommune,not_on_wikidata,role not matched in roles.csv: 'Fylkestingsrepresentant'
+842da606e5c9,"Rem, Lars (FrP, Oppland)",§2,Fylkestingsrepresentant,Innlandet fylke,not_on_wikidata,role not matched in roles.csv: 'Fylkestingsrepresentant'
+998bb600490a,"Gulli, Georg (KrF, Aust-Agder)",§2,Fylkestingsrepresentant,Agder Fylkeskommune,not_on_wikidata,role not matched in roles.csv: 'Fylkestingsrepresentant'
+a0d5f6375c19,"Staahle, Tom (FrP, Akershus)",§2,Fylkestingsrepresentant,Akershus,not_on_wikidata,extraction flagged: SOURCE_NOT_IN_TEXT
+ada5263f5a9c,"Kleveland, Kathrine (Sp, Vestfold)",§2,Fylkestingsrepresentant,Vestfold og Telemark fylkeskommune,not_on_wikidata,role not matched in roles.csv: 'Fylkestingsrepresentant'
+c3c7ddd1ece6,"Kollbotn, Terje (R, Hordaland)",§2,Fylkestingsrepresentant,Vestland Fylke,not_on_wikidata,role not matched in roles.csv: 'Fylkestingsrepresentant'
+c6676cbaa86e,"Rønaasen, Ole Mathias (Sp, Hedmark)",§2,Fylkestingsrepresentant,Innlandet Fylkeskommune,not_on_wikidata,role not matched in roles.csv: 'Fylkestingsrepresentant'
+d24d4028c3df,"Eriksen, Even (A, Hedmark)",§2,fylkestingsrepresentant,Innlandet fylkeskommune,not_on_wikidata,role not matched in roles.csv: 'fylkestingsrepresentant'
+edbe09bdbf9e,"Høyum-Eriksen, Torunn (H, Aust-Agder)",§2,Fylkestingsrepresentant,Agder,not_on_wikidata,role not matched in roles.csv: 'Fylkestingsrepresentant'
+04d84ba909ab,"Mikkelsen, Camilla Renate (R, Troms)",§2,Fylkestingsvara,Troms fylkesting,not_on_wikidata,role not matched in roles.csv: 'Fylkestingsvara'
+247f50921329,"Arff, Andreas (FrP, Aust-Agder)",§2,Fylkesutvalgsmedlem,Agder Fylke,not_on_wikidata,role not matched in roles.csv: 'Fylkesutvalgsmedlem'
+cad0bff3b599,"Rønaasen, Ole Mathias (Sp, Hedmark)",§2,Fylkesutvalgsmedlem,Innlandet Fylkeskommune,not_on_wikidata,role not matched in roles.csv: 'Fylkesutvalgsmedlem'
+7c24c7b6c8dd,"Fiksdal, Anne Marie (FrP, Møre og Romsdal)",§2,Fylkesvaraordfører,Møre og Romsdal Fylkeskommune,not_on_wikidata,role not matched in roles.csv: 'Fylkesvaraordfører'
+05d58fe0352e,"Fiskaa, Ingrid (SV, Rogaland)",§2,Første vara,Time kommune,not_on_wikidata,role not matched in roles.csv: 'Første vara'
+5bb3f04c0d53,"Tajik, Hadia (A, Rogaland)",§3,Gjestekommentator,Aftenposten,not_on_wikidata,section §3 not in WD$qs_sections
+c63c9b708e55,"Høgestøl, Sofie (V, Oslo)",§3,Gjestekommentator,Bergens Tidende,not_on_wikidata,section §3 not in WD$qs_sections
+931ddccc4868,"Tajik, Hadia (A, Rogaland)",§3,Gjesteskribent,Aftenposten,not_on_wikidata,section §3 not in WD$qs_sections
+24e2674f47f7,"Schytz, Solveig (V, Akershus)",§2,Gruppeleder,Viken Fylkeskommune,not_on_wikidata,role not matched in roles.csv: 'Gruppeleder'
+34e579537c71,"Haugen, Line Marlene (FrP, Telemark)",§2,Gruppeleder,Notodden kommune,not_on_wikidata,role not matched in roles.csv: 'Gruppeleder'
+6dcd1148eaf9,"Hofsøy, Marta (A, Troms)",§2,Gruppeleder,Tromsø Arbeiderparti,not_on_wikidata,role not matched in roles.csv: 'Gruppeleder'
+7e761f8d3ef4,"Høyum-Eriksen, Torunn (H, Aust-Agder)",§2,gruppeleder,Agder,not_on_wikidata,role not matched in roles.csv: 'gruppeleder'
+7fecef04646d,"Høyer-Berntsen, Mirell (SV, Vest-Agder)",§4,gruppeleder,Agder fylkeskommune,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Høyer-Berntsen, Mirell (SV, Vest-Agder): employer Agder fylkeskommune (Q100707270)"
+8af0bbae049d,"Lagesen, May Britt (A, Nord-Trøndelag)",§2,Gruppeleder,Steinkjer kommune,not_on_wikidata,role not matched in roles.csv: 'Gruppeleder'
+8e7cfe837fca,"Hammer, Marthe (SV, Hordaland)",§2,gruppeleder,Vestland fylke,not_on_wikidata,role not matched in roles.csv: 'gruppeleder'
+923ddc37b05b,"Olsen, Dagfinn Henrik (FrP, Nordland)",§2,Gruppeleder,Nordland fylkeskommune,not_on_wikidata,role not matched in roles.csv: 'Gruppeleder'
+9912e4e07804,"Holm, Fredrik (H, Østfold)",§2,Gruppeleder,Halden kommune,not_on_wikidata,role not matched in roles.csv: 'Gruppeleder'
+ae0614a7a698,"Heien, Åse Kristina (SV, Østfold)",§2,Gruppeleder,Indre Østfold kommune,not_on_wikidata,role not matched in roles.csv: 'Gruppeleder'
+b4bbfab85b11,"Ostad, Torunn (H, Aust-Agder)",§2,gruppeleder,Agder,not_on_wikidata,role not matched in roles.csv: 'gruppeleder'
+ca6f6cd23b8d,"Bjørnsen, Kari Sofie (H, Akershus)",§2,Gruppeleder,Akershus fylkesting,not_on_wikidata,role not matched in roles.csv: 'Gruppeleder'
+de81161de684,"Pederssen, Tonje Lavik (FrP, Akershus)",§2,Gruppeleder,FrP,not_on_wikidata,role not matched in roles.csv: 'Gruppeleder'
+f5e2a9e02799,"Eidesen, Tor Inge (Sp, Rogaland)",§2,Gruppeleder,Haugesund kommune,not_on_wikidata,role not matched in roles.csv: 'Gruppeleder'
+66f8a0957368,"Hallem, Torgrim Hogstad (V, Nord-Trøndelag)",§2,Gruppenleder,Stjørdal kommune,not_on_wikidata,extraction flagged: SOURCE_NOT_IN_TEXT
+1b35c0d3c577,"Madland, Tove Elise (A, Rogaland)",§6,helsefagarbeider,Stavanger kommune,not_on_wikidata,section §6 not in WD$qs_sections
+cbde8d09fe7c,"Tajik, Hadia (A, Rogaland)",§3,Honorar for gjestekommentarer,Aftenposten,not_on_wikidata,section §3 not in WD$qs_sections
+d30065a6657b,"Tajik, Hadia (A, Rogaland)",§3,Honorar for oppdrag,NRK P2,not_on_wikidata,section §3 not in WD$qs_sections
+80842a4eb4bd,"Tajik, Hadia (A, Rogaland)",§3,Honorar for tale,SR-Bank,not_on_wikidata,section §3 not in WD$qs_sections
+e452e0394084,"Kylland, Oddbjørn (Sp, Aust-Agder)",§3,Innehaver,ODDBJØRN KYLLAND,not_on_wikidata,section §3 not in WD$qs_sections
+63af3f9036b4,"Jonsterhaug, Martin Virkesdal (FrP, Hordaland)",§9,Kjøp,DOF Group,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Jonsterhaug, Martin Virkesdal (FrP, Hordaland): owner of DOF Group (Q5205861)"
+7e5b168831a6,"Borgli, Pål Morten (FrP, Rogaland)",§9,Kjøp,Autostore,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Borgli, Pål Morten (FrP, Rogaland): owner of Autostore (Q106457791)"
+8009e7f67c38,"Jonsterhaug, Martin Virkesdal (FrP, Hordaland)",§9,Kjøp,Nordic Semiconductor,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Jonsterhaug, Martin Virkesdal (FrP, Hordaland): owner of Nordic Semiconductor (Q3425637)"
+994e0fb736af,"Jonsterhaug, Martin Virkesdal (FrP, Hordaland)",§9,Kjøp,Nordic Semiconductor,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Jonsterhaug, Martin Virkesdal (FrP, Hordaland): owner of Nordic Semiconductor (Q3425637)"
+9f6a50a6730e,"Borgli, Pål Morten (FrP, Rogaland)",§9,Kjøp,Hoegh Autoliner,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Borgli, Pål Morten (FrP, Rogaland): owner of Hoegh Autoliner (Q15966759)"
+ad1ca8503810,"Borgli, Pål Morten (FrP, Rogaland)",§9,Kjøp,Autostore,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Borgli, Pål Morten (FrP, Rogaland): owner of Autostore (Q106457791)"
+c79e5d27dcd8,"Borgli, Pål Morten (FrP, Rogaland)",§9,Kjøp,Hoegh Autoliner,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Borgli, Pål Morten (FrP, Rogaland): owner of Hoegh Autoliner (Q15966759)"
+f9292a4242e3,"Jonsterhaug, Martin Virkesdal (FrP, Hordaland)",§9,Kjøp,Nordic Semiconductor,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Jonsterhaug, Martin Virkesdal (FrP, Hordaland): owner of Nordic Semiconductor (Q3425637)"
+4778a6a4aca6,"Tajik, Hadia (A, Rogaland)",§3,Kolumnist,Aftenposten,not_on_wikidata,section §3 not in WD$qs_sections
+53d1f333ee1b,"Høgestøl, Sofie (V, Oslo)",§3,Kommentator,Bergens Tidende,not_on_wikidata,section §3 not in WD$qs_sections
+093f78a682a6,"Lagesen, May Britt (A, Nord-Trøndelag)",§2,kommunestyremedlem,Steinkjer kommune,not_on_wikidata,role not matched in roles.csv: 'kommunestyremedlem'
+1bfeb5b5a498,"Lindov, Ahmed (A, Vest-Agder)",§2,Kommunestyremedlem,Kvinesdal kommune,not_on_wikidata,role not matched in roles.csv: 'Kommunestyremedlem'
+1dc62287a34a,"Aasrud, Rigmor (A, Oppland)",§2,Kommunestyremedlem,Gran kommune,not_on_wikidata,role not matched in roles.csv: 'Kommunestyremedlem'
+4779e0b1789f,"Ytrevik, Sebastian Saltrø (FrP, Vestfold)",§2,Kommunestyremedlem,Larvik Kommune,not_on_wikidata,role not matched in roles.csv: 'Kommunestyremedlem'
+52f3bf9939d3,"Stokkebø, Aleksander (H, Rogaland)",§2,kommunestyremedlem,Stavanger kommune,not_on_wikidata,role not matched in roles.csv: 'kommunestyremedlem'
+749aaf7bf0ca,"Sætre, Yngve (H, Hedmark)",§2,Kommunestyremedlem,Elverum kommune,not_on_wikidata,role not matched in roles.csv: 'Kommunestyremedlem'
+a2a594d97e34,"Greni, Heidi (Sp, Sør-Trøndelag)",§2,Kommunestyremedlem,Holtålen kommune,not_on_wikidata,role not matched in roles.csv: 'Kommunestyremedlem'
+aa022a3a8051,"Lauvås, Stein Erik (A, Østfold)",§2,Kommunestyremedlem,Marker Kommune,not_on_wikidata,role not matched in roles.csv: 'Kommunestyremedlem'
+b34dba4daf4a,"Røed, Even A. (A, Buskerud)",§2,Kommunestyremedlem,Kongsberg kommune,not_on_wikidata,role not matched in roles.csv: 'Kommunestyremedlem'
+b983a6fd47de,"Aasrud, Rigmor (A, Oppland)",§2,Kommunestyremedlem,Gran kommune,not_on_wikidata,role not matched in roles.csv: 'Kommunestyremedlem'
+da5d6e35f0fd,"Bjørnstad, Kjersti (Sp, Oppland)",§2,kommunestyremedlem,Gjøvik kommune,not_on_wikidata,role not matched in roles.csv: 'kommunestyremedlem'
+e875811bd46d,"Staahle, Tom (FrP, Akershus)",§2,Kommunestyremedlem,Ullensaker kommune,not_on_wikidata,role not matched in roles.csv: 'Kommunestyremedlem'
+f3e1d61c50d0,"Kristjánsson, Mímir (R, Rogaland)",§2,Kommunestyremedlem,Stavanger kommune,not_on_wikidata,role not matched in roles.csv: 'Kommunestyremedlem'
+018536bb0ae2,"Sætran, Siv (Sp, Nord-Trøndelag)",§2,Kommunestyrerepresentant,Stjørdal kommune,not_on_wikidata,extraction flagged: SOURCE_NOT_IN_TEXT
+120b7b1c6451,"Hallem, Torgrim Hogstad (V, Nord-Trøndelag)",§2,kommunestyrerepresentant,Stjørdal kommune,not_on_wikidata,extraction flagged: SOURCE_NOT_IN_TEXT
+14cffa1ddf2e,"Grøthe, Maren (Sp, Sør-Trøndelag)",§2,kommunestyrerepresentant,Melhus Kommune,not_on_wikidata,role not matched in roles.csv: 'kommunestyrerepresentant'
+1b6a96715892,"Stenvaag, Hanne Beate (R, Troms)",§2,Kommunestyrerepresentant,Tromsø kommune,not_on_wikidata,role not matched in roles.csv: 'Kommunestyrerepresentant'
+2bc3f43c687f,"Fiksdal, Anne Marie (FrP, Møre og Romsdal)",§2,Kommunestyrerepresentant,Vestnes Kommune,not_on_wikidata,role not matched in roles.csv: 'Kommunestyrerepresentant'
+4616160caf2b,"Fosser, Lars Vegard (Sp, Østfold)",§2,Kommunestyrerepresentant,Rakkestad kommune,not_on_wikidata,role not matched in roles.csv: 'Kommunestyrerepresentant'
+62e8486d0703,"Heien, Åse Kristina (SV, Østfold)",§2,Kommunestyrerepresentant,Indre Østfold kommune,not_on_wikidata,role not matched in roles.csv: 'Kommunestyrerepresentant'
+6f99f1ab0943,"Myren, Kirsten Helen (Sp, Vest-Agder)",§2,Kommunestyrerepresentant,Vegårshei kommune,not_on_wikidata,role not matched in roles.csv: 'Kommunestyrerepresentant'
+7d0cd624da57,"Eriksen, Even (A, Hedmark)",§2,kommunestyrerepresentant,Trysil kommune,not_on_wikidata,role not matched in roles.csv: 'kommunestyrerepresentant'
+8aa3946577e5,"Aaland, Bente Irene (A, Hedmark)",§2,Kommunestyrerepresentant,Elverum kommune,not_on_wikidata,role not matched in roles.csv: 'Kommunestyrerepresentant'
+8b64c1bd23b5,"Sand, Reidar (SV, Rogaland)",§2,Kommunestyrerepresentant,Suldal Kommune,not_on_wikidata,role not matched in roles.csv: 'Kommunestyrerepresentant'
+8f878a7dc20f,"Stuestøl, Julie E. (MDG, Vestfold)",§2,kommunestyrerepresentant,Tønsberg kommune,not_on_wikidata,role not matched in roles.csv: 'kommunestyrerepresentant'
+93097dab9857,"Iversen, Geir Adelsten (Sp, Finnmark)",§2,Kommunestyrerepresentant,Hasvik kommune,not_on_wikidata,role not matched in roles.csv: 'Kommunestyrerepresentant'
+9ebf153c59bb,"Jakobsen, Benjamin (A, Hordaland)",§2,Kommunestyrerepresentant,Askøy kommune,not_on_wikidata,role not matched in roles.csv: 'Kommunestyrerepresentant'
+be40bdbff184,"Skramstad, Haakon (Sp, Akershus)",§2,kommunestyrerepresentant,Eidsvoll kommune,not_on_wikidata,role not matched in roles.csv: 'kommunestyrerepresentant'
+bf88918985d4,"Prestbakmo, Ivar B. (Sp, Troms)",§2,Kommunestyrerepresentant,Salangen kommune,not_on_wikidata,role not matched in roles.csv: 'Kommunestyrerepresentant'
+eedcb0e7fbe9,"Akselsen, Ulvar (A, Hordaland)",§2,kommunestyrerepresentant,Stord kommune,not_on_wikidata,role not matched in roles.csv: 'kommunestyrerepresentant'
+f24205fe4366,"Engen-Helgheim, Jon (FrP, Buskerud)",§2,Kommunestyrerepresentant,Drammen Kommune,not_on_wikidata,role not matched in roles.csv: 'Kommunestyrerepresentant'
+ded3c4cbea40,"Kroken, Marie Kristine (MDG, Sogn og Fjordane)",§2,Kommunestyrerpresentant,Stad kommune,not_on_wikidata,role not matched in roles.csv: 'Kommunestyrerpresentant'
+5d3259b2afb3,"Helleland, Linda Hofstad (H, Sør-Trøndelag)",§3,Konsulent,Thon Hotels,not_on_wikidata,section §3 not in WD$qs_sections
+d81be95842ef,"Henriksen, Mats (FrP, Nord-Trøndelag)",§5,kontaktperson,Levanger kommune,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Henriksen, Mats (FrP, Nord-Trøndelag): employer Levanger kommune (Q216430)"
+fd48d6e8849a,"Kleveland, Kathrine (Sp, Vestfold)",§2,Kundevalgt representant,Gjensidigestiftelsen,not_on_wikidata,role not matched in roles.csv: 'Kundevalgt representant'
+06b6727b2218,"Pettersen, Tage (H, Østfold)",§2,Leder,Moss kommune,not_on_wikidata,role not matched in roles.csv: 'Leder'
+1017eb2c2229,"Tetzschner, Michael (H, Oslo)",§2,Leder,Oslo kommunes,not_on_wikidata,role not matched in roles.csv: 'Leder'
+15465c84ae68,"Hanssen, Mathias Willassen (H, Vestfold)",§2,Leder,Tønsberg kommune,not_on_wikidata,role not matched in roles.csv: 'Leder'
+1979d1b4ef98,"Wold, Henning (H, Vestfold)",§2,leder,Norsk Lektorlag,not_on_wikidata,role not matched in roles.csv: 'leder'
+1cd594c5647c,"Jønnes, Kari-Anne (H, Oppland)",§2,Leder,Sparebank 1 Ringerike Hadeland,not_on_wikidata,role not matched in roles.csv: 'Leder'
+21709ee00bc9,"Christoffersen, Lise (A, Buskerud)",§2,Leder,SOS-barnebyer,not_on_wikidata,role not matched in roles.csv: 'Leder'
+34137e56aa5d,"Fredheim, Lasse Anfinsen (H, Rogaland)",§2,Leder,Rogaland Fylkeskommune,not_on_wikidata,role not matched in roles.csv: 'Leder'
+3d2315df6e90,"Sanner, Jan Tore (H, Akershus)",§2,Leder,Arkivet freds- og menneskerettighetssenter,not_on_wikidata,role not matched in roles.csv: 'Leder'
+41cb45a45f59,"Bjørnsen, Kari Sofie (H, Akershus)",§2,Leder,Akershus Høyre,not_on_wikidata,role not matched in roles.csv: 'Leder'
+4d983b91431b,"Busch, Isak Veierud (A, Sør-Trøndelag)",§2,Leder,Røros bergstad og circumferensen,not_on_wikidata,role not matched in roles.csv: 'Leder'
+4dde24aa5801,"Solberg, Torstein Tvedt (A, Rogaland)",§2,Leder,Rogaland Arbeiderparti,not_on_wikidata,role not matched in roles.csv: 'Leder'
+50eb775b947d,"Abrahamsen, Stig Atle (FrP, Hordaland)",§2,Leder,Askøy kommune,not_on_wikidata,role not matched in roles.csv: 'Leder'
+54b4f805f76b,"Fiksdal, Anne Marie (FrP, Møre og Romsdal)",§2,Leder,Møre og Romsdal Fylkeskommune,not_on_wikidata,role not matched in roles.csv: 'Leder'
+57d1bd771fab,"Hansen, Eva Kristin (A, Sør-Trøndelag)",§2,Leder,Trondheim Arbeidersamfunn,not_on_wikidata,role not matched in roles.csv: 'Leder'
+5cead454a008,"Kylland, Oddbjørn (Sp, Aust-Agder)",§2,Leder,Lillesand kommune,not_on_wikidata,role not matched in roles.csv: 'Leder'
+61d5a7e08e76,"Viljugrein, Agnes Nærland (A, Oslo)",§2,Leder,Gamle Oslo,not_on_wikidata,role not matched in roles.csv: 'Leder'
+68b8b0d63732,"Kristjánsson, Mímir (R, Rogaland)",§2,Leder,Stavanger kommune,not_on_wikidata,role not matched in roles.csv: 'Leder'
+711cebfcb15e,"Strifeldt, Bengt Rune (FrP, Finnmark)",§2,Leder,Alta kommune,not_on_wikidata,role not matched in roles.csv: 'Leder'
+72180cfe7769,"Pollestad, Geir (Sp, Rogaland)",§2,Leder,Time kommune,not_on_wikidata,role not matched in roles.csv: 'Leder'
+7b8688f505f9,"Kristjánsson, Mímir (R, Rogaland)",§2,Leder,Stavanger kommune,not_on_wikidata,role not matched in roles.csv: 'Leder'
+7c2d4f7f318a,"Nilsen, Mona (A, Nordland)",§2,Leder,Nordland Arbeiderparti,not_on_wikidata,role not matched in roles.csv: 'Leder'
+85c7837cfb1c,"Ojala, Irene (PF, Finnmark)",§2,Leder,Pasientfokus,ended_still_open,person left the register: no snapshot to bound the end
+8a770932130c,"Myrvold, Hans Inge (Sp, Hordaland)",§2,Leder,Kvinnherad kommune,not_on_wikidata,role not matched in roles.csv: 'Leder'
+930d74a78bf1,"Rønaasen, Ole Mathias (Sp, Hedmark)",§2,Leder,Grue Sparebank,not_on_wikidata,role not matched in roles.csv: 'Leder'
+955db8fa1bb2,"Viljugrein, Agnes Nærland (A, Oslo)",§2,Leder,Gamle Oslo,not_on_wikidata,role not matched in roles.csv: 'Leder'
+a2639abb0219,"Grønningen, Jan (H, Sør-Trøndelag)",§2,Leder,Stiftelsen Falstadsenteret,not_on_wikidata,role not matched in roles.csv: 'Leder'
+a8a228fa1bae,"Johansen, Jan Steinar Engeli (FrP, Møre og Romsdal)",§2,Leder,Averøy Kommune,not_on_wikidata,role not matched in roles.csv: 'Leder'
+ad20a65145ee,"Stokkebø, Aleksander (H, Rogaland)",§2,Leder,Stavanger kommune,not_on_wikidata,role not matched in roles.csv: 'Leder'
+b2ae4f3d2754,"Kvensjø, Marianne Dobak (H, Nordland)",§2,Leder,Nordland Fylkesting,not_on_wikidata,role not matched in roles.csv: 'Leder'
+b2b104507184,"Christoffersen, Lise (A, Buskerud)",§2,Leder,Strømsgodset Toppfotball,not_on_wikidata,role not matched in roles.csv: 'Leder'
+cda26617ce6b,"Gjerde, Kristin Løvaas (FrP, Buskerud)",§2,Leder,Buskerud fylkeskommune,not_on_wikidata,role not matched in roles.csv: 'Leder'
+d70daf048a3e,"Lagesen, May Britt (A, Nord-Trøndelag)",§2,Leder,Steinkjer kommune,not_on_wikidata,role not matched in roles.csv: 'Leder'
+def811f93d07,"Nordli, Ramani (A, Aust-Agder)",§2,Leder,Arendal kommune,not_on_wikidata,role not matched in roles.csv: 'Leder'
+df86b69285fb,"Aaland, Bente Irene (A, Hedmark)",§2,leder,Elverum kommune,not_on_wikidata,role not matched in roles.csv: 'leder'
+e3749a32bcaf,"Jakobsen, Benjamin (A, Hordaland)",§2,leder,Askøy kommune,not_on_wikidata,role not matched in roles.csv: 'leder'
+e68069045723,"Velle, Simen (FrP, Oslo)",§2,Leder,Fremskrittspartiets ungdom,not_on_wikidata,role not matched in roles.csv: 'Leder'
+ed4af90c9e79,"Sivertsen, Kristoffer (FrP, Rogaland)",§2,Leder,Stavanger kommune,not_on_wikidata,role not matched in roles.csv: 'Leder'
+1e75d2045163,"Johnsen, Kristin Ørmen (H, Buskerud)",§6,lederstilling,Høgskolen i Sørøst-Norge,not_on_wikidata,section §6 not in WD$qs_sections
+ebefe6d1c266,"Kollstrand, Amalie (H, Aust-Agder)",§3,Legevirksomhet,Gjerstad kommune,not_on_wikidata,section §3 not in WD$qs_sections
+4c77e99c299f,"Njåstad, Helge André (FrP, Hordaland)",§2,leiar,Austevoll kommune,not_on_wikidata,role not matched in roles.csv: 'leiar'
+4e42198cdf62,"Sæle, Lise-May (H, Hordaland)",§2,Leiar,NRK Vestland,not_on_wikidata,role not matched in roles.csv: 'Leiar'
+c02674245c31,"Sand, Reidar (SV, Rogaland)",§2,Leiar,Suldal Kommune,not_on_wikidata,role not matched in roles.csv: 'Leiar'
+f177f5693dcc,"Hoel, Oddmund (Sp)",§2,Leiar,Luster mållag,not_on_wikidata,role not matched in roles.csv: 'Leiar'
+68044c814945,"Thoresen, Kim (SV, Møre og Romsdal)",§4,Lektor og rådgiver på Bergmo ungdomsskole,Molde Kommune,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Thoresen, Kim (SV, Møre og Romsdal): employer Molde Kommune (Q104095)"
+d5467cf335e9,"Røkkum, Naomi Ichihara (V, Oslo)",§2,Lesekiosk-fadder,Foreningen !les,not_on_wikidata,role not matched in roles.csv: 'Lesekiosk-fadder'
+07ee93a23e24,"Tajik, Hadia (A, Rogaland)",§3,Lydbokutgivelse,Lydbokforlaget,not_on_wikidata,section §3 not in WD$qs_sections
+8b34ba563620,"Tajik, Hadia (A, Rogaland)",§3,Lydbokutgivelse,Gyldendal Norsk Forlag,not_on_wikidata,section §3 not in WD$qs_sections
+667f31a60001,"Fosser, Lars Vegard (Sp, Østfold)",§6,Lærer uten godkjent utdannelse,Rakkestad kommune,not_on_wikidata,section §6 not in WD$qs_sections
+00c7dbcd7495,"Abrahamsen, Stig Atle (FrP, Hordaland)",§2,Medlem,Askøy kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+018134576907,"Karlsen, Mette-Gro (A, Østfold)",§2,Medlem,Moss kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+02ea43a2cbd0,"Brabrand, Anders (A, Oppland)",§2,Medlem,Lillehammer kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+066410db2bd2,"Sve, Frank Edvard (FrP, Møre og Romsdal)",§2,Medlem,Møre og Romsdal fylkeskommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+087bb5f3fcb2,"Vamraak, Tore Grobæk (H, Akershus)",§2,Medlem,Agder fylkesting,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+09213df01e33,"Staahle, Tom (FrP, Akershus)",§2,Medlem,Ullensaker kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+09ecd732322e,"Brekke, Camilla Maria (A, Vestfold)",§2,Medlem,Holmestrand kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+0b15df8ecd84,"Schytz, Solveig (V, Akershus)",§2,Medlem,Viken Fylkeskommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+0b381593a54d,"Thorvaldsen, Carina (FrP, Telemark)",§2,Medlem,Seljord kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+0b856bf4d8ca,"Røed, Even A. (A, Buskerud)",§2,Medlem,Buskerudbyen,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+0f603f4d99c8,"Andersen, Alf Erik Bergstøl (FrP, Vest-Agder)",§2,Medlem,Agder Fylkeskommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+1376ebc76087,"Raja, Abid (V, Akershus)",§2,Medlem,SOS-barnebyer,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+1609c4629457,"Andersen, Alf Erik (FrP, Vest-Agder)",§2,Medlem,Agder Fylkeskommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+1770b3a1b3bb,"Ervik, May Helen Hetland (FrP, Rogaland)",§2,Medlem,Rogaland fylkeskommune,not_on_wikidata,extraction flagged: SOURCE_NOT_IN_TEXT
+18e52d6599d6,"Hammer, Marthe (SV, Hordaland)",§2,Medlem,Syklistenes Landsforening,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+19aee011f435,"Lauvås, Stein Erik (A, Østfold)",§2,Medlem,Marker Kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+19cb75c3b611,"Heien, Åse Kristina (SV, Østfold)",§2,Medlem,Indre Østfold kommune,not_on_wikidata,extraction flagged: SOURCE_NOT_IN_TEXT
+1a01686fb68d,"Bruflot, Sandra (H, Buskerud)",§2,Medlem,Unge Høyre,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+1c32a50c1de4,"Brekke, Camilla Maria (A, Vestfold)",§2,Medlem,Holmestrand kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+1e69e2893a15,"Karlsen, Tom Einar (A, Troms)",§2,Medlem,Harstad Kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+246fd91505d9,"Hofsøy, Marta (A, Troms)",§2,Medlem,Tromsø kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+249ed9d4635b,"Papas, Alexander (SV, Hordaland)",§2,Medlem,NRK Vestland,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+294819a3256d,"Vamraak, Tore Grobæk (H, Akershus)",§2,Medlem,Agder,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+295048604208,"Spurkeland, Charlotte (H, Hordaland)",§2,medlem,Bergen kommune,not_on_wikidata,role not matched in roles.csv: 'medlem'
+2cff98f44ec1,"Sørensen, Malin Bye (A, Oslo)",§2,Medlem,bydel Alna,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+31a7760dad46,"Hausken, Dagny Sunnanå (Sp, Rogaland)",§2,Medlem,Stavanger kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+326e1dafb868,"Nielsen, Monica (A, Finnmark)",§2,medlem,Vest Finnmark regionråd,not_on_wikidata,role not matched in roles.csv: 'medlem'
+33482e80bb7c,"Bjørlo, Alfred Jens (V, Sogn og Fjordane)",§2,Medlem,United World College Red Cross Nordic,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+36c502858594,"Karlsen, Tom Einar (A, Troms)",§2,Medlem,Harstad Kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+3733022b587a,"Karlsen, Tom Einar (A, Troms)",§2,Medlem,Harstad Kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+375ec2f609eb,"Strand, Marit Knutsdatter (Sp, Oppland)",§2,Medlem,Voksenopplæringsforbundet,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+3791afee8196,"Sætran, Siv (Sp, Nord-Trøndelag)",§2,Medlem,Stjørdal kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+37bf554b89cb,"Røsholt, Helene (H, Telemark)",§2,medlem,Skien Dalen skipsselskap,not_on_wikidata,role not matched in roles.csv: 'medlem'
+398531988615,"Karlsen, Tom Einar (A, Troms)",§2,Medlem,Harstad Kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+3a361889e245,"Røsholt, Helene (H, Telemark)",§2,medlem,Skien kommune,not_on_wikidata,role not matched in roles.csv: 'medlem'
+3a9b351f970e,"Wold, Morten (FrP, Buskerud)",§2,Medlem,Modum kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+3b2adf68d1fe,"Mossleth, Siv (Sp, Nordland)",§2,Medlem,Den norske Helsingforskomite,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+3ba0d242816b,"Imrik, Maria (A, Østfold)",§2,Medlem,Fredrikstad kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+3d4e9bd2431e,"Gjerde, Kristin Løvaas (FrP, Buskerud)",§2,Medlem,Buskerud fylkeskommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+3ee9ff6df786,"Sand, Reidar (SV, Rogaland)",§2,Medlem,Rogaland Fylkeskommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+40be2cefd045,"Viljugrein, Agnes Nærland (A, Oslo)",§2,Medlem,Gamle Oslo,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+4262779fcaba,"Strifeldt, Bengt Rune (FrP, Finnmark)",§2,Medlem,Alta kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+460de346b17a,"Haarr, Margrethe (Sp, Hedmark)",§2,Medlem,Kongsvinger kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+4625ab367e9c,"Haarr, Margrethe (Sp, Hedmark)",§2,Medlem,Kongsvinger kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+4a5fbbd7c642,"Gulati, Himanshu (FrP, Akershus)",§2,Medlem,5ire,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+4cbccb28ec9b,"Lagesen, May Britt (A, Nord-Trøndelag)",§2,Medlem,den nordiske investeringsbanken,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+4d26fcd21c1d,"Akselsen, Ulvar (A, Hordaland)",§2,medlem,Stord kommune,not_on_wikidata,role not matched in roles.csv: 'medlem'
+4ea8ad6ad2c4,"Ervik, May Helen Hetland (FrP, Rogaland)",§2,Medlem,Eigersund kommune,not_on_wikidata,extraction flagged: SOURCE_NOT_IN_TEXT
+503c5b247223,"Haarr, Margrethe (Sp, Hedmark)",§2,Medlem,Kongsvinger kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+50feb5da295b,"Gjerde, Kristin Løvaas (FrP, Buskerud)",§2,Medlem,Drammen kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+531ada962e53,"Christoffersen, Lise (A, Buskerud)",§2,Medlem,Viken idrettskrets,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+54458a19285e,"Hamnes, Skjalg (Sp, Nordland)",§2,Medlem,Evenes kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+5898ea2b4de9,"Strifeldt, Bengt Rune (FrP, Finnmark)",§2,Medlem,Alta kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+59e5f06c8ef4,"Haarr, Margrethe (Sp, Hedmark)",§2,Medlem,Innlandet fylkeskommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+5c72eff75afe,"Gjerde, Kristin Løvaas (FrP, Buskerud)",§2,Medlem,Drammen kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+6173f0b3dc7f,"Karlsen, Tom Einar (A, Troms)",§2,Medlem,Harstad Kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+61b45f98055e,"Holte, Beathe Beckstrøm (FrP, Aust-Agder)",§2,Medlem,Lillesand kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+61d2c89f6cd8,"Fiksdal, Anne Marie (FrP, Møre og Romsdal)",§2,Medlem,Vestnes Kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+62a2d1fde39a,"Røsholt, Helene (H, Telemark)",§2,medlem,Skien Kommune,not_on_wikidata,role not matched in roles.csv: 'medlem'
+63667127b7ca,"Stokkebø, Aleksander (H, Rogaland)",§2,Medlem,Stavanger kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+63f2aab2343c,"Kylland, Oddbjørn (Sp, Aust-Agder)",§2,Medlem,Lillesand kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+66385b5db14a,"Brabrand, Anders (A, Oppland)",§2,Medlem,Innlandet fylkeskommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+6b9fb9c0dd93,"Sve, Frank Edvard (FrP, Møre og Romsdal)",§2,Medlem,Stranda kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+6ce92773961e,"Kroken, Marie Kristine (MDG, Sogn og Fjordane)",§2,Medlem,Stad kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+6d447417d0fe,"Lagesen, May Britt (A, Nord-Trøndelag)",§2,Medlem,Steinkjer kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+6f8d53c6c21d,"Røsholt, Helene (H, Telemark)",§2,medlem,Skien kommune,not_on_wikidata,role not matched in roles.csv: 'medlem'
+707e4ab6ec7d,"Gjerde, Kristin Løvaas (FrP, Buskerud)",§2,Medlem,Buskerud fylkeskommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+71b40112b7cd,"Kristjánsson, Mímir (R, Rogaland)",§2,Medlem,Stavanger kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+72354a480782,"Hofsøy, Marta (A, Troms)",§2,Medlem,Troms fylkesting,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+72cb65c7c655,"Alvær, Konstanse Marie (A, Telemark)",§2,Medlem,Telemark fylkeskommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+76349da46991,"Høgestøl, Sofie (V, Oslo)",§4,medlem,Kunnskapsdepartementet,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Høgestøl, Sofie (V, Oslo): employer Kunnskapsdepartementet (Q1769657)"
+76b2eb5afb7a,"Sveian, Ole Herman (Sp, Sør-Trøndelag)",§2,Medlem,Sparebank 1 SMN,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+76e618829d23,"Ervik, May Helen Hetland (FrP, Rogaland)",§2,Medlem,Eigersund kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+776f20693926,"Pollestad, Geir (Sp, Rogaland)",§2,Medlem,Time kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+7a0d36778875,"Wold, Morten (FrP, Buskerud)",§2,Medlem,Modum kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+7dcc82f6d2ee,"Sivertsen, Kristoffer (FrP, Rogaland)",§2,Medlem,Stavanger kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+822f44805fb2,"Støre, Jonas Gahr (A, Oslo)",§2,Medlem,LO-AP,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+8506ad400f25,"Fiskaa, Ingrid (SV, Rogaland)",§2,Medlem,Time kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+8576c1529548,"Wiborg, Erlend (FrP, Østfold)",§2,Medlem,Moss kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+88358eff85ae,"Gjerde, Kristin Løvaas (FrP, Buskerud)",§2,Medlem,Drammen kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+8aa56e3dc56b,"Urbø, Olav (Sp, Telemark)",§2,Medlem,Telemark fylkesting,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+8c366ee0a833,"Ervik, May Helen Hetland (FrP, Rogaland)",§2,Medlem,Eigersund kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+904a0c50166f,"Tangen, Joakim Myklebost (FrP, Møre og Romsdal)",§2,Medlem,Gjemnes kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+905c68d3437c,"Kylland, Oddbjørn (Sp, Aust-Agder)",§2,Medlem,Lillesand kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+90f7092519b6,"Brekke, Camilla Maria (A, Vestfold)",§2,Medlem,Holmestrand kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+9150e227f493,"Thoresen-Vestre, Kim (SV, Møre og Romsdal)",§2,Medlem,Møre og Romsdal fylkeskommune,not_on_wikidata,extraction flagged: ORG_NOT_IN_TEXT
+94fd756e86f8,"Røsholt, Helene (H, Telemark)",§2,medlem,Skien kommune,not_on_wikidata,role not matched in roles.csv: 'medlem'
+952fac1a2d8f,"Kjerstad, Birgit Oline (SV, Møre og Romsdal)",§2,Medlem,Ålesund Kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+95555cbad8fb,"Ellingsen, Cato Brunvand (SV, Oslo)",§2,Medlem,Søndre Nordstrand,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+9646890c6d0a,"Ervik, May Helen Hetland (FrP, Rogaland)",§2,Medlem,Rogaland fylkeskommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+988dcb65eb37,"Nygård, Jon-Ivar (A, Østfold)",§2,Medlem,Fredrikstad,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+9aa6e288c083,"Myren, Kirsten Helen (Sp, Vest-Agder)",§2,Medlem,Vegårshei kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+9ba3998affb5,"Thoresen-Vestre, Kim (SV, Møre og Romsdal)",§2,Medlem,Møre og Romsdal fylkeskommune,not_on_wikidata,extraction flagged: ORG_NOT_IN_TEXT
+9c041085371d,"Ytrevik, Sebastian Saltrø (FrP, Vestfold)",§2,Medlem,Larvik Kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+9db4a6a77030,"Ellingsen, Cato Brunvand (SV, Oslo)",§2,Medlem,Oslo kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+9e0e8169a53a,"Gjerde, Kristin Løvaas (FrP, Buskerud)",§2,Medlem,Drammen kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+9fe332005fe5,"Hanssen, Mathias Willassen (H, Vestfold)",§2,Medlem,Tønsberg kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+a1a592b3c218,"Njåstad, Helge André (FrP, Hordaland)",§2,Medlem,Austevoll kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+a23fd92b5a58,"Brekke, Camilla Maria (A, Vestfold)",§2,Medlem,Gjøklep ungdomsskole,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+a2b5208c54be,"Haarr, Margrethe (Sp, Hedmark)",§2,Medlem,Kongsvinger kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+a3a376ef134e,"Hoksrud, Bård (FrP, Telemark)",§2,Medlem,Bamble kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+a3f957705f4a,"Johansen, Jan Steinar Engeli (FrP, Møre og Romsdal)",§2,Medlem,Averøy Kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+a4229f06cebb,"Staahle, Tom (FrP, Akershus)",§2,Medlem,Ullensaker kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+a762276ee431,"Røed, Even A. (A, Buskerud)",§2,Medlem,Kongsberg kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+a85e4ef6c753,"Imrik, Maria (A, Østfold)",§2,Medlem,Fredrikstad kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+acbe80ddf589,"Kleveland, Kathrine (Sp, Vestfold)",§2,Medlem,Vestfoldmuseene IKS,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+acce1e208983,"Søreide, Ine Eriksen (H, Oslo)",§2,Medlem,Center for European Policy Analysis,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+af1306c50b80,"Njåstad, Helge André (FrP, Hordaland)",§2,Medlem,Austevoll kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+b00e36152201,"Sve, Frank Edvard (FrP, Møre og Romsdal)",§2,Medlem,Møre og Romsdal Fylkeskommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+b07626a51d94,"Gjerde, Kristin Løvaas (FrP, Buskerud)",§2,Medlem,Drammen kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+b0d84798723d,"Næss, Jørn Inge (FrP, Telemark)",§2,Medlem,Skien kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+b2b907157bea,"Haarr, Margrethe (Sp, Hedmark)",§2,Medlem,Innlandet fylkeskommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+b4ed4944b14d,"Horrigmo, Aase Marthe J. (H, Vest-Agder)",§2,Medlem,Europabevegelsen,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+b77bb9fd23f9,"Kleveland, Kathrine (Sp, Vestfold)",§2,Medlem,Kringkastingsrådet,not_on_wikidata,extraction flagged: SOURCE_NOT_IN_TEXT
+b82ab79d17a5,"Sve, Frank Edvard (FrP, Møre og Romsdal)",§2,Medlem,Stranda kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+b9b6fd622b4c,"Valderhaug, Harry (KrF, Møre og Romsdal)",§2,Medlem,Giske kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+bc9473c2ba4b,"Hofsøy, Marta (A, Troms)",§2,Medlem,Troms fylkesting,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+bd173f84a5ad,"Valderhaug, Harry (KrF, Møre og Romsdal)",§2,Medlem,Møre og Romsdal fylkeskommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+c166ace08f68,"Røsholt, Helene (H, Telemark)",§2,medlem,Skien kommune,not_on_wikidata,role not matched in roles.csv: 'medlem'
+c28c57ce1dee,"Pollestad, Geir (Sp, Rogaland)",§2,Medlem,Time kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+c354669e880e,"Rafaelsen, Sigurd Kvammen (A, Finnmark)",§2,Medlem,Lebesby kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+c8360815f7da,"Solhaug, Even (A, Oppland)",§2,Medlem,Gjøvik kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+c9c944520822,"Heien, Åse Kristina (SV, Østfold)",§2,Medlem,Indre Østfold kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+cc1f5730820c,"Hofsøy, Marta (A, Troms)",§2,Medlem,Tromsø kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+cf8d00e1cd6d,"Ostad, Torunn (H, Aust-Agder)",§2,Medlem,Agder,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+d2f5d5aa9952,"Kristjánsson, Mímir (R, Rogaland)",§2,Medlem,Stavanger kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+d5dac70c06c8,"Hoksrud, Bård (FrP, Telemark)",§2,Medlem,Bamble kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+d6040bb519bc,"Røsholt, Helene (H, Telemark)",§2,medlem,Skien kommune,not_on_wikidata,role not matched in roles.csv: 'medlem'
+d73f91bbe7b3,"Lagesen, May Britt (A, Nord-Trøndelag)",§2,Medlem,Steinkjer kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+d75b912390f5,"Aasen-Svensrud, Maria (A, Vestfold)",§2,Medlem,Vestfold Arbeiderparti,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+d84ddc6522f9,"Therkelsen, Charlotte (R, Telemark)",§2,Medlem,Kragerø kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+d854f784e2c9,"Kristjánsson, Mímir (R, Rogaland)",§2,Medlem,Stavanger kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+d87e6da38961,"Schytz, Solveig (V, Akershus)",§2,Medlem,Viken Fylkeskommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+d91ccd1e6c52,"Sivertsen, Kristoffer (FrP, Rogaland)",§2,Medlem,Stavanger kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+da7d195404d3,"Spets, Rikard (FrP, Sør-Trøndelag)",§2,Medlem,Malvik kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+decf94a9c093,"Vamraak, Tore Grobæk (H, Akershus)",§2,Medlem,Agder,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+e25c04413035,"Høyum-Eriksen, Torunn (H, Aust-Agder)",§2,Medlem,Agder,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+e3046d83dc8e,"Brabrand, Anders (A, Oppland)",§2,Medlem,Lillehammer kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+e31fdadeb2f8,"Thorheim, Bård Ludvig (H, Nordland)",§2,Medlem,Bodø Høyre,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+e410728f0864,"Ervik, May Helen Hetland (FrP, Rogaland)",§2,Medlem,Eigersund kommune,not_on_wikidata,extraction flagged: SOURCE_NOT_IN_TEXT
+e4b01aadf29c,"Sæle, Lise-May (H, Hordaland)",§2,Medlem,Vestland fylkeskommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+e59522ef7c43,"Karlsen, Mette-Gro (A, Østfold)",§2,Medlem,Moss kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+e7427ebe2162,"Spets, Rikard (FrP, Sør-Trøndelag)",§2,Medlem,Malvik kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+e9cec76b1982,"Lied, Per Ivar (Sp, Møre og Romsdal)",§2,Medlem,Ørsta kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+ea6c80d13ff0,"Johansen, Jan Steinar Engeli (FrP, Møre og Romsdal)",§2,Medlem,Averøy,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+eb3288adf5da,"Fasteraune, Bengt (Sp, Oppland)",§2,Medlem,Dovre kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+ed4fa514ad07,"Hoksrud, Bård (FrP, Telemark)",§2,Medlem,Telemark fylkeskommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+ee214615569b,"Gjerde, Kristin Løvaas (FrP, Buskerud)",§2,Medlem,Buskerud fylkeskommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+f0afa19eb132,"Karlsen, Tom Einar (A, Troms)",§2,Medlem,Troms Fylkesting,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+f25396963954,"Aspaas, Kjell-Arve (A, Sør-Trøndelag)",§2,Medlem,Fellesforbundet,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+f3c9c81820c6,"Solhaug, Even (A, Oppland)",§2,Medlem,Gjøvik kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+f720ccd6fec7,"Røsholt, Helene (H, Telemark)",§2,medlem,Skien Kommune,not_on_wikidata,role not matched in roles.csv: 'medlem'
+f734f6362ed9,"Engen-Helgheim, Jon (FrP, Buskerud)",§2,Medlem,Drammen Kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+f98e24a34a25,"Haarr, Margrethe (Sp, Hedmark)",§2,Medlem,Kongsvinger kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+fcf2af35ba31,"Hoksrud, Bård (FrP, Telemark)",§2,Medlem,Bamble kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+fed95aa42ca3,"Wiborg, Erlend (FrP, Østfold)",§2,Medlem,Moss kommune,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+ff18894c254c,"Fredheim, Lasse Anfinsen (H, Rogaland)",§2,Medlem,Rogaland Fylkesting,not_on_wikidata,role not matched in roles.csv: 'Medlem'
+21aab5201cea,"Gram, Bjørn Arild (Sp, Nord-Trøndelag)",§9,Medlem/Andelseier,Felleskjøpet,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Gram, Bjørn Arild (Sp, Nord-Trøndelag): owner of Felleskjøpet (Q5442461)"
+55246380e027,"Gram, Bjørn Arild (Sp)",§9,Medlem/Andelseier,Nortura,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Gram, Bjørn Arild (Sp): owner of Nortura (Q7060720)"
+e7a11da782a3,"Gram, Bjørn Arild (Sp, Nord-Trøndelag)",§9,Medlem/Andelseier,Allskog,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Gram, Bjørn Arild (Sp, Nord-Trøndelag): owner of Allskog (Q4733283)"
+96d68d627adc,"Høgestøl, Sofie (V, Oslo)",§4,medlem av beredskapsliste,Flyktninghjelpen,not_on_wikidata,extraction flagged: SOURCE_NOT_IN_TEXT
+02d04717527b,"Hansen, Tone E. Berge (A, Telemark)",§2,nestleder,Vestfold og Telemark idrettskrets,not_on_wikidata,role not matched in roles.csv: 'nestleder'
+062d4332b726,"Melby, Guri (V, Oslo)",§2,Nestleder,Oslo bystyre,not_on_wikidata,role not matched in roles.csv: 'Nestleder'
+234c7b593d26,"Nielsen, Monica (A, Finnmark)",§2,nestleder,Struves meridianbue,not_on_wikidata,role not matched in roles.csv: 'nestleder'
+24b8182ef654,"Drivenes, Eivind (Sp, Vest-Agder)",§2,Nestleder,Midt-Agder friluftsråd,not_on_wikidata,role not matched in roles.csv: 'Nestleder'
+32fbcbfd2dd2,"Elverum, Dorthea (Sp, Nord-Trøndelag)",§2,Nestleder,Senterungdommen,not_on_wikidata,role not matched in roles.csv: 'Nestleder'
+35f3acf293f4,"Røsholt, Helene (H, Telemark)",§2,nestleder,Skien kommune,not_on_wikidata,role not matched in roles.csv: 'nestleder'
+3e279c25dd01,"Viljugrein, Agnes Nærland (A, Oslo)",§2,Nestleder,Gamle Oslo,not_on_wikidata,role not matched in roles.csv: 'Nestleder'
+4757e453e141,"Tyldum, Per Olav (Sp, Nord-Trøndelag)",§2,Nestleder,Sparebank 1 Midt-Norge,not_on_wikidata,role not matched in roles.csv: 'Nestleder'
+578ef7b09397,"Mossleth, Siv (Sp, Nordland)",§2,Nestleder,Stiftelsen RIBO,not_on_wikidata,role not matched in roles.csv: 'Nestleder'
+60a19b90e497,"Schytz, Solveig (V, Akershus)",§2,Nestleder,Follo krets av Norges speiderforbund,not_on_wikidata,role not matched in roles.csv: 'Nestleder'
+62a599971b89,"Aasen-Svensrud, Maria (A, Vestfold)",§2,Nestleder,Vestfold Arbeiderparti,not_on_wikidata,role not matched in roles.csv: 'Nestleder'
+7dd630277292,"Viljugrein, Agnes Nærland (A, Oslo)",§2,Nestleder,Gamle Oslo,not_on_wikidata,role not matched in roles.csv: 'Nestleder'
+82fa50d6e18f,"Østensen, Kai Steffen (A, Vest-Agder)",§2,Nestleder,Åpen folkekirke,not_on_wikidata,role not matched in roles.csv: 'Nestleder'
+c8b34f70fb89,"Røkkum, Naomi Ichihara (V, Oslo)",§2,Nestleder,Oslo Venstre,not_on_wikidata,role not matched in roles.csv: 'Nestleder'
+ca57df96d37f,"Larsen, Erlend (H, Vestfold)",§2,Nestleder,Vestfold og Telemark Høyre,not_on_wikidata,role not matched in roles.csv: 'Nestleder'
+e6e1d4b19ba0,"Gunaratnam, Kamzy (A, Oslo)",§2,Nestleder,Oslo Arbeiderparti,not_on_wikidata,role not matched in roles.csv: 'Nestleder'
+ef4c06b915fc,"Jacobsen, Frode (A, Oslo)",§2,Nestleder,Oslo Idrettskrets,not_on_wikidata,role not matched in roles.csv: 'Nestleder'
+f3a673be729e,"Eriksen, Even (A, Hedmark)",§2,Nestleder,Østby Idrettslag,not_on_wikidata,role not matched in roles.csv: 'Nestleder'
+4cdb58ca7a34,"El-noush, Haitham (SV, Akershus)",§2,Norges representant,Unitaid,not_on_wikidata,role not matched in roles.csv: 'Norges representant'
+be44f2891c1f,"Tajik, Hadia (A, Rogaland)",§3,Oppdragstaker,NRK P2,not_on_wikidata,section §3 not in WD$qs_sections
+eec72e0611c5,"Kristjánsson, Mímir (R, Rogaland)",§3,Oppdragstaker,Norsk Forfattersentrum,not_on_wikidata,section §3 not in WD$qs_sections
+4ec4e9b58ceb,"Solhaug, Even (A, Oppland)",§2,Opposisjonsleder,Gjøvik kommune,not_on_wikidata,role not matched in roles.csv: 'Opposisjonsleder'
+06a669889af5,"Grotle, Olve (H, Sogn og Fjordane)",§2,ordførar,Sunnfjord kommune,not_on_wikidata,role not matched in roles.csv: 'ordførar'
+661ad964e647,"Byrknes, Astrid Aarhus (KrF, Hordaland)",§2,Ordførar,Lindås kommune,not_on_wikidata,role not matched in roles.csv: 'Ordførar'
+7da0effea84a,"Sekkingstad, Sara Hamre (Sp, Hordaland)",§2,Ordførar,Alver kommune,not_on_wikidata,role not matched in roles.csv: 'Ordførar'
+11813089b9b8,"Holand, Hans Gunnar (Sp, Nordland)",§2,Ordfører,Sømna Kommune,not_on_wikidata,role not matched in roles.csv: 'Ordfører'
+236587d8356f,"Funderud, Kjerstin Wøyen (Sp, Østfold)",§2,Ordfører,4H Norge,not_on_wikidata,role not matched in roles.csv: 'Ordfører'
+3107bb144e5d,"Rafaelsen, Sigurd Kvammen (A, Finnmark)",§2,Ordfører,Lebesby Kommune,not_on_wikidata,role not matched in roles.csv: 'Ordfører'
+5fe5deb1e404,"Grøntvedt, Hallgeir (Sp, Sør-Trøndelag)",§2,Ordfører,Ørland kommune,not_on_wikidata,role not matched in roles.csv: 'Ordfører'
+6c62d4a8cae8,"Klovning, Marte Eide (A, Rogaland)",§2,Ordfører,Utsira kommune,not_on_wikidata,role not matched in roles.csv: 'Ordfører'
+7bc6e13ad68e,"Waagen, Ingrid (Sp, Møre og Romsdal)",§2,Ordfører,Tingvoll kommune,not_on_wikidata,role not matched in roles.csv: 'Ordfører'
+83d410ccfb6f,"Lauvsnes, Irene Heng (H, Rogaland)",§2,Ordfører,Strand Kommune,not_on_wikidata,role not matched in roles.csv: 'Ordfører'
+a5069b85d244,"Selnes, Lise (A, Hedmark)",§2,Ordfører,Nord-Odal,not_on_wikidata,role not matched in roles.csv: 'Ordfører'
+ccace2e88ce0,"Therkelsen, Charlotte (R, Telemark)",§2,Ordfører,Kragerø kommune,not_on_wikidata,role not matched in roles.csv: 'Ordfører'
+f37dff0aae28,"Odden, Bengt Halvard (A, Telemark)",§5,ordfører,Hjartdal kommune,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Odden, Bengt Halvard (A, Telemark): employer Hjartdal kommune (Q2354)"
+ae8ddcb958cf,"Melby, Guri (V, Oslo)",§2,Parlamentarisk leder,Venstres stortingsgruppe,not_on_wikidata,role not matched in roles.csv: 'Parlamentarisk leder'
+22d5680fa004,"Limi, Hans Andreas (FrP, Akershus)",§2,Parlamentarisk nestleder,FrP,not_on_wikidata,role not matched in roles.csv: 'Parlamentarisk nestleder'
+4d83e43b667a,"Rotevatn, Sveinung (V, Hordaland)",§2,Parlamentarisk nestleiar,Venstres stortingsgruppe,not_on_wikidata,role not matched in roles.csv: 'Parlamentarisk nestleiar'
+067024a93281,"Lied, Per Ivar (Sp, Møre og Romsdal)",§5,Permisjon,Ørsta kommune,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Lied, Per Ivar (Sp, Møre og Romsdal): employer Ørsta kommune (Q156453)"
+4c55939b4474,"Fosser, Lars Vegard (Sp, Østfold)",§2,Politisk representant,Rakkestad kommune,not_on_wikidata,role not matched in roles.csv: 'Politisk representant'
+6745360d1872,"Fosser, Lars Vegard (Sp, Østfold)",§2,Politisk representant,Rakkestad kommune,not_on_wikidata,role not matched in roles.csv: 'Politisk representant'
+e16f1421f4f8,"Gulati, Himanshu (FrP, Akershus)",§2,President,Norges e-sportforbund,not_on_wikidata,role not matched in roles.csv: 'President'
+0db2cee01765,"Tajik, Hadia (A, Rogaland)",§3,Programbidragsyter,NRK P2,not_on_wikidata,section §3 not in WD$qs_sections
+1193e78e841a,"Raja, Abid (V, Akershus)",§3,Programdeltaker,TVNorge,not_on_wikidata,section §3 not in WD$qs_sections
+2e3b364e68f3,"Tajik, Hadia (A, Rogaland)",§3,Programdeltaker,NRK P2,not_on_wikidata,section §3 not in WD$qs_sections
+9255fb7eaec8,"Tajik, Hadia (A, Rogaland)",§3,Programdeltaker,NRK P2,not_on_wikidata,section §3 not in WD$qs_sections
+9f2f5801d91f,"Tajik, Hadia (A, Rogaland)",§3,Programleder,NRK P2,not_on_wikidata,section §3 not in WD$qs_sections
+105c3bf820c7,"Patel, Anita (A, Akershus)",§2,Representant,Lørenskog kommune,not_on_wikidata,role not matched in roles.csv: 'Representant'
+2adccb7fd406,"Kvensjø, Marianne Dobak (H, Nordland)",§2,Representant,Nordland Fylkesting,not_on_wikidata,role not matched in roles.csv: 'Representant'
+75c8aad5d124,"Patel, Anita (A, Akershus)",§2,Representant,Lørenskog kommune,not_on_wikidata,role not matched in roles.csv: 'Representant'
+7cc71691900f,"Patel, Anita (A, Akershus)",§2,Representant,Lørenskog kommune,not_on_wikidata,role not matched in roles.csv: 'Representant'
+91a496e36e69,"Sandtrøen, Per Martin (Sp, Hedmark)",§2,Representant,Innlandet fylkesting,not_on_wikidata,role not matched in roles.csv: 'Representant'
+adda8cecf58c,"Fiksdal, Anne Marie (FrP, Møre og Romsdal)",§2,Representant,Møre og Romsdal Fylkesting,not_on_wikidata,role not matched in roles.csv: 'Representant'
+bb1989446169,"Fiksdal, Anne Marie (FrP, Møre og Romsdal)",§2,Representant,Møre og Romsdal Fylkeskommune,not_on_wikidata,role not matched in roles.csv: 'Representant'
+c2493920b35f,"Fiksdal, Anne Marie (FrP, Møre og Romsdal)",§2,Representant,Møre og Romsdal Fylkeskommune,not_on_wikidata,role not matched in roles.csv: 'Representant'
+ced1fb22e35a,"Jondahl, Linda Haugland (A, Hordaland)",§2,Representant,Kvam herad,not_on_wikidata,role not matched in roles.csv: 'Representant'
+e5cdafc33ba9,"Vitanza, Solveig (A, Østfold)",§2,Representant,Halden kommune,not_on_wikidata,role not matched in roles.csv: 'Representant'
+e60126183290,"Sandtrøen, Per Martin (Sp, Hedmark)",§2,Representant,Hedmark fylkesting,not_on_wikidata,role not matched in roles.csv: 'Representant'
+ec060f7a8da7,"Fiksdal, Anne Marie (FrP, Møre og Romsdal)",§2,Representant,Møre og Romsdal Fylkeskommune,not_on_wikidata,role not matched in roles.csv: 'Representant'
+fb9567f80c62,"Jondahl, Linda Haugland (A, Hordaland)",§2,Representant,Kvam herad,not_on_wikidata,role not matched in roles.csv: 'Representant'
+fd99eaba1a9b,"Larsen, Bjørn (FrP, Nordland)",§2,representant,Nordland Fylkeskommune,not_on_wikidata,role not matched in roles.csv: 'representant'
+426a26528aa2,"Schytz, Solveig (V, Akershus)",§2,Representant til årsmøtet,Oslofjorden friluftsråd,not_on_wikidata,role not matched in roles.csv: 'Representant til årsmøtet'
+4fd41634f52b,"Lagesen, May Britt (A, Nord-Trøndelag)",§2,Representantskapsmedlem,Museet Midt,not_on_wikidata,role not matched in roles.csv: 'Representantskapsmedlem'
+9e470b835631,"Myrvoll, Sigurd (A, Nordland)",§2,Representantskapsmedlem,Fellesforbundet,not_on_wikidata,role not matched in roles.csv: 'Representantskapsmedlem'
+532cf43f69de,"Bollestad, Olaug Vervik (KrF, Rogaland)",§3,Rettighetshaver,Kopinor,not_on_wikidata,section §3 not in WD$qs_sections
+089158510b89,"Kristjánsson, Mímir (R, Rogaland)",§3,Royaltiesmottaker,Manifest forlag,not_on_wikidata,section §3 not in WD$qs_sections
+8bd271c05dbf,"Kristjánsson, Mímir (R, Rogaland)",§3,Royaltiesmottaker,Kagge forlag,not_on_wikidata,section §3 not in WD$qs_sections
+3fdf21d97ace,"Røkkum, Naomi Ichihara (V, Oslo)",§2,Rådsmedlem,Oslofjordens friluftsråd,not_on_wikidata,role not matched in roles.csv: 'Rådsmedlem'
+5b29f6f97f46,"Christoffersen, Lise (A, Buskerud)",§2,Rådsmedlem,SOS-barnebyer,not_on_wikidata,role not matched in roles.csv: 'Rådsmedlem'
+6bf9421b6a71,"Schytz, Solveig (V, Akershus)",§2,Rådsmedlem,Oslofjorden friluftsråd,not_on_wikidata,role not matched in roles.csv: 'Rådsmedlem'
+b442b5dce1d7,"Schytz, Solveig (V, Akershus)",§2,rådsmedlem/ representant til årsmøtet,Oslofjorden friluftsråd,not_on_wikidata,role not matched in roles.csv: 'rådsmedlem/ representant til årsmøtet'
+20716747ba7e,"Jonsterhaug, Martin Virkesdal (FrP, Hordaland)",§9,Salg,DOF Group,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Jonsterhaug, Martin Virkesdal (FrP, Hordaland): owner of DOF Group (Q5205861)"
+45dbecf10d6e,"Jonsterhaug, Martin Virkesdal (FrP, Hordaland)",§9,Salg,DOF Group,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Jonsterhaug, Martin Virkesdal (FrP, Hordaland): owner of DOF Group (Q5205861)"
+99a44437d83d,"Jonsterhaug, Martin Virkesdal (FrP, Hordaland)",§9,Salg,DOF Group,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Jonsterhaug, Martin Virkesdal (FrP, Hordaland): owner of DOF Group (Q5205861)"
+d8efc0b42dfb,"Tangen, Joakim Myklebost (FrP, Møre og Romsdal)",§9,Salg,Hoegh Autoliners,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Tangen, Joakim Myklebost (FrP, Møre og Romsdal): owner of Hoegh Autoliners (Q15966759)"
+fd3d70ad1857,"Tangen, Joakim Myklebost (FrP, Møre og Romsdal)",§9,Salg,MPC Container Ships AS,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Tangen, Joakim Myklebost (FrP, Møre og Romsdal): owner of MPC Container Ships AS (Q115212149)"
+46cc530d25e0,"Knutsen, Eigil (A, Hordaland)",§6,seniorrådgiver rammevilkår,Eviny,not_on_wikidata,section §6 not in WD$qs_sections
+3dd1a18791fb,"Sanner, Jan Tore (H, Akershus)",§4,Statsforvalter,"Statsforvalter i Østfold, Buskerud, Oslo og Akershus",ended_still_open,person left the register: no snapshot to bound the end
+c1d54dc287b8,"Sjåstad, Runar (A, Finnmark)",§6,Statsforvalter,Troms og Finnmark,not_on_wikidata,section §6 not in WD$qs_sections
+42431cbaaa1f,"Strand, Marit Knutsdatter (Sp, Oppland)",§2,Styreleder,Norsk Hestesenter,ended_still_open,person left the register: no snapshot to bound the end
+70091aeb85b3,"Strand, Marit Knutsdatter (Sp, Oppland)",§2,Styreleder,Senterpartiets Studieforbund,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Strand, Marit Knutsdatter (Sp, Oppland): position held Styreleder (Q140686), organisation Q19388211"
+94f0ac2148f8,"Drivenes, Eivind (Sp, Vest-Agder)",§2,Styreleder,Stiftelsen Setesdalsbanen,ended_still_open,person left the register: no snapshot to bound the end
+9c6700a6b919,"Schytz, Solveig (V, Akershus)",§2,Styreleder,Norsk Friluftsliv,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Schytz, Solveig (V, Akershus): position held Styreleder (Q140686), organisation Q30259819"
+afe8db68f69c,"Schytz, Solveig (V, Akershus)",§2,Styreleder,Norges venstrekvinnelag,ended_still_open,person left the register: no snapshot to bound the end
+b471f429733b,"Jaffery, Lubna Boby (A, Hordaland)",§2,Styreleder,Riksscenen,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Jaffery, Lubna Boby (A, Hordaland): position held Styreleder (Q140686), organisation Q11997853"
+df95f7f69a2c,"Trøen, Tone Wilhelmsen (H, Akershus)",§2,Styreleder,Foreningen Norden Norge,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Trøen, Tone Wilhelmsen (H, Akershus): position held Styreleder (Q140686), organisation Q137667994"
+39a4f1a3c2af,"Lystad, Rita Hirsum (A, Akershus)",§2,styreleder/-medlem,OscarsborgOperaen,not_on_wikidata,role not matched in roles.csv: 'styreleder/-medlem'
+d6e3356c35fa,"Lystad, Rita Hirsum (A, Akershus)",§2,styreleder/-medlem,Toneheim Folkehøgskole,not_on_wikidata,role not matched in roles.csv: 'styreleder/-medlem'
+3b374f698477,"Sekkingstad, Sara Hamre (Sp, Hordaland)",§2,Styreleiar,Museumssenteret i Hordaland,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Sekkingstad, Sara Hamre (Sp, Hordaland): position held Styreleiar (Q140686), organisation Q11990230"
+6c9f59325dcb,"Sekkingstad, Sara Hamre (Sp, Hordaland)",§2,Styreleiar,Stiftinga Kystkultur.no!,ended_still_open,person left the register: no snapshot to bound the end
+2e6b72b9d192,"Kleveland, Kathrine (Sp, Vestfold)",§2,Styremedlem,Jomfruland Nasjonalpark,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Kleveland, Kathrine (Sp, Vestfold): position held Styremedlem (Q2824523), organisation Q28033153"
+5a22ab71fea7,"Christoffersen, Lise (A, Buskerud)",§2,Styremedlem,Strømsgodset Toppfotball,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Christoffersen, Lise (A, Buskerud): position held Styremedlem (Q2824523), organisation Q7482049"
+6e5bdd15c059,"Kleveland, Kathrine (Sp, Vestfold)",§2,Styremedlem,Teater Ibsen,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Kleveland, Kathrine (Sp, Vestfold): position held Styremedlem (Q2824523), organisation Q4453420"
+790959e7f2d2,"Hansen, Tone E. Berge (A, Telemark)",§2,Styremedlem,Telemarkskanalen,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Hansen, Tone E. Berge (A, Telemark): position held Styremedlem (Q2824523), organisation Q2250"
+7b2a28c185b9,"Sve, Frank Edvard (FrP, Møre og Romsdal)",§2,Styremedlem,Svorka energi,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Sve, Frank Edvard (FrP, Møre og Romsdal): position held Styremedlem (Q2824523), organisation Q12004455"
+7c965ffe619e,"Hansen, Tone E. Berge (A, Telemark)",§2,Styremedlem,Telemarksforsking,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Hansen, Tone E. Berge (A, Telemark): position held Styremedlem (Q2824523), organisation Q4616898"
+92a60d92f6ac,"Christoffersen, Lise (A, Buskerud)",§2,Styremedlem,Stiftelsen Guts,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Christoffersen, Lise (A, Buskerud): position held Styremedlem (Q2824523), organisation Q127059773"
+a024726a5bf5,"Helleland, Linda Hofstad (H, Sør-Trøndelag)",§2,Styremedlem,Norlandia Health & Care Group AS,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Helleland, Linda Hofstad (H, Sør-Trøndelag): position held Styremedlem (Q2824523), organisation Q64221210"
+af2c2d9d489b,"Høgestøl, Sofie (V, Oslo)",§2,Styremedlem,Det europeiske Wergelandsenteret,ended_still_open,person left the register: no snapshot to bound the end
+d18bbb784159,"Schou, Ingjerd (H, Østfold)",§2,Styremedlem,Lovisenberg Diakonale Høgskole,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Schou, Ingjerd (H, Østfold): position held Styremedlem (Q2824523), organisation Q11986872"
+d19d1030c956,"Askjer, Hans Edvard (KrF, Telemark)",§2,Styremedlem,Modulservice AS,on_wikidata_other_source,several statements Q25427191 P39 Q2824523 on Wikidata: QuickStatements can't pick the right one; edit Q25427191-9d182c47-4c13-cee7-d6ae-3c53ab780463 by hand
+e1875e6400ec,"Bollestad, Olaug Vervik (KrF, Rogaland)",§2,Styremedlem,Watoto,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Bollestad, Olaug Vervik (KrF, Rogaland): position held Styremedlem (Q2824523), organisation Q110664797"
+ebb637abc95a,"Lystad, Rita Hirsum (A, Akershus)",§2,styremedlem,Frivillighet Norge,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Lystad, Rita Hirsum (A, Akershus): position held styremedlem (Q2824523), organisation Q11970329"
+eee0dddb84bd,"Nyvoll, Hilde Anita (A, Troms)",§2,Styremedlem,Nordreisa idrettslag,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Nyvoll, Hilde Anita (A, Troms): position held Styremedlem (Q2824523), organisation Q7050870"
+f56537ad11af,"Lauvsnes, Irene Heng (H, Rogaland)",§2,styremedlem,Friluftsrådenes Landsforbund,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Lauvsnes, Irene Heng (H, Rogaland): position held styremedlem (Q2824523), organisation Q11970283"
+f7a1e8b94ae8,"Kleveland, Kathrine (Sp, Vestfold)",§2,Styremedlem,Telemarkskanalen,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Kleveland, Kathrine (Sp, Vestfold): position held Styremedlem (Q2824523), organisation Q2250"
+20bd038eec7d,"Kaski, Kari Elisabeth (SV, Oslo)",§2,Styrenestleder,Stiftelsen Amathea,not_on_wikidata,role not matched in roles.csv: 'Styrenestleder'
+5d6fbb9243ae,"Elvenes, Hårek (H, Akershus)",§2,styreverv,Den norske Atlanterhavskomite,not_on_wikidata,role not matched in roles.csv: 'styreverv'
+829e5d985561,"Nordli, Ramani (A, Aust-Agder)",§4,Sykepleier,Sørlandet sykehus Arendal,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Nordli, Ramani (A, Aust-Agder): employer Sørlandet sykehus Arendal (Q12004884)"
+b5ab56f3e47f,"Tajik, Hadia (A, Rogaland)",§3,Taleperson,SR-Bank,not_on_wikidata,section §3 not in WD$qs_sections
+5b553e5bff06,"Tajik, Hadia (A, Rogaland)",§3,Talsperson,SR-Bank,not_on_wikidata,section §3 not in WD$qs_sections
+537365315e7f,"Aasen-Svensrud, Maria (A, Vestfold)",§2,Tiltredende,Vestfold Arbeiderparti,not_on_wikidata,role not matched in roles.csv: 'Tiltredende'
+28975bf4beac,"Aasen-Svensrud, Maria (A, Vestfold)",§2,Tiltredene,Vestfold Arbeiderparti,not_on_wikidata,role not matched in roles.csv: 'Tiltredene'
+d215fc9faf9b,"Raja, Abid (V, Akershus)",§3,TV-deltaker,TVNorge,not_on_wikidata,section §3 not in WD$qs_sections
+6aa871d79901,"Raja, Abid (V, Akershus)",§3,TV-medvirkende,TVNorge,not_on_wikidata,section §3 not in WD$qs_sections
+da700fcef3e2,"Raja, Abid (V, Akershus)",§3,TV-program deltakelse,TVNorge,not_on_wikidata,section §3 not in WD$qs_sections
+0c601657f37e,"Næss, Marianne Klever (H, Østfold)",§2,Utvalgsleder,Fredrikstad kommune,not_on_wikidata,role not matched in roles.csv: 'Utvalgsleder'
+55d4c3a1d5a1,"Eidesen, Tor Inge (Sp, Rogaland)",§2,Utvalgsleder,Haugesund kommune,not_on_wikidata,role not matched in roles.csv: 'Utvalgsleder'
+471cb1b93fd1,"Kollbotn, Terje (R, Hordaland)",§2,Utvalgsmedlem,Vestland Fylke,not_on_wikidata,role not matched in roles.csv: 'Utvalgsmedlem'
+9a697408b1d8,"Skramstad, Haakon (Sp, Akershus)",§2,utvalgsmedlem,Eidsvoll kommune,not_on_wikidata,role not matched in roles.csv: 'utvalgsmedlem'
+ddc108a031b7,"Fosser, Lars Vegard (Sp, Østfold)",§2,Utvalgsmedlem,Rakkestad kommune,not_on_wikidata,role not matched in roles.csv: 'Utvalgsmedlem'
+7d5e84cafbff,"Røkkum, Naomi Ichihara (V, Oslo)",§2,Valgkomiteleder,Human Rights House Foundation,not_on_wikidata,role not matched in roles.csv: 'Valgkomiteleder'
+6c269470402f,"Høgestøl, Sofie (V, Oslo)",§4,valgobservatør (beredskapsliste),Flyktninghjelpen,not_on_wikidata,"same person + property + value already exists (on Wikidata or earlier in this batch): QuickStatements would merge into it; add by hand: Høgestøl, Sofie (V, Oslo): employer Flyktninghjelpen (Q1247077)"
+16bbd9de93b4,"Hausken, Dagny Sunnanå (Sp, Rogaland)",§2,Vara,Stavanger kommune,not_on_wikidata,role not matched in roles.csv: 'Vara'
+24bce358401f,"Njåstad, Helge André (FrP, Hordaland)",§2,vara,Austevoll kommune,not_on_wikidata,role not matched in roles.csv: 'vara'
+2734db94c3a7,"Sandnes, Kari Baadstrand (A, Nordland)",§2,Vara,Fagforbundet,not_on_wikidata,role not matched in roles.csv: 'Vara'
+596508504560,"Hamnes, Skjalg (Sp, Nordland)",§2,Vara,Evenes kommune,not_on_wikidata,role not matched in roles.csv: 'Vara'
+5d7ac9296842,"Elseth, Anette Carnarius (FrP, Akershus)",§2,Vara,Vinmonopolet,not_on_wikidata,role not matched in roles.csv: 'Vara'
+7187d34bc541,"Alvær, Konstanse Marie (A, Telemark)",§2,Vara,Telemark fylkeskommune,not_on_wikidata,role not matched in roles.csv: 'Vara'
+7e95d884a3a0,"Strand, Marit Knutsdatter (Sp, Oppland)",§2,Vara,Andøya Space Education,not_on_wikidata,role not matched in roles.csv: 'Vara'
+899bdb78538a,"Anti, Nancy P. (Sp, Finnmark)",§2,Vara,Samerådet,not_on_wikidata,role not matched in roles.csv: 'Vara'
+accaf009beee,"Alvær, Konstanse Marie (A, Telemark)",§2,Vara,Telemark fylkeskommune,not_on_wikidata,role not matched in roles.csv: 'Vara'
+dbdddca6fc7b,"Marhaug, Sofie (R, Hordaland)",§2,Vara,Skrivekunstakademiet i Hordaland,not_on_wikidata,role not matched in roles.csv: 'Vara'
+e2c4d07653ba,"Hamnes, Skjalg (Sp, Nordland)",§2,Vara,Evenes kommune,not_on_wikidata,role not matched in roles.csv: 'Vara'
+eb8a19b07b32,"Fagerås, Mona (SV, Nordland)",§2,Vara,Stiftelsen Vegaøyan Verdensarv,not_on_wikidata,role not matched in roles.csv: 'Vara'
+ec770cc41211,"Anti, Nancy P. (Sp, Finnmark)",§2,Vara,Tana kommune,not_on_wikidata,role not matched in roles.csv: 'Vara'
+ff4da5ebcbac,"Hussaini, Mani (A, Akershus)",§2,Vara,Nordre Follo kommune,not_on_wikidata,role not matched in roles.csv: 'Vara'
+9e62519d700b,"Haabeth, Arne Olav (MDG, Oslo)",§2,Vara styremedlem,Oslo Seilforening,not_on_wikidata,role not matched in roles.csv: 'Vara styremedlem'
+066ce32becf9,"Hoksrud, Bård (FrP, Telemark)",§2,Varamedlem,Stortingets utvalg for rettferdsvederlag,not_on_wikidata,role not matched in roles.csv: 'Varamedlem'
+1fd3adfbb826,"Lund, Tobias Drevland (R, Telemark)",§2,Varamedlem,Norges Sosiale Forum,not_on_wikidata,role not matched in roles.csv: 'Varamedlem'
+29bb1636ce09,"Kristjánsson, Mímir (R, Rogaland)",§2,Varamedlem,Stavanger kommune,not_on_wikidata,role not matched in roles.csv: 'Varamedlem'
+36347d4e8586,"Ness, Emma Berge (Sp, Sogn og Fjordane)",§2,Varamedlem,Vestland fylkeskommune,not_on_wikidata,role not matched in roles.csv: 'Varamedlem'
+36954ec2d0ee,"Hoksrud, Bård (FrP, Telemark)",§2,Varamedlem,Bamble kommune,not_on_wikidata,role not matched in roles.csv: 'Varamedlem'
+380fc53a9ee8,"Kristjánsson, Mímir (R, Rogaland)",§2,Varamedlem,Stavanger kommune,not_on_wikidata,role not matched in roles.csv: 'Varamedlem'
+3c447c46d9bb,"Røsholt, Helene (H, Telemark)",§2,varamedlem,Skien kommune,not_on_wikidata,role not matched in roles.csv: 'varamedlem'
+4d67c88ce296,"Dons-Hansen, Nina (H, Troms)",§2,Varamedlem,Festspillene i Nord-Norge,not_on_wikidata,role not matched in roles.csv: 'Varamedlem'
+5f65ac0b1a7c,"Wiborg, Erlend (FrP, Østfold)",§2,Varamedlem,Moss kommune,not_on_wikidata,role not matched in roles.csv: 'Varamedlem'
+68f1fa52e9cb,"Ness, Emma Berge (Sp, Sogn og Fjordane)",§2,Varamedlem,Vestland fylkeskommune,not_on_wikidata,role not matched in roles.csv: 'Varamedlem'
+6cbf26d76182,"Karlsen, Mette-Gro (A, Østfold)",§2,Varamedlem,Moss kommune,not_on_wikidata,role not matched in roles.csv: 'Varamedlem'
+8e5161a13719,"Ellingsen, Cato Brunvand (SV, Oslo)",§2,Varamedlem,Oslo bystyre,not_on_wikidata,role not matched in roles.csv: 'Varamedlem'
+b64ae9dd92b4,"Karlsen, Mette-Gro (A, Østfold)",§2,Varamedlem,Moss kommune,not_on_wikidata,role not matched in roles.csv: 'Varamedlem'
+b7fdf427621d,"Sivertsen, Kristoffer (FrP, Rogaland)",§2,Varamedlem,Lyse AS,not_on_wikidata,role not matched in roles.csv: 'Varamedlem'
+bc6082bdc6ae,"Borgli, Pål Morten (FrP, Rogaland)",§2,Varamedlem,Forus Næringspark,not_on_wikidata,role not matched in roles.csv: 'Varamedlem'
+bd008d5ec7dd,"Martini, Ole-Ansger Nepomuk (V, Sogn og Fjordane)",§2,Varamedlem,Stad kommune,not_on_wikidata,role not matched in roles.csv: 'Varamedlem'
+c22634d94498,"Martini, Ole-Ansger Nepomuk (V, Sogn og Fjordane)",§2,Varamedlem,Stad kommune,not_on_wikidata,role not matched in roles.csv: 'Varamedlem'
+c71725931cda,"Ervik, May Helen Hetland (FrP, Rogaland)",§2,Varamedlem,Eigersund kommune,not_on_wikidata,role not matched in roles.csv: 'Varamedlem'
+d7ab9d058ee0,"Spurkeland, Charlotte (H, Hordaland)",§2,varamedlem,Bymuseet i Bergen,not_on_wikidata,role not matched in roles.csv: 'varamedlem'
+e2a5194322b4,"Viljugrein, Agnes Nærland (A, Oslo)",§2,Varamedlem,"Klanen, Vålerengens idrettsforenings uavhengige supporteres klubb",not_on_wikidata,role not matched in roles.csv: 'Varamedlem'
+eac2584f3ab1,"Kristjánsson, Mímir (R, Rogaland)",§2,Varamedlem,Stavanger kommune,not_on_wikidata,role not matched in roles.csv: 'Varamedlem'
+f09f975929d1,"Kloster, Paal (SV, Rogaland)",§2,Varamedlem,Stiftelsen Utleieboliger Stavanger,not_on_wikidata,role not matched in roles.csv: 'Varamedlem'
+fe7e928d530e,"Martini, Ole-Ansger Nepomuk (V, Sogn og Fjordane)",§2,Varamedlem,Stad kommune,not_on_wikidata,role not matched in roles.csv: 'Varamedlem'
+0b7cc4d685a3,"Bakken, Stian (Sp, Buskerud)",§2,Varaordfører,Ringerike kommune,not_on_wikidata,role not matched in roles.csv: 'Varaordfører'
+0e0b274d4042,"Næss, Jørn Inge (FrP, Telemark)",§2,Varaordfører,Skien kommune,not_on_wikidata,role not matched in roles.csv: 'Varaordfører'
+619025b6a78b,"Brekke, Camilla Maria (A, Vestfold)",§2,Varaordfører,Holmestrand kommune,not_on_wikidata,role not matched in roles.csv: 'Varaordfører'
+684c3e685edc,"Sollie, Anita (H, Nordland)",§2,Varaordfører,Rana kommune,not_on_wikidata,role not matched in roles.csv: 'Varaordfører'
+775b0015f714,"Krutå, Rune (A, Nordland)",§2,Varaordfører,Vefsn kommune,not_on_wikidata,role not matched in roles.csv: 'Varaordfører'
+08d9c09da66b,"Røsholt, Helene (H, Telemark)",§2,vararepresentant,Skien kommune,not_on_wikidata,role not matched in roles.csv: 'vararepresentant'
+210a99830171,"Myrvold, Hans Inge (Sp, Hordaland)",§2,Vararepresentant,Kvinnherad kommune,not_on_wikidata,role not matched in roles.csv: 'Vararepresentant'
+5bbdddfa29c0,"Røsholt, Helene (H, Telemark)",§2,vararepresentant,Skien kommune,not_on_wikidata,role not matched in roles.csv: 'vararepresentant'
+8c9b7c6a07c4,"Røsholt, Helene (H, Telemark)",§2,vararepresentant,Skien kommune,not_on_wikidata,role not matched in roles.csv: 'vararepresentant'
+a625ee1a6500,"Røsholt, Helene (H, Telemark)",§2,vararepresentant,Skien kommune,not_on_wikidata,role not matched in roles.csv: 'vararepresentant'
+ae24ad8a82f8,"Ervik, May Helen Hetland (FrP, Rogaland)",§2,Vararepresentant,Rogaland fylkeskommune,not_on_wikidata,role not matched in roles.csv: 'Vararepresentant'
+b4191579e414,"Sekkingstad, Sara Hamre (Sp, Hordaland)",§2,vararepresentant,Vestland fylkeskommune,not_on_wikidata,role not matched in roles.csv: 'vararepresentant'
+b97f963e799a,"Sand, Reidar (SV, Rogaland)",§2,Vararepresentant,Rogaland Fylkeskommune,not_on_wikidata,role not matched in roles.csv: 'Vararepresentant'
+e69bd441fe22,"Lie, Kathy (SV, Buskerud)",§2,Vararepresentant,Lier kommune,not_on_wikidata,role not matched in roles.csv: 'Vararepresentant'
+fbe9b90a8f6b,"Prestbakmo, Ivar B. (Sp, Troms)",§2,Vararepresentant,Salangen kommune,not_on_wikidata,role not matched in roles.csv: 'Vararepresentant'
+6c4fcb2ea15f,"Nordlund, Willfred (Sp, Nordland)",§2,Verksomhetsgranskar (revisor),Nordiska Centerungdomens Förbund,not_on_wikidata,role not matched in roles.csv: 'Verksomhetsgranskar (revisor)'

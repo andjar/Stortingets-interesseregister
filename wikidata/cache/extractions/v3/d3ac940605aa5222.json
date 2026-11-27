@@ -1,0 +1,124 @@
+{
+  "block_id": "d3ac940605aa5222",
+  "person": "Nilsen, Marius Arion (FrP, Aust-Agder)",
+  "section": "§9",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 92.3,
+  "usage": {
+    "prompt_tokens": 1910,
+    "completion_tokens": 2323,
+    "total_tokens": 4233,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1842,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-02T13:52:42+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Smite AS",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": 100,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Eier selskapet Smite AS 100%"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Hexagon Purus",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Hexagon Purus"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "HydrogenPro",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "HydrogenPro"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "PGS",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "PGS"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Norwegian Air Shuttle",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Norwegian Air Shuttle"
+    },
+    {
+      "role": null,
+      "body": null,
+      "organisation": "Nordic Unmanned",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Nordic Unmanned"
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": null, \"body\": null, \"organisation\": \"Smite AS\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": 100, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Eier selskapet Smite AS 100%\"}, {\"role\": null, \"body\": null, \"organisation\": \"Hexagon Purus\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Hexagon Purus\"}, {\"role\": null, \"body\": null, \"organisation\": \"HydrogenPro\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"HydrogenPro\"}, {\"role\": null, \"body\": null, \"organisation\": \"PGS\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"PGS\"}, {\"role\": null, \"body\": null, \"organisation\": \"Norwegian Air Shuttle\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Norwegian Air Shuttle\"}, {\"role\": null, \"body\": null, \"organisation\": \"Nordic Unmanned\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Nordic Unmanned\"}]}"
+}

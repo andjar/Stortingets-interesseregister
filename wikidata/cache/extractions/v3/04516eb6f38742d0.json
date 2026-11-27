@@ -1,0 +1,110 @@
+{
+  "block_id": "04516eb6f38742d0",
+  "person": "Ytrevik, Sebastian Saltrø (FrP, Vestfold)",
+  "section": "§2",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 55,
+  "usage": {
+    "prompt_tokens": 1948,
+    "completion_tokens": 2858,
+    "total_tokens": 4806,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2327,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-01T01:25:48+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": "Nestleder",
+      "body": null,
+      "organisation": "Fremskrittspartiets Ungdom",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "2. Nestleder, Fremskrittspartiets Ungdom. Vært lønnet, men ikke nå lenger."
+    },
+    {
+      "role": "Medlem",
+      "body": "kommunestyret",
+      "organisation": "Larvik Kommune",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Kommunestyremedlem, Larvik Kommune. Godtgjøres, sagt det fra meg i vara perioden."
+    },
+    {
+      "role": "Styremedlem",
+      "body": null,
+      "organisation": "Larvik kulturhus Bølgen KF",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Styremedlem, Larvik kulturhus Bølgen KF."
+    },
+    {
+      "role": "Styremedlem",
+      "body": null,
+      "organisation": "Larviks Kommunale boligstiftelse",
+      "org_number": null,
+      "paid": "unknown",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Styremedlem, Larviks Kommunale boligstiftelse."
+    },
+    {
+      "role": "Fylkestingsmedlem",
+      "body": null,
+      "organisation": "Vestfold fylkeskommune",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Fylkestingsmedlem, Vestfold fylkeskommune. Godtgjøres."
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": \"Nestleder\", \"body\": null, \"organisation\": \"Fremskrittspartiets Ungdom\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"2. Nestleder, Fremskrittspartiets Ungdom. Vært lønnet, men ikke nå lenger.\"}, {\"role\": \"Medlem\", \"body\": \"kommunestyret\", \"organisation\": \"Larvik Kommune\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Kommunestyremedlem, Larvik Kommune. Godtgjøres, sagt det fra meg i vara perioden.\"}, {\"role\": \"Styremedlem\", \"body\": null, \"organisation\": \"Larvik kulturhus Bølgen KF\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Styremedlem, Larvik kulturhus Bølgen KF.\"}, {\"role\": \"Styremedlem\", \"body\": null, \"organisation\": \"Larviks Kommunale boligstiftelse\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Styremedlem, Larviks Kommunale boligstiftelse.\"}, {\"role\": \"Fylkestingsmedlem\", \"body\": null, \"organisation\": \"Vestfold fylkeskommune\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Fylkestingsmedlem, Vestfold fylkeskommune. Godtgjøres.\"}]}"
+}

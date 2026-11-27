@@ -1,0 +1,124 @@
+{
+  "block_id": "3075793968694695",
+  "person": "Bollestad, Olaug Vervik (KrF, Rogaland)",
+  "section": "§3",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 57.1,
+  "usage": {
+    "prompt_tokens": 2058,
+    "completion_tokens": 3020,
+    "total_tokens": 5078,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2297,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-01T07:32:26+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": "Deltaker",
+      "body": null,
+      "organisation": "TV2",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2020-08",
+      "end": "2020-08",
+      "on_leave": false,
+      "source_text": "Deltagelse i tv-programmet \"\"\"\"Huskestue\"\"\"\" på TV2, august 2020. Honorar er gitt bort."
+    },
+    {
+      "role": "Deltaker",
+      "body": null,
+      "organisation": "Monster Entertainment AS",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2020",
+      "end": "2020",
+      "on_leave": false,
+      "source_text": "Monster Entertainment AS 2020 TV-opptak"
+    },
+    {
+      "role": "Deltaker",
+      "body": null,
+      "organisation": "SEEFOOD AS",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2020",
+      "end": "2020",
+      "on_leave": false,
+      "source_text": "SEEFOOD AS TV-opptak 2020"
+    },
+    {
+      "role": "Deltaker",
+      "body": null,
+      "organisation": "TV Norge",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2021-03",
+      "end": "2021-03",
+      "on_leave": false,
+      "source_text": "Deltagelse i tv-programmet \"\"\"\"4-stjerners middag\"\"\"\" på TV Norge, mars 2021. Honorar er gitt bort."
+    },
+    {
+      "role": "Forfatter",
+      "body": null,
+      "organisation": null,
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2021",
+      "end": "2024",
+      "on_leave": false,
+      "source_text": "Inntekt fra bokutgivelse \"\"\"\"Snakk sant om livet\"\"\"\". Boken min, \"\"\"\"Snakk sant om livet\"\"\"\" kom ut i 2021. Fått honorar i 2021, 2022, 2023 og 2024"
+    },
+    {
+      "role": "Rettighetshaver",
+      "body": null,
+      "organisation": "Kopinor",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2024",
+      "end": "2024",
+      "on_leave": false,
+      "source_text": "Kopinor 2024 det er etter folk hørt lydboken min med samme tittel."
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": \"Deltaker\", \"body\": null, \"organisation\": \"TV2\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2020-08\", \"end\": \"2020-08\", \"on_leave\": false, \"source_text\": \"Deltagelse i tv-programmet \\\"\\\"\\\"\\\"Huskestue\\\"\\\"\\\"\\\" på TV2, august 2020. Honorar er gitt bort.\"}, {\"role\": \"Deltaker\", \"body\": null, \"organisation\": \"Monster Entertainment AS\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2020\", \"end\": \"2020\", \"on_leave\": false, \"source_text\": \"Monster Entertainment AS 2020 TV-opptak\"}, {\"role\": \"Deltaker\", \"body\": null, \"organisation\": \"SEEFOOD AS\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2020\", \"end\": \"2020\", \"on_leave\": false, \"source_text\": \"SEEFOOD AS TV-opptak 2020\"}, {\"role\": \"Deltaker\", \"body\": null, \"organisation\": \"TV Norge\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2021-03\", \"end\": \"2021-03\", \"on_leave\": false, \"source_text\": \"Deltagelse i tv-programmet \\\"\\\"\\\"\\\"4-stjerners middag\\\"\\\"\\\"\\\" på TV Norge, mars 2021. Honorar er gitt bort.\"}, {\"role\": \"Forfatter\", \"body\": null, \"organisation\": null, \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2021\", \"end\": \"2024\", \"on_leave\": false, \"source_text\": \"Inntekt fra bokutgivelse \\\"\\\"\\\"\\\"Snakk sant om livet\\\"\\\"\\\"\\\". Boken min, \\\"\\\"\\\"\\\"Snakk sant om livet\\\"\\\"\\\"\\\" kom ut i 2021. Fått honorar i 2021, 2022, 2023 og 2024\"}, {\"role\": \"Rettighetshaver\", \"body\": null, \"organisation\": \"Kopinor\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2024\", \"end\": \"2024\", \"on_leave\": false, \"source_text\": \"Kopinor 2024 det er etter folk hørt lydboken min med samme tittel.\"}]}"
+}

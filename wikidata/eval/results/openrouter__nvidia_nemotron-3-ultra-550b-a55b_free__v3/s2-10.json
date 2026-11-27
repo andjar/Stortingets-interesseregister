@@ -1,0 +1,10 @@
+{
+  "id": "§2-10",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "seconds": 13.1,
+  "served_by": "Nvidia",
+  "content": "{\"disclosures\": [{\"role\": \"Parlamentarisk nestleder\", \"body\": null, \"organisation\": \"Arbeiderpartiet\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"**Parlamentarisk nestleder i Arbeiderpartiet - mottar godtgjørelse\"}]}"
+}

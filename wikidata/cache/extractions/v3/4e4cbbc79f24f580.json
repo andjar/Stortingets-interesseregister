@@ -1,0 +1,124 @@
+{
+  "block_id": "4e4cbbc79f24f580",
+  "person": "Kloster, Paal (SV, Rogaland)",
+  "section": "§2",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 109.5,
+  "usage": {
+    "prompt_tokens": 1994,
+    "completion_tokens": 4004,
+    "total_tokens": 5998,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 3349,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-01T09:54:14+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": "Styremedlem",
+      "body": null,
+      "organisation": "Sameiet Nytorget 6, Stavanger",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Styremedlem Sameiet Nytorget 6, Stavanger. Årlig honorar kr 5000"
+    },
+    {
+      "role": "Varamedlem",
+      "body": null,
+      "organisation": "Stiftelsen Utleieboliger Stavanger",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Varamedlem Stiftelsen Utleieboliger Stavanger. Ulønnet"
+    },
+    {
+      "role": "Kommunestyremedlem",
+      "body": null,
+      "organisation": "Stavanger",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Kommunestyremedlem Stavanger for SV. Mottar honorar for deltakelse i kommunestyremøter."
+    },
+    {
+      "role": "Medlem",
+      "body": "Hillevåg kommunedelsutvalg",
+      "organisation": "Stavanger",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Medlem Hillevåg kommunedelsutvalg, Stavanger. Mottar honorar for møtedeltakelse."
+    },
+    {
+      "role": "Varamedlem",
+      "body": "Utvalg for by- og samfunnsutvikling",
+      "organisation": "Stavanger",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Varamedlem Utvalg for by- og samfunnsutvikling, Stavanger. Mottar honorar for møtedeltakelse"
+    },
+    {
+      "role": "Varamedlem",
+      "body": "formannskapet",
+      "organisation": "Stavanger",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Varamedlem Stavanger formannskap. Mottar honorar for møtedeltakelse."
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": \"Styremedlem\", \"body\": null, \"organisation\": \"Sameiet Nytorget 6, Stavanger\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Styremedlem Sameiet Nytorget 6, Stavanger. Årlig honorar kr 5000\"}, {\"role\": \"Varamedlem\", \"body\": null, \"organisation\": \"Stiftelsen Utleieboliger Stavanger\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Varamedlem Stiftelsen Utleieboliger Stavanger. Ulønnet\"}, {\"role\": \"Kommunestyremedlem\", \"body\": null, \"organisation\": \"Stavanger\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Kommunestyremedlem Stavanger for SV. Mottar honorar for deltakelse i kommunestyremøter.\"}, {\"role\": \"Medlem\", \"body\": \"Hillevåg kommunedelsutvalg\", \"organisation\": \"Stavanger\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Medlem Hillevåg kommunedelsutvalg, Stavanger. Mottar honorar for møtedeltakelse.\"}, {\"role\": \"Varamedlem\", \"body\": \"Utvalg for by- og samfunnsutvikling\", \"organisation\": \"Stavanger\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Varamedlem Utvalg for by- og samfunnsutvikling, Stavanger. Mottar honorar for møtedeltakelse\"}, {\"role\": \"Varamedlem\", \"body\": \"formannskapet\", \"organisation\": \"Stavanger\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Varamedlem Stavanger formannskap. Mottar honorar for møtedeltakelse.\"}]}"
+}

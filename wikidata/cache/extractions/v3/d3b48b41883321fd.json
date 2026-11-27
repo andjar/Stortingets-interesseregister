@@ -1,0 +1,110 @@
+{
+  "block_id": "d3b48b41883321fd",
+  "person": "Borgli, Pål Morten (FrP, Rogaland)",
+  "section": "§2",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 91.4,
+  "usage": {
+    "prompt_tokens": 1942,
+    "completion_tokens": 3119,
+    "total_tokens": 5061,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2606,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-11-30T19:40:08+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": "Leder",
+      "body": "styret",
+      "organisation": "Sandnes Havn KF",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Styrets leder Sandnes Havn KF (fast godtgjørelse )"
+    },
+    {
+      "role": "Leder",
+      "body": "styret",
+      "organisation": "Freeman AS",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": "2025-10-01",
+      "on_leave": false,
+      "source_text": "Styrets leder Freeman AS ( lønnet t.o.m 01.10.2025 )"
+    },
+    {
+      "role": "Leder",
+      "body": "styret",
+      "organisation": "Fryd Forvaltning 8",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Styrets leder Fryd Forvaltning 8 (ingen godtgjørelse )"
+    },
+    {
+      "role": "Varamedlem",
+      "body": null,
+      "organisation": "Forus Næringspark",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Varamedlem Forus Næringspark ( godtgjørelse ved innkalling og møtedeltakelse)"
+    },
+    {
+      "role": "Leder",
+      "body": null,
+      "organisation": "SMB Norge avd. Stavanger",
+      "org_number": null,
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "SMB Norge avd. Stavanger, leder, (ingen godtgjørelse)"
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": \"Leder\", \"body\": \"styret\", \"organisation\": \"Sandnes Havn KF\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Styrets leder Sandnes Havn KF (fast godtgjørelse )\"}, {\"role\": \"Leder\", \"body\": \"styret\", \"organisation\": \"Freeman AS\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": \"2025-10-01\", \"on_leave\": false, \"source_text\": \"Styrets leder Freeman AS ( lønnet t.o.m 01.10.2025 )\"}, {\"role\": \"Leder\", \"body\": \"styret\", \"organisation\": \"Fryd Forvaltning 8\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Styrets leder Fryd Forvaltning 8 (ingen godtgjørelse )\"}, {\"role\": \"Varamedlem\", \"body\": null, \"organisation\": \"Forus Næringspark\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Varamedlem Forus Næringspark ( godtgjørelse ved innkalling og møtedeltakelse)\"}, {\"role\": \"Leder\", \"body\": null, \"organisation\": \"SMB Norge avd. Stavanger\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"SMB Norge avd. Stavanger, leder, (ingen godtgjørelse)\"}]}"
+}

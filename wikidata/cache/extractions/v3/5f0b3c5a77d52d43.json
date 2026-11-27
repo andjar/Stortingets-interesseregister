@@ -1,0 +1,96 @@
+{
+  "block_id": "5f0b3c5a77d52d43",
+  "person": "Haarr, Margrethe (Sp, Hedmark)",
+  "section": "§2",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 59.1,
+  "usage": {
+    "prompt_tokens": 1956,
+    "completion_tokens": 2667,
+    "total_tokens": 4623,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2253,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-01T08:39:56+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": "Styremedlem (regionkontakt)",
+      "body": null,
+      "organisation": "Hedmark Senterparti",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Styremedlem (regionkontakt) i Hedmark Senterparti\nÅrlig godtgjøring på 2500,-"
+    },
+    {
+      "role": "Medlem",
+      "body": "kommunestyre",
+      "organisation": "Kongsvinger",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Medlem av kommunestyre i Kongsvinger."
+    },
+    {
+      "role": "Medlem",
+      "body": "Komite for Oppvekst",
+      "organisation": "Kongsvinger kommune",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Medlem av Komite for Oppvekst Kongsvinger kommune"
+    },
+    {
+      "role": "2. varamedlem",
+      "body": "Formannskapet",
+      "organisation": "Kongsvinger kommune",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "2. varamedlem til Formannskapet i Kongsvinger kommune"
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": \"Styremedlem (regionkontakt)\", \"body\": null, \"organisation\": \"Hedmark Senterparti\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Styremedlem (regionkontakt) i Hedmark Senterparti\\nÅrlig godtgjøring på 2500,-\"}, {\"role\": \"Medlem\", \"body\": \"kommunestyre\", \"organisation\": \"Kongsvinger\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Medlem av kommunestyre i Kongsvinger.\"}, {\"role\": \"Medlem\", \"body\": \"Komite for Oppvekst\", \"organisation\": \"Kongsvinger kommune\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Medlem av Komite for Oppvekst Kongsvinger kommune\"}, {\"role\": \"2. varamedlem\", \"body\": \"Formannskapet\", \"organisation\": \"Kongsvinger kommune\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"2. varamedlem til Formannskapet i Kongsvinger kommune\"}]}"
+}

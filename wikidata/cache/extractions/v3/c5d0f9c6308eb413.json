@@ -1,0 +1,96 @@
+{
+  "block_id": "c5d0f9c6308eb413",
+  "person": "Høgestøl, Sofie (V, Oslo)",
+  "section": "§2",
+  "ok": true,
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v3",
+  "response_format": "json_schema",
+  "served_by": "Nvidia",
+  "seconds": 36.1,
+  "usage": {
+    "prompt_tokens": 1990,
+    "completion_tokens": 1661,
+    "total_tokens": 3651,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1120,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "extracted_at": "2026-12-01T09:22:40+0100",
+  "error": null,
+  "disclosures": [
+    {
+      "role": "Styremedlem",
+      "body": null,
+      "organisation": "Norges Narkotikapolitiforbund",
+      "org_number": "924655488",
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": null,
+      "on_leave": false,
+      "source_text": "Styremedlem, Norges Narkotikapolitiforbund (Org. nr 924 655 488) (Ulønnet)"
+    },
+    {
+      "role": "Styremedlem",
+      "body": null,
+      "organisation": "SIKT Alumni",
+      "org_number": "815341392",
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": null,
+      "end": "2022",
+      "on_leave": false,
+      "source_text": "Var styremedlem i SIKT Alumni frem til starten av 2022 (Org. nr. 815 341 392) (ulønnet)"
+    },
+    {
+      "role": "Styremedlem",
+      "body": null,
+      "organisation": "Store norske leksikon",
+      "org_number": "914337658",
+      "paid": "no",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2022-03",
+      "end": "2024-03",
+      "on_leave": false,
+      "source_text": "Styremedlem, Store norske leksikon fra mars 2022 til mars 2024 (Org. nr. 914 337 658) (Ulønnet)"
+    },
+    {
+      "role": "Styremedlem",
+      "body": null,
+      "organisation": "Det europeiske Wergelandsenteret",
+      "org_number": null,
+      "paid": "yes",
+      "share_count": null,
+      "share_percent": null,
+      "held_via": null,
+      "start": "2023-10",
+      "end": null,
+      "on_leave": false,
+      "source_text": "Styremedlem, Det europeiske Wergelandsenteret fra oktober 2023 (lønnet)"
+    }
+  ],
+  "content": "{\"disclosures\": [{\"role\": \"Styremedlem\", \"body\": null, \"organisation\": \"Norges Narkotikapolitiforbund\", \"org_number\": \"924655488\", \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Styremedlem, Norges Narkotikapolitiforbund (Org. nr 924 655 488) (Ulønnet)\"}, {\"role\": \"Styremedlem\", \"body\": null, \"organisation\": \"SIKT Alumni\", \"org_number\": \"815341392\", \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": \"2022\", \"on_leave\": false, \"source_text\": \"Var styremedlem i SIKT Alumni frem til starten av 2022 (Org. nr. 815 341 392) (ulønnet)\"}, {\"role\": \"Styremedlem\", \"body\": null, \"organisation\": \"Store norske leksikon\", \"org_number\": \"914337658\", \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2022-03\", \"end\": \"2024-03\", \"on_leave\": false, \"source_text\": \"Styremedlem, Store norske leksikon fra mars 2022 til mars 2024 (Org. nr. 914 337 658) (Ulønnet)\"}, {\"role\": \"Styremedlem\", \"body\": null, \"organisation\": \"Det europeiske Wergelandsenteret\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": \"2023-10\", \"end\": null, \"on_leave\": false, \"source_text\": \"Styremedlem, Det europeiske Wergelandsenteret fra oktober 2023 (lønnet)\"}]}"
+}

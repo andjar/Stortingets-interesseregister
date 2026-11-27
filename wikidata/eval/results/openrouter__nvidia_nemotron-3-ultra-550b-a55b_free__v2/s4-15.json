@@ -1,0 +1,10 @@
+{
+  "id": "§4-15",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "provider": "openrouter",
+  "prompt": "v2",
+  "response_format": "json_schema",
+  "seconds": 44.9,
+  "served_by": "Nvidia",
+  "content": "{\"disclosures\": [{\"role\": \"sommelier\", \"organisation\": \"Vino Bar AS\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Timebasert hos Vino Bar AS med arbeid som sommelier\"}, {\"role\": \"servitør\", \"organisation\": \"Vino Bar AS\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"og arbeid som servitør\"}]}"
+}
