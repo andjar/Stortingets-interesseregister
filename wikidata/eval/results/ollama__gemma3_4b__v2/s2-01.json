@@ -1,0 +1,8 @@
+{
+ "id": "§2-01",
+ "model": "gemma3:4b",
+ "provider": "ollama",
+ "prompt": "v2",
+ "seconds": 10.969,
+ "content": "{\"disclosures\": [{\"role\": \"Medlem\", \"organisation\": \"British-Norwegian Chamber of Commerce (BNCC)\", \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"on_leave\": false, \"source_text\": \"British-Norwegian Chamber of Commerce (BNCC) Ikke lønnet.\"}]}"
+}

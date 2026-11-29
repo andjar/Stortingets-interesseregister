@@ -1,0 +1,8 @@
+{
+ "id": "§2-10",
+ "model": "gemma3:4b",
+ "provider": "ollama",
+ "prompt": "v2",
+ "seconds": 4.024,
+ "content": "{\"disclosures\": [{\"role\": \"Parlamentarisk nestleder\", \"organisation\": \"Arbeiderpartiet\", \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"on_leave\": false, \"source_text\": \"**Parlamentarisk nestleder i Arbeiderpartiet - mottar godtgjørelse**\"}]}"
+}

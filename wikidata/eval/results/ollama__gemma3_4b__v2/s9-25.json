@@ -1,0 +1,8 @@
+{
+ "id": "§9-25",
+ "model": "gemma3:4b",
+ "provider": "ollama",
+ "prompt": "v2",
+ "seconds": 3.857,
+ "content": "{\"disclosures\": [{\"role\": null, \"organisation\": \"Fjell-Ljom AS\", \"paid\": \"unknown\", \"share_count\": 2, \"share_percent\": 0.219, \"held_via\": null, \"on_leave\": false, \"source_text\": \"Fjell-Ljom AS, 2 aksjer.\"}]}"
+}

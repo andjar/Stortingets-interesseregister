@@ -1,0 +1,8 @@
+{
+ "id": "§5-17",
+ "model": "gemma3:4b",
+ "provider": "ollama",
+ "prompt": "v2",
+ "seconds": 4.122,
+ "content": "{\"disclosures\": [{\"role\": \"funksjonærkontostatus\", \"organisation\": \"Sparebanken Norge\", \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"on_leave\": true, \"source_text\": \"Permisjon fra Sparebanken Norge, ingen lønn og heller ikke lån på ansattbetingelser, beholdt funksjonærkontostatus på innskuddskonti.\"}]}"
+}

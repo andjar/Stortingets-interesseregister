@@ -1,0 +1,8 @@
+{
+ "id": "§2-07",
+ "model": "gemma3:4b",
+ "provider": "ollama",
+ "prompt": "v2",
+ "seconds": 12.773,
+ "content": "{\"disclosures\": [{\"role\": \"Styreleder\", \"organisation\": \"Pactum Beta AS\", \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"on_leave\": false, \"source_text\": \"Styreleder, Pactum Beta AS (ikke godtgjørelse)\"}, {\"role\": \"Styreleder\", \"organisation\": \"Pactum Epsilon AS\", \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"on_leave\": false, \"source_text\": \"Styreleder, Pactum Epsilon AS (ikke godtgjørelse)\"}, {\"role\": \"Varamedlem\", \"organisation\": \"Pactum Theta AS\", \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"on_leave\": false, \"source_text\": \"Varamedlem, Pactum Theta AS (ikke godtgjørelse)\"}, {\"role\": \"Styreleder\", \"organisation\": \"Storehorn AS\", \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"on_leave\": false, \"source_text\": \"Styreleder, Storehorn AS (ikke godtgjørelse)\"}, {\"role\": \"Styreleder\", \"organisation\": \"Pactum AS\", \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"on_leave\": false, \"source_text\": \"Styreleder, Pactum AS (ikke godtgjørelse)\"}]}"
+}
