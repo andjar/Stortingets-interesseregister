@@ -15,6 +15,15 @@ data_file <- here("data", "data.csv")
 quarto_yaml_file <- "_quarto.yml"
 index_qmd_file <- "index.qmd"
 
+# --- Wikidata reconciliation (optional) ---
+# Pages are added only if the Wikidata pipeline has been run (wikidata/data/reconciliation.csv).
+wd <- NULL
+if (file.exists(file.path("wikidata", "R", "book_pages.R"))) {
+  source(file.path("wikidata", "R", "book_pages.R"))
+  wd <- wd_book_data()
+  if (!is.null(wd)) message("Adding Wikidata reconciliation pages.")
+}
+
 # Create output directories if they don't exist
 dir.create(output_dir_politicians, showWarnings = FALSE, recursive = TRUE)
 dir.create(output_dir_dates, showWarnings = FALSE, recursive = TRUE)
@@ -132,6 +141,7 @@ for (p in all_persons) {
   
   # Start writing QMD content
   qmd_content <- paste0("# ", p, "\n\n")
+  if (!is.null(wd)) qmd_content <- paste0(qmd_content, wd_person_section(p, wd))
   
   for (i in 1:nrow(person_data)) {
     current_row <- person_data[i, ]
@@ -366,6 +376,8 @@ writeLines(date_index_content, date_index_file, useBytes = TRUE)
 
 message("Generated 4 index pages.")
 
+wd_index_file <- if (!is.null(wd)) wd_overview_page(wd, politician_meta, output_dir_indexes) else NULL
+
 # --- Generate _quarto.yml ---
 # Using website type instead of book - better for many pages, lower memory usage
 # Key: embed-resources: false prevents loading all resources into memory per page
@@ -430,6 +442,14 @@ quarto_config <- list(
     )
   )
 )
+
+if (!is.null(wd_index_file)) {
+  quarto_config$website$navbar$left <- c(quarto_config$website$navbar$left,
+                                         list(list(text = "Wikidata", href = wd_index_file)))
+  quarto_config$website$sidebar[[1]]$contents[[1]]$contents <- c(
+    quarto_config$website$sidebar[[1]]$contents[[1]]$contents,
+    list(list(text = "Wikidata reconciliation", href = wd_index_file)))
+}
 
 write_yaml(quarto_config, quarto_yaml_file, handlers = list(logical = yaml::verbatim_logical))
 message(quarto_yaml_file, " generated successfully.")

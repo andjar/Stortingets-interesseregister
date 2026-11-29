@@ -1,0 +1,8 @@
+{
+ "id": "§5-18",
+ "model": "gemma3:4b",
+ "provider": "ollama",
+ "prompt": "v2",
+ "seconds": 4.171,
+ "content": "{\"disclosures\": [{\"role\": \"permisjon fra Econa\", \"organisation\": \"Econa\", \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"on_leave\": true, \"source_text\": \"80 % permisjon fra Econa ved møte som vararepresentant, med 20 % lønn. Dette for å kunne utføre nødvendige arbeidsoppgaver for Econa.\"}]}"
+}

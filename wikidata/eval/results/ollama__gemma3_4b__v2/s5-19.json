@@ -1,0 +1,8 @@
+{
+ "id": "§5-19",
+ "model": "gemma3:4b",
+ "provider": "ollama",
+ "prompt": "v2",
+ "seconds": 3.866,
+ "content": "{\"disclosures\": [{\"role\": null, \"organisation\": \"Helse Sør Øst\", \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"on_leave\": true, \"source_text\": \"Permisjon ulønnet, til oktober 2025, fra Helse Sør Øst\"}]}"
+}

@@ -1,0 +1,8 @@
+{
+ "id": "§4-13",
+ "model": "gemma3:4b",
+ "provider": "ollama",
+ "prompt": "v2",
+ "seconds": 6.176,
+ "content": "{\"disclosures\": [{\"role\": \"advokat\", \"organisation\": \"Advokatfirma Folkman AS\", \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"on_leave\": false, \"source_text\": \"Stilling som advokat, Advokatfirma Folkman AS\"}, {\"role\": \"regnskapsmedarbeider\", \"organisation\": \"Zimmermann Økonomi og Regnskap AS\", \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"on_leave\": false, \"source_text\": \"Stilling som regnskapsmedarbeider, Zimmermann Økonomi og Regnskap AS\"}]}"
+}

@@ -1,0 +1,8 @@
+{
+ "id": "§3-22",
+ "model": "gemma3:4b",
+ "provider": "ollama",
+ "prompt": "v2",
+ "seconds": 4.346,
+ "content": "{\"disclosures\": [{\"role\": \"Bokutgivelse\", \"organisation\": \"J.M. Stenersens forlag\", \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"on_leave\": false, \"source_text\": \"Bokutgivelse: \\\"22. juli - og alle dagene etterpå\\\" (2021), bok og lydbok. J.M. Stenersens forlag.\"}]}"
+}

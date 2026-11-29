@@ -1,0 +1,8 @@
+{
+ "id": "§9-28",
+ "model": "gemma3:4b",
+ "provider": "ollama",
+ "prompt": "v2",
+ "seconds": 8.346,
+ "content": "{\"disclosures\": [{\"role\": null, \"organisation\": \"Sparebank 1 Ringerike Hadeland\", \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"on_leave\": false, \"source_text\": \"Sparebank 1 Ringerike Hadeland, 300 egenkapitalbevis\"}, {\"role\": null, \"organisation\": \"Prinsensgate 8, Oslo\", \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": \"Roar Jønnes\", \"on_leave\": false, \"source_text\": \"Eier av leilighet i Prinsensgate 8, Oslo sammen med ektefelle Roar\"}, {\"role\": null, \"organisation\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"on_leave\": false, \"source_text\": \"Leiligheten leies ut som bolig til privatperson.\"}]}"
+}

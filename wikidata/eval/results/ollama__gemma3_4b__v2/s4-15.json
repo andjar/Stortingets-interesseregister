@@ -1,0 +1,8 @@
+{
+ "id": "§4-15",
+ "model": "gemma3:4b",
+ "provider": "ollama",
+ "prompt": "v2",
+ "seconds": 5.594,
+ "content": "{\"disclosures\": [{\"role\": \"sommelier\", \"organisation\": \"Vino Bar AS\", \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"on_leave\": false, \"source_text\": \"Timebasert hos Vino Bar AS med arbeid som sommelier, med vinkurs\"}, {\"role\": \"servitør\", \"organisation\": \"Vino Bar AS\", \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"on_leave\": false, \"source_text\": \"og arbeid som servitør\"}]}"
+}

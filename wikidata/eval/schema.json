@@ -1,0 +1,91 @@
+{
+ "type": "object",
+ "properties": {
+  "disclosures": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "role": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "organisation": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "org_number": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "paid": {
+      "type": "string",
+      "enum": [
+       "yes",
+       "no",
+       "unknown"
+      ]
+     },
+     "share_count": {
+      "type": [
+       "integer",
+       "null"
+      ]
+     },
+     "share_percent": {
+      "type": [
+       "number",
+       "null"
+      ]
+     },
+     "held_via": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "start": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "end": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "on_leave": {
+      "type": "boolean"
+     },
+     "source_text": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "role",
+     "organisation",
+     "org_number",
+     "paid",
+     "share_count",
+     "share_percent",
+     "held_via",
+     "start",
+     "end",
+     "on_leave",
+     "source_text"
+    ]
+   }
+  }
+ },
+ "required": [
+  "disclosures"
+ ]
+}

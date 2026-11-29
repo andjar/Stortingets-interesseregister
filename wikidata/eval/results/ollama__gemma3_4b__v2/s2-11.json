@@ -1,0 +1,8 @@
+{
+ "id": "§2-11",
+ "model": "gemma3:4b",
+ "provider": "ollama",
+ "prompt": "v2",
+ "seconds": 16.197,
+ "content": "{\"disclosures\": [{\"role\": \"styreverv valgt av de ansatte\", \"organisation\": \"Helse Nord RHF\", \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"on_leave\": true, \"source_text\": \"Permisjon fra styreverv valgt av de ansatte i Helse Nord RHF frem til nyvalg i mai 2026.\"}, {\"role\": \"konserntillitsvalgtverv\", \"organisation\": \"LO Stat\", \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"on_leave\": true, \"source_text\": \"Permisjon fra konserntillitsvalgtverv for LO Stat i Helse Nord RHF frem til 30.04.26.\"}, {\"role\": \"Nestleder i styret\", \"organisation\": \"Vestvågøy ASVO\", \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"on_leave\": false, \"source_text\": \"Nestleder i styret Vestvågøy ASVO, honorar.\"}, {\"role\": \"Varamedlem styret\", \"organisation\": \"Fagforbundet Nordland\", \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"on_leave\": false, \"source_text\": \"Varamedlem styret i Fagforbundet Nordland, møtegodtgjørelse.\"}, {\"role\": \"Vara landsstyret\", \"organisation\": \"Fagforbundet\", \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"on_leave\": false, \"source_text\": \"Vara landsstyret Fagforbundet, ulønnet.\"}, {\"role\": \"Leder\", \"organisation\": \"LO Stat Nordland\", \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"on_leave\": false, \"source_text\": \"Leder LO Stat Nordland, ulønnet.\"}]}"
+}

@@ -1,0 +1,8 @@
+{
+ "id": "§2-09",
+ "model": "gemma3:4b",
+ "provider": "ollama",
+ "prompt": "v2",
+ "seconds": 6.087,
+ "content": "{\"disclosures\": [{\"role\": \"Styreleder\", \"organisation\": \"Senter Borettslag\", \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"on_leave\": false, \"source_text\": \"Styreleder i Senter Borettslag. Årlig godtgjørelse.\"}, {\"role\": \"Styremedlem\", \"organisation\": \"Lillestrøm Kajakklubb\", \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"on_leave\": false, \"source_text\": \"Styremedlem i Lillestrøm Kajakklubb. Ingen godtgjørelse.\"}]}"
+}

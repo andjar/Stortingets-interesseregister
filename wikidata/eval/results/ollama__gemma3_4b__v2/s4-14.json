@@ -1,0 +1,8 @@
+{
+ "id": "§4-14",
+ "model": "gemma3:4b",
+ "provider": "ollama",
+ "prompt": "v2",
+ "seconds": 4.382,
+ "content": "{\"disclosures\": [{\"role\": \"Sales manager Scandianvia\", \"organisation\": \"SAPPI EUROPE\", \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"on_leave\": false, \"source_text\": \"Jeg er ansatt ved SAPPI EUROPE, i Brussel. Sales manager Scandianvia. 100% stilling. www.sappi.com\"}]}"
+}

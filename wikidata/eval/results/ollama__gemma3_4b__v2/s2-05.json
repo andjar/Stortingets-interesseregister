@@ -1,0 +1,8 @@
+{
+ "id": "§2-05",
+ "model": "gemma3:4b",
+ "provider": "ollama",
+ "prompt": "v2",
+ "seconds": 8.453,
+ "content": "{\"disclosures\": [{\"role\": \"Styremedlem\", \"organisation\": \"Fagforbundet Oslo\", \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"on_leave\": false, \"source_text\": \"Styremedlem Fagforbundet Oslo, ulønnet.\"}, {\"role\": \"Representantskapsmedlem\", \"organisation\": \"Fagforbundet Oslo\", \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"on_leave\": false, \"source_text\": \"Representantskapsmedlem Fagforbundet Oslo, ulønnet.\"}, {\"role\": \"Representantskapsmedlem\", \"organisation\": \"LO i Oslo\", \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"on_leave\": false, \"source_text\": \"Representantskapsmedlem LO i Oslo, ulønnet.\"}]}"
+}

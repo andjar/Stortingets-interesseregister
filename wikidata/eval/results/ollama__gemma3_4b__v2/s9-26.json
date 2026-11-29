@@ -1,0 +1,8 @@
+{
+ "id": "§9-26",
+ "model": "gemma3:4b",
+ "provider": "ollama",
+ "prompt": "v2",
+ "seconds": 8.89,
+ "content": "{\"disclosures\": [{\"role\": null, \"organisation\": \"Aker ASA\", \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"on_leave\": false, \"source_text\": \"Aker ASA\"}, {\"role\": null, \"organisation\": \"Frontline\", \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"on_leave\": false, \"source_text\": \"Frontline\"}, {\"role\": null, \"organisation\": \"Norsk Hydro\", \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"on_leave\": false, \"source_text\": \"Norsk Hydro\"}, {\"role\": null, \"organisation\": \"MOWI\", \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"on_leave\": false, \"source_text\": \"MOWI\"}]}"
+}

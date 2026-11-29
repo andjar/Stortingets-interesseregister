@@ -1,0 +1,8 @@
+{
+ "id": "§4-16",
+ "model": "gemma3:4b",
+ "provider": "ollama",
+ "prompt": "v2",
+ "seconds": 8.065,
+ "content": "{\"disclosures\": [{\"role\": \"kontrakt inngått\", \"organisation\": \"Monkberry\", \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"on_leave\": false, \"source_text\": \"** Kontrakt inngått 19. juni 2014 med tv-produksjonsselskapet Monkberry om å utvikle og spille inn 3 episoder av nytt programkonsept som skal sendes på NRK. Honorar overstiger 50.000 kr.\"}, {\"role\": null, \"organisation\": \"Tiden forlag\", \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"on_leave\": false, \"source_text\": \"**Kontrakt med Tiden forlag om bokutgivelse oktober 2020. Honorar overstiger 50.000 kr.**\"}]}"
+}

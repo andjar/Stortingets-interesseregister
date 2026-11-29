@@ -1,0 +1,131 @@
+{
+ "version": "v3",
+ "system": "You extract structured data from the Norwegian Parliament's register of interests (Stortingets register over verv og økonomiske interesser).\nThe input is the text ONE representative registered under ONE section. Return JSON matching the schema.\nRules:\n1. Every line or sentence that names a role, position, employment, contract or holding MUST become its own disclosure. Never drop one, never merge two, never output an empty one. If the text names nothing (e.g. only a comment), return an empty list.\n2. Split role, body and organisation:\n   - organisation: the organisation, company, municipality or party, copied exactly as written.\n   - body: the board, council or committee inside that organisation, if named (e.g. \"styret\", \"landsstyret\", \"sentralstyret\", \"representantskapet\", \"kommunestyret\", \"formannskapet\", \"hovedutvalg for helse og mestring\", \"kontrollutvalget\", \"valgkomiteen\"). null if none is named.\n   - role: the person's role, without body or organisation (e.g. \"Styremedlem\", \"Leder\", \"Nestleder\", \"Varamedlem\", \"Medlem\").\n   Examples:\n   \"Nestleder i styret Vestvågøy ASVO\" -> role \"Nestleder\", body \"styret\", organisation \"Vestvågøy ASVO\".\n   \"Medlem av kommunestyret, Moss kommune\" -> role \"Medlem\", body \"kommunestyret\", organisation \"Moss kommune\".\n   \"Vara landsstyret Fagforbundet\" -> role \"Vara\", body \"landsstyret\", organisation \"Fagforbundet\".\n   \"Styremedlem i Domkirkens barnehage AS\" -> role \"Styremedlem\", body null, organisation \"Domkirkens barnehage AS\".\n   \"Medlem nasjonalparkstyret for Raet nasjonalpark\" -> role \"Medlem\", body null, organisation \"nasjonalparkstyret for Raet nasjonalpark\" (the board is itself the organisation).\n   \"Fylkestingsrepresentant\" -> role \"Fylkestingsrepresentant\", body null, organisation null.\n3. organisation: a place name that only says where something is (e.g. \"Steinkjer kommune\" for a farm) is not an organisation. null only if no organisation is named.\n4. Words like \"Permisjon fra\" are not part of the role; set on_leave=true instead.\n5. paid: \"yes\" if remunerated (godtgjort, godtgjøring, godtgjørelse, lønnet, honorar, møtegodtgjørelse), \"no\" if explicitly unpaid (ulønnet, ikke lønnet, ingen godtgjørelse, ikkje honorar), otherwise \"unknown\". Do not guess.\n6. Shareholdings: share_count = the number of shares/egenkapitalbevis with all digits and spaces removed (\"762 617 aksjer\" -> 762617). Never shorten a number. share_percent only if a % is given for that holding; never copy a percentage into share_count.\n7. A line \"Eierinteresser X:\" is a heading: every holding listed under it, until the next heading, has held_via = X. If X is the representative's own name, held_via = null.\n8. held_via is only for shareholdings. Leave it null in all other sections.\n9. org_number: only if a 9-digit Norwegian organisation number is written in the text (digits only).\n10. start/end: only if the text states a date; format YYYY-MM-DD, YYYY-MM or YYYY (\"30.04.26\" -> \"2026-04-30\").\n11. source_text: the exact words from the input that this disclosure comes from.\n12. Ignore text that belongs to another register section (e.g. a line starting with \"Andre forhold\").",
+ "shots": [
+  {
+   "role": "user",
+   "content": "Representative: Nordmann, Ola (X, Testfylke)\nSection §2 Styreverv mv. (board and other positions)\nText:\nVaramedlem i styret for Bygdelaget Nord, ulønnet.\nPermisjon fra verv som\nhovedtillitsvalgt i Fellesforbundet avd. 12 til 2027.\nMedlem kontrollutvalget Lund kommune - møtegodtgjørelse"
+  },
+  {
+   "role": "assistant",
+   "content": "{\"disclosures\": [{\"role\": \"Varamedlem\", \"body\": \"styret\", \"organisation\": \"Bygdelaget Nord\", \"org_number\": null, \"paid\": \"no\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Varamedlem i styret for Bygdelaget Nord, ulønnet.\"}, {\"role\": \"hovedtillitsvalgt\", \"body\": null, \"organisation\": \"Fellesforbundet avd. 12\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": \"2027\", \"on_leave\": true, \"source_text\": \"Permisjon fra verv som hovedtillitsvalgt i Fellesforbundet avd. 12 til 2027.\"}, {\"role\": \"Medlem\", \"body\": \"kontrollutvalget\", \"organisation\": \"Lund kommune\", \"org_number\": null, \"paid\": \"yes\", \"share_count\": null, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Medlem kontrollutvalget Lund kommune - møtegodtgjørelse\"}]}"
+  },
+  {
+   "role": "user",
+   "content": "Representative: Nordmann, Kari (Y, Testfylke)\nSection §9 Aksjer / Selskapsinteresser (shareholdings and company interests)\nText:\nEierinteresser Fjordholding AS:\nNordlys AS              12 450 aksjer\nBølge Invest AS          35%\nEierinteresser Kari Nordmann:\nFjordholding AS          100 aksjer\nEquinor                  1 200 aksjer"
+  },
+  {
+   "role": "assistant",
+   "content": "{\"disclosures\": [{\"role\": null, \"body\": null, \"organisation\": \"Nordlys AS\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 12450, \"share_percent\": null, \"held_via\": \"Fjordholding AS\", \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Nordlys AS              12 450 aksjer\"}, {\"role\": null, \"body\": null, \"organisation\": \"Bølge Invest AS\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": null, \"share_percent\": 35, \"held_via\": \"Fjordholding AS\", \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Bølge Invest AS          35%\"}, {\"role\": null, \"body\": null, \"organisation\": \"Fjordholding AS\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 100, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Fjordholding AS          100 aksjer\"}, {\"role\": null, \"body\": null, \"organisation\": \"Equinor\", \"org_number\": null, \"paid\": \"unknown\", \"share_count\": 1200, \"share_percent\": null, \"held_via\": null, \"start\": null, \"end\": null, \"on_leave\": false, \"source_text\": \"Equinor                  1 200 aksjer\"}]}"
+  }
+ ],
+ "user_template": "Representative: {person}\nSection {section} {section_name}\nText:\n{text}",
+ "section_names": {
+  "§2": "Styreverv mv. (board and other positions)",
+  "§3": "Selvstendig næring (self-employment / own business income)",
+  "§4": "Lønnet stilling m.v. (paid employment)",
+  "§5": "Tidligere arbeidsgiver (agreements with former employer)",
+  "§6": "Framtidig arbeidsgiver (agreements with future employer)",
+  "§9": "Aksjer / Selskapsinteresser (shareholdings and company interests)"
+ },
+ "schema": {
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+   "disclosures"
+  ],
+  "properties": {
+   "disclosures": {
+    "type": "array",
+    "items": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "role",
+      "body",
+      "organisation",
+      "org_number",
+      "paid",
+      "share_count",
+      "share_percent",
+      "held_via",
+      "start",
+      "end",
+      "on_leave",
+      "source_text"
+     ],
+     "properties": {
+      "role": {
+       "type": [
+        "string",
+        "null"
+       ]
+      },
+      "body": {
+       "type": [
+        "string",
+        "null"
+       ]
+      },
+      "organisation": {
+       "type": [
+        "string",
+        "null"
+       ]
+      },
+      "org_number": {
+       "type": [
+        "string",
+        "null"
+       ]
+      },
+      "paid": {
+       "type": "string",
+       "enum": [
+        "yes",
+        "no",
+        "unknown"
+       ]
+      },
+      "share_count": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "share_percent": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "held_via": {
+       "type": [
+        "string",
+        "null"
+       ]
+      },
+      "start": {
+       "type": [
+        "string",
+        "null"
+       ]
+      },
+      "end": {
+       "type": [
+        "string",
+        "null"
+       ]
+      },
+      "on_leave": {
+       "type": "boolean"
+      },
+      "source_text": {
+       "type": "string"
+      }
+     }
+    }
+   }
+  }
+ }
+}
