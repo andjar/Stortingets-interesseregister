@@ -1,0 +1,4 @@
+"run","blocks","found","found_pct","precision_pct","role","body","paid","shares","held_via","src_ok","num_bad","bad_json","s_block"
+"openrouter__nvidia_nemotron-3-ultra-550b-a55b_free__v2",28,"91/91",100,99,"36/38","0/10","34/34","34/34","40/40","92/92",0,0,27.6
+"openrouter__nvidia_nemotron-3-ultra-550b-a55b_free__v3",28,"91/91",100,99,"36/38","9/10","34/34","34/34","40/40","92/92",0,0,46.3
+"ollama__gemma3_4b__v2",28,"85/91",93,93,"35/35","0/7","31/31","30/31","35/37","90/91",0,0,9.4
