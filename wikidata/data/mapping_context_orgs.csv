@@ -1,207 +1,273 @@
 org_key,organisation,n_disclosures,n_current,n_persons,sections,example
-pactum as,Pactum AS,75,51,1,§2 §9,"Styreleder, Pactum AS (ikke godtgjørelse)"
-equinor asa,Equinor ASA,17,4,9,§4 §9,Equinor ASA
+pactum as,Pactum AS,144,51,1,§2 §9,"Styreleder, Pactum AS (ikke godtgjørelse)"
+stavanger kommune,Stavanger kommune,21,4,5,§2 §6,Medlem av hovedutvalg for oppvekst og utdanning i Stavanger kommune - lønnet.
+equinor asa,Equinor ASA,20,4,10,§4 §9,Equinor ASA
 skien kommune,Skien kommune,17,17,2,§2 §4 §5,Varaordfører Skien kommune (godtgjørelse).
+skjefstad vestre as,Skjefstad Vestre AS,16,0,1,§2 §9,Styreleder og daglig leder Skjefstad Vestre AS. Ulønnet.
+paladio as,Paladio AS,15,8,1,§2 §9,"Styreleder Paladio AS, ikkje honorar."
 equinor,Equinor,14,9,6,§9,"02.04.2024    Salg       Equinor                        ASA                          343     102854,8"
-mowi,MOWI,12,3,7,§4 §9,15.07.2025   Salg        MOWI                           ASA                             600     122477
-anthope as,Anthope AS,12,8,1,§9,"Anthope AS, 33 pst. - 132 av 400 aksjer (B-aksjer uten stemmerett på generalforsamling), som eier aksjer i følgende selskaper:"
-mowi asa,Mowi ASA,11,0,5,§9,"Mowi ASA, 16 000 aksjer (0,00%)"
+arbeiderpartiet,Arbeiderpartiet,13,7,12,§2,"Sentralstyremedlem, Arbeiderpartiet"
+mowi,MOWI,13,3,8,§4 §9,15.07.2025   Salg        MOWI                           ASA                             600     122477
+anthope as,Anthope AS,13,8,1,§9,"Anthope AS, 33 pst. - 132 av 400 aksjer (B-aksjer uten stemmerett på generalforsamling), som eier aksjer i følgende selskaper:"
+mowi asa,Mowi ASA,12,0,6,§9,"Mowi ASA, 16 000 aksjer (0,00%)"
+norsk hydro asa,Norsk Hydro ASA,12,1,6,§9,"06.03.2025    Salg       Norsk Hydro                    ASA                0,0001   3500      248352"
+møre og romsdal fylkeskommune,Møre og Romsdal Fylkeskommune,12,9,5,§2 §4,Fylkesvaraordfører Møre og Romsdal Fylkeskommune
 kagge forlag,Kagge Forlag,11,7,4,§3,"Inntekt fra bokutgivelse """"""""""""""""""""""""""""""""22. juli - og alle dagene etterpå"""""""""""""""""""""""""""""""". Kagge Forlag, mai 2021."
-norsk hydro asa,Norsk Hydro ASA,11,1,6,§9,"06.03.2025    Salg       Norsk Hydro                    ASA                0,0001   3500      248352"
-skjefstad vestre as,Skjefstad Vestre AS,11,0,1,§2 §9,Styreleder og daglig leder Skjefstad Vestre AS. Ulønnet.
-møre og romsdal fylkeskommune,Møre og Romsdal Fylkeskommune,10,9,4,§2 §4,Fylkesvaraordfører Møre og Romsdal Fylkeskommune
 arendals fossekompani asa,ARENDALS FOSSEKOMPANI ASA,10,0,1,§9,ARENDALS FOSSEKOMPANI ASA 4 000 Aksjer
 vaara as,Vaara AS,10,7,1,§2 §9,Styreleder Vaara AS (ulønnet)
+senterpartiet,Senterpartiet,9,3,8,§2,"Senterpartiet, parlamentarisk leder, (godtgjørelse)."
 frontline,Frontline,9,4,8,§9,29.08.2024    Kjøp       Frontline                      ASA                          184       45000
 rogaland sparebank,Rogaland Sparebank,9,9,2,§9,Rogaland Sparebank 4486 aksjer
 rogaland fylkeskommune,Rogaland fylkeskommune,9,5,6,§2 §4 §5,Rogaland fylkeskommune: Medlem i fylkestinget - godtgjørelse/årlig godtgjørelse.
+nrk p2,NRK P2,9,0,1,§3,"**Honorar 2012 for oppdrag i forbindelse med programposten """"""""""""""""""""""""""""""""Jul i P2"""""""""""""""""""""""""""""""" på NRK P2, utbetalt direkte til menneskerettighetsorganisasjonen Norsk PEN."
 vestre as,Vestre AS,9,8,2,§9,Vestre AS Eierandel: 70 %.
 egeland andersen holding as,Egeland & Andersen Holding AS,8,3,2,§2 §3 §9,Styremedlem Egeland & Andersen Holding AS (ikke godtgjørelse).
-arbeiderpartiet,Arbeiderpartiet,8,7,8,§2,"Parlamentarisk nestleder i Arbeiderpartiets stortingsgruppe, lønnet."
+agder fylkeskommune,Agder Fylkeskommune,8,3,7,§2 §4,Medlem av kontrollutvalget i Agder Fylkeskommune
+klassekampen as,Klassekampen AS,8,4,8,§2 §9,Aksjer i Klassekampen AS (mindre enn 1 %)
+aker bp,Aker BP,8,2,5,§9,Aker BP (under 1%)
+nordic semiconductor,Nordic Semiconductor,8,6,5,§9,24.04.2024    Salg       Nordic Semiconductor           ASA                          800       93721
 stortinget,Stortinget,8,1,8,§2 §4 §5,Medlem Stortingets rettferdsverderlagsutvalg (godtgjøring)
+norsk hydro,Norsk Hydro,8,2,5,§9,"06.03.2025    Salg       Norsk Hydro                    ASA                0,0001   3500      248352"
 drammen kommune,Drammen Kommune,8,7,3,§2,"Kommunestyrerepresentant Drammen Kommune, møtegodtgjørelse per møte"
-paladio as,Paladio AS,8,8,1,§2 §9,"Styreleder Paladio AS, ikkje honorar."
 dof group,DOF group,8,8,3,§9,- DOF group
+tvnorge,TVNorge,8,3,4,§3,"Deltakelse """"""""""""""""""""""""""""""""4-stjerners middag"""""""""""""""""""""""""""""""", TVNorge 2016 (Honorar)"
+nrk,NRK,8,3,4,§3 §4,"I mars 2022, fulgte NRK podcasten meg i noen timer på Stortinget, for å spille inn lydopptak for en episode av podcasten """"""""""""""""""""""""""""""""Burde vært pensum"""""""""""""""""""""""""""""""". Valgte å si fra meg honorar for episoden."
+agder,Agder,8,0,3,§2,"Fylkestingsrepresentant, Agder, godtgjørelse"
 dof group asa,DOF Group ASA,8,1,2,§9,06.03.2026    Salg        DOF Group                     ASA                          12331    1502412
+moss kommune,Moss kommune,8,5,3,§2,"Medlem av kommunestyret, Moss kommune, møtegodtgjørelse."
+cappelen damm,Cappelen Damm,8,3,4,§3,"Honorerte foredragsserier/bokbad for Cappelen Damm, samlet mer enn 50.000 kr"
 fredrikstad kommune,Fredrikstad kommune,7,2,4,§2,Folkevalgt verv i Fredrikstad kommune som bystyremedlem (godtgjørelse).
-agder fylkeskommune,Agder Fylkeskommune,7,3,6,§2 §4,Medlem av kontrollutvalget i Agder Fylkeskommune
-aker bp,Aker BP,7,2,4,§9,11.09.2024    Kjøp       Aker BP                        ASA                          150       34000
-nordic semiconductor,Nordic Semiconductor,7,6,4,§9,24.04.2024    Salg       Nordic Semiconductor           ASA                          800       93721
-stavanger kommune,Stavanger kommune,7,4,3,§2 §6,Medlem av hovedutvalg for oppvekst og utdanning i Stavanger kommune - lønnet.
+trondheim kommune,Trondheim kommune,7,3,6,§2 §4 §5,"Voldskoordinator, enhet for psykisk helse og rus, Trondheim kommune"
+as nord trøndelag,AS Nord-Trøndelag,7,3,5,§9,Aksje i AS Nord-Trøndelag (mindre enn 1 %)
+telenor asa,Telenor ASA,7,2,5,§9,"Telenor ASA, 50 000 aksjer (0,00%)"
+sparebanken sør,Sparebanken Sør,7,0,4,§4 §5 §9,"Sparebanken Sør, 144 000 aksjer (0,35%)"
+storebrand asa,Storebrand ASA,7,1,6,§9,"Storebrand ASA. 250 000 aksjer (0,06%)"
+innlandet fylkeskommune,Innlandet fylkeskommune,7,0,5,§2,Medlem fylkestinget Innlandet fylkeskommune.
+holmestrand kommune,Holmestrand kommune,7,0,1,§2,"Varaordfører, fast medlem i Kommunestyret, Formannskapet og Administrasjonsutvalget i Holmestrand kommune."
+ks,KS,7,5,5,§2,Vara til hovedstyret i KS (utgående. Møtegodtgjørelse).
+l k eskeland as,L.K.Eskeland AS,7,4,1,§2 §3 §9,"Styreleiar/DL L.K.Eskeland AS, ikkje honorar."
+kongsberg gruppen,Kongsberg Gruppen,7,2,3,§9,Kongsberg Gruppen (Antall: 136)
+kongsvinger kommune,Kongsvinger kommune,7,0,1,§2 §5,Medlem av Komite for Oppvekst Kongsvinger kommune
+steinkjer kommune,Steinkjer kommune,7,0,1,§2 §5,Steinkjer kommune- formannskapsmedlem- godtgjøring
 hageveien invest as,Hageveien Invest AS,7,7,1,§2 §9,Styreleder Hageveien Invest AS - ulønnet.
-senterpartiet,Senterpartiet,6,3,6,§2,"Senterpartiet, parlamentarisk leder, (godtgjørelse)."
-as nord trøndelag,AS Nord-Trøndelag,6,3,4,§9,Aksje i AS Nord-Trøndelag (mindre enn 1 %)
-klassekampen as,Klassekampen AS,6,4,6,§9,Aksjer i Klassekampen AS (mindre enn 1 %)
-telenor asa,Telenor ASA,6,2,4,§9,"Telenor ASA, 50 000 aksjer (0,00%)"
+monkberry,Monkberry,7,0,1,§3 §4,**Kontrakt inngått 19. juni 2014 med tv-produksjonsselskapet Monkberry om å utvikle og spille inn 3 episoder av nytt programkonsept som ble sendt på NRK. Honorar oversteg 50.000 kr.
+yara international asa,Yara International ASA,6,1,4,§9,"Yara International ASA, 20 000 aksjer (0,01%)"
+aker bp asa,Aker BP ASA,6,0,4,§9,"Aker BP ASA, 40 000 aksjer (0,01%)"
 gjøvik kommune,Gjøvik kommune,6,4,2,§2 §4,Formannskapsmedlem og kommunestyremedlem i Gjøvik kommune
+norwegian air shuttle,Norwegian Air Shuttle,6,1,4,§9,23.06.2025   Salg        Norwegian Air Shuttle          ASA                           9354      116756
 sparebank 1 smn,Sparebank 1 SMN,6,3,4,§2 §9,09.07.2025   Salg        Sparebank 1 SMN                ASA                             683     136620
-ks,KS,6,5,4,§2,Vara til hovedstyret i KS (utgående. Møtegodtgjørelse).
-norsk hydro,Norsk Hydro,6,2,4,§9,"06.03.2025    Salg       Norsk Hydro                    ASA                0,0001   3500      248352"
+yara,Yara,6,1,4,§9,11.06.2025   Salg        Yara                           ASA                             300     112761
+haugesund kommune,Haugesund kommune,6,0,1,§2,"Bystyremedlem Haugesund kommune (2023-2027), godtgjørelse
+(Fritak så lenge jeg møter fast på Stortinget)"
 eigersund kommune,Eigersund kommune,6,3,1,§2 §4,Eigersund kommune: Medlem av kommunestyret og varamedlem av formannskapet. Kun møtegodtgjørelse ved oppmøte.
 forsvaret,Forsvaret,6,3,4,§3 §4 §5 §6,Permisjon uten lønn fra Forsvaret
 rakkestad kommune,Rakkestad kommune,6,0,1,§2 §4 §6,Kommunestyrerepresentant Rakkestad kommune. Får møtegodtgjørelse.
 buskerud fylkeskommune,Buskerud fylkeskommune,6,5,2,§2 §4,"Folkevalgte verv i Buskerud fylkeskommune: Fylkestinget, Fylkesutvalget, Hovedutvalg for opplæring, Leder av hovedutvalg for kultur, idrett og folkehelse (permisjon innvilget mens jeg møter på Stortinget) - alle er fast godtgjort."
 okea,OKEA,6,2,4,§5 §9,OKEA 550 aksjer
+salmar,SalMar,6,2,4,§9,SalMar 126 aksjer
+trøndelag,Trøndelag,6,0,1,§2,Medlem Fylkesting Trøndelag
+rødt,Rødt,6,2,5,§2,Leder i Rødt. Ikke lengre lønnet.
+moe as,Moe AS,6,0,1,§2 §9,Styreleder Moe AS. Ulønnet
 vestland fylkeskommune,Vestland fylkeskommune,6,3,4,§2,Varamedlem til fylkestinget og utval for kultur og idrett i Vestland fylkeskommune - lønna dersom møtande.
 klp,KLP,5,5,4,§2 §4 §5,Jeg er pensjonist og mottar pensjon fra KLP
+telemark fylkeskommune,Telemark fylkeskommune,5,4,3,§2 §4,"Medlem av utvalg for utdanning, folkehelse og tannhelse Telemark fylkeskommune, godtgjort (permisjon uten lønn mens jeg møter på Stortinget)."
 lindesnes kommune,Lindesnes kommune,5,2,2,§2,Kommunestyremedlem Lindesnes kommune (møtegodtgjørelse).
-storebrand asa,Storebrand ASA,5,1,5,§9,Storebrand ASA (under 1 pst.)
-norwegian air shuttle,Norwegian Air Shuttle,5,1,3,§9,23.06.2025   Salg        Norwegian Air Shuttle          ASA                           9354      116756
+pactum beta as,Pactum Beta AS,5,4,1,§2 §9,"Styreleder, Pactum Beta AS (ikke godtgjørelse)"
+pactum epsilon as,Pactum Epsilon AS,5,2,1,§2 §9,"Styreleder, Pactum Epsilon AS (ikke godtgjørelse)"
+storehorn as,Storehorn AS,5,3,1,§2 §9,"Styreleder, Storehorn AS (ikke godtgjørelse)"
+veidekke asa,Veidekke ASA,5,0,3,§9,Veidekke ASA (under 1 pst.)
+storebrand,Storebrand,5,0,4,§9,12.02.2025   Kjøp        Storebrand                     ASA                             674       85000
 autostore,Autostore,5,3,2,§9,"28.10.2026   Kjøp          Autostore                    ASA                     0,001    775       11944"
+arbeiderpartiets stortingsgruppe,Arbeiderpartiets stortingsgruppe,5,2,4,§2 §5,"Parlamentarisk leder, Arbeiderpartiets stortingsgruppe (lønnet)."
+oslo kommune,Oslo kommune,5,2,4,§2 §4,Medlem Rådet for mennesker med funksjonsnedsettelse i Oslo kommune (møtegodtgjørelse)
+time kommune,Time kommune,5,1,2,§2,Første vara til kommunestyret i Time kommune. Mottek ikkje godtgjering.
 sparebanken norge,SPAREBANKEN NORGE,5,3,4,§4 §5 §9,"SPAREBANKEN NORGE, 1500 aksjer."
-kongsberg gruppen,Kongsberg gruppen,5,2,2,§9,Kongsberg gruppen -17 798 - 55 stk
+aschehoug forlag,Aschehoug Forlag,5,1,3,§3,"Inntekter fra bokutgivelse «Norge i mitt hjerte: fra flyktning til stortingspresident» 2022, Aschehoug Forlag."
+klassekampen,Klassekampen,5,0,3,§3 §5 §9,"1. Klassekampen, org.nr. 925.350.605, ant aksjer: 2,"
+trøndelag fylkeskommune,Trøndelag Fylkeskommune,5,0,3,§2 §4 §5,Leder i Hovedutvalg Kultur i Trøndelag Fylkeskommune. Lønnet verv.
 marine nord as,Marine Nord AS,5,0,1,§2 §9,985 483 345 Marine Nord AS Styreleder
-tvnorge,TVNorge,5,3,4,§3,"Deltakelse """"""""""""""""""""""""""""""""4-stjerners middag"""""""""""""""""""""""""""""""", TVNorge 2016 (Honorar)"
 lillesand kommune,Lillesand kommune,5,1,2,§2,Medlem av kontrollutvalget i Lillesand kommune (møtegodtgjørelse)
-nrk,NRK,5,3,4,§3 §4,"I mars 2022, fulgte NRK podcasten meg i noen timer på Stortinget, for å spille inn lydopptak for en episode av podcasten """"""""""""""""""""""""""""""""Burde vært pensum"""""""""""""""""""""""""""""""". Valgte å si fra meg honorar for episoden."
-moss kommune,Moss kommune,5,5,2,§2,"Medlem av kommunestyret, Moss kommune, møtegodtgjørelse."
-salmar,SalMar,5,2,4,§9,SalMar 126 aksjer
+harstad kommune,Harstad Kommune,5,3,1,§2,"Medlem av Harstad Kommunestyre, Formannskapet og partssammensatt utvalg i Harstad Kommune - Ulønnet, mottar møtegodtgjørelse i henhold til reglement: https://www.harstad.kommune.no/politisk-reglement.4880506-177640.html"
 borregaard asa,Borregaard ASA,5,2,2,§9,137 Borregaard ASA
+arendals fossekompani,Arendals Fossekompani,5,1,2,§9,Arendals Fossekompani (mindre enn 1 %)
 stad kommune,Stad kommune,5,2,2,§2,Kommunestyrerpresentant i Stad kommune godtgjerdsle
+as raadhuset,AS Raadhuset,5,0,1,§2 §3 §4 §9,Styreleder AS Raadhuset - ulønnet
+e forlag,E-forlag,5,3,1,§3 §4 §9,"E-forlag - forlag, eneeier"
 nielsenkaia as,Nielsenkaia AS,5,5,1,§2 §9,"Styremedlem i Nielsenkaia AS organisasjonsnummer 982 956 625, lønnet."
 næss frisør as,Næss Frisør AS,5,5,1,§2 §3 §4 §9,Daglig leder/eier Næss Frisør AS
-cappelen damm,Cappelen Damm,5,3,4,§3,"Honorerte foredragsserier/bokbad for Cappelen Damm, samlet mer enn 50.000 kr"
+orten invest as,Orten Invest AS,5,0,1,§2 §9,"Styreleder og daglig leder 999 289 568 Orten Invest AS (eget selskap,
+ikke honorar)"
+sr bank,SR-Bank,5,0,1,§3,**19. november 2015: Honorar for tale ved SR-Bank sin Årsmiddag. Honoraret er utbetalt direkte til Flyktninghjelpen.
+gamle oslo,Gamle Oslo,5,0,1,§2,Leder i bydelsutvalget i Gamle Oslo. Lønnet.
 elverum kommune,Elverum kommune,4,4,2,§2,Kommunestyrerepresentant i Elverum kommune. Mottar møtehonorar
+vestfold arbeiderparti,Vestfold Arbeiderparti,4,2,1,§2,Tiltredene styret Vestfold Arbeiderparti - ikke honorar.
 askøy kommune,Askøy kommune,4,2,2,§2,Medlem av kommunestyret godtgjøres 1% av ordførers godtgjørelse ( Ordfører har 95% av Stortingsrepresentants godtgjørelse) Ble innvilget fritak fra dette vervet 23.10.2025
-trondheim kommune,Trondheim kommune,4,3,4,§4 §5,"Voldskoordinator, enhet for psykisk helse og rus, Trondheim kommune"
-telemark fylkeskommune,Telemark fylkeskommune,4,4,2,§2 §4,"Medlem av utvalg for utdanning, folkehelse og tannhelse Telemark fylkeskommune, godtgjort (permisjon uten lønn mens jeg møter på Stortinget)."
 mandal lavpris as,Mandal Lavpris AS,4,0,2,§2 §9,Varamedlem Mandal Lavpris AS
 fremje as,Fremje AS,4,0,1,§2 §3 §4 §9,"Styreleder i eget selskap, Fremje AS, godtgjøres ikke."
+gjensidige forsikring asa,Gjensidige Forsikring ASA,4,0,3,§4 §9,"Gjensidige Forsikring ASA, leder Skadeforebygging og Risikostyring Landbruk, lønn."
 høyres stortingsgruppe,Høyres stortingsgruppe,4,3,4,§2 §5,2. nestleder i Høyres stortingsgruppe (godtgjørelse)
-pactum beta as,Pactum Beta AS,4,4,1,§2 §9,"Styreleder, Pactum Beta AS (ikke godtgjørelse)"
 cytovation asa,Cytovation ASA,4,2,1,§9,"Cytovation ASA, 3631 aksjer (1,5%)"
-yara international asa,Yara International ASA,4,1,4,§9,"Yara International ASA, 20 000 aksjer (0,01%)"
+orkla asa,Orkla ASA,4,1,4,§9,Orkla ASA
 innlandet,Innlandet,4,1,4,§2 §4,"Medlem i Internasjonal utvalg, Innlandet. Ikke godtgjørelse."
+venstre,Venstre,4,2,4,§2,Direktevald medlem i Landsstyret i Venstre (ikkje lønna)
 advokatfirmaet normann bjørnsen as,Advokatfirmaet Normann & Bjørnsen AS,4,1,1,§2 §3 §9,Styreleder i Advokatfirmaet Normann & Bjørnsen AS - ingen godtgjørelse.
-sparebanken sør,Sparebanken SØR,4,0,3,§5 §9,Sparebanken SØR (under 1 pst.)
-veidekke asa,Veidekke ASA,4,0,3,§9,Veidekke ASA (under 1 pst.)
-storebrand,Storebrand,4,0,3,§9,12.02.2025   Kjøp        Storebrand                     ASA                             674       85000
-yara,Yara,4,1,3,§9,11.06.2025   Salg        Yara                           ASA                             300     112761
 aker asa,Aker ASA,4,0,4,§9,Aker ASA (under 1 pst.)
+norwegian air shuttle asa,Norwegian Air Shuttle ASA,4,1,3,§9,Norwegian Air Shuttle ASA (under 1 pst.)
+yara asa,Yara ASA,4,1,3,§9,Yara ASA (under 1 pst.)
 autostore as,Autostore AS,4,1,2,§9,Autostore AS 2087 aksjer
-holmestrand kommune,Holmestrand kommune,4,0,1,§2,"Varaordfører, fast medlem i Kommunestyret, Formannskapet og Administrasjonsutvalget i Holmestrand kommune."
-arbeiderpartiets stortingsgruppe,Arbeiderpartiets stortingsgruppe,4,2,3,§2 §5,"Parlamentarisk leder, Arbeiderpartiets stortingsgruppe (lønnet)."
 høyre,Høyre,4,0,3,§2,2. nestleder i Høyre. Vervet gir godtgjørelse.
 gjensidige forsikring,Gjensidige forsikring,4,2,3,§4 §9,Jeg har 350 aksjer i Gjensidige forsikring
 bluenord asa,BlueNord ASA,4,2,2,§9,14.01.2026    Kjøp         BlueNord ASA                 ASA                               31       13595
-l k eskeland as,L.K.Eskeland AS,4,4,1,§2 §3 §9,"Styreleiar/DL L.K.Eskeland AS, ikkje honorar."
+lillestrøm kommune,Lillestrøm kommune,4,3,2,§2,"Medlem kommunestyre Lillestrøm kommune, møtegodtgjørelse"
 av og til,Av og Til,4,0,3,§2,"Medlem av Styret i """"""""""""""""""""""""""""""""Av og Til"""""""""""""""""""""""""""""""" - møtehonorar."
+fronted as,Fronted AS,4,0,2,§3 §9,"Grunnlegger og medeier i techselskapet Fronted AS (om lag 35 pst. av aksjene, samt mindre konvertibelt lån)."
 nes kommune akershus,Nes Kommune Akershus,4,2,1,§2,"Kommunestyrerepresentant FrP 2015-2027, Nes Kommune Akershus (møtegodtgjørelse)."
+oslo,Oslo,4,2,4,§2,Bystyremedlem Oslo bystyre (godtgjørelse).
+hedmark senterparti,Hedmark Senterparti,4,0,2,§2,"Styremedlem (regionkontakt) i Hedmark Senterparti
+Årlig godtgjøring på 2500,-"
+telenor,Telenor,4,3,3,§9,950 aksjer Telenor
 stjørdal kommune,Stjørdal kommune,4,2,2,§2,-Gruppenleder og kommunestyrerepresentant i Stjørdal kommune for Venstre (mottar godtgjørelse for dette som folkevalgt)
+bergen kjøtt,Bergen Kjøtt,4,0,3,§2,"Bergen Kjøtt, styremedlem og nestleder"
 bbt holding as,BBT Holding AS,4,0,1,§2 §9,914 675 391 BBT Holding AS Daglig leder.
 tr holding as,Tr.Holding AS,4,0,1,§2 §9,"916 108 254 Tr.Holding AS, styremedlem."
+asker kommune,Asker kommune,4,2,2,§2,"Ulønnet verv som medlem i brukerrådet, Asker kommune"
+ntl forsvar,NTL Forsvar,4,0,2,§2 §4,Leder NTL Forsvar (lønnet)
 notodden kommune,Notodden kommune,4,4,1,§2,"- Gruppeleder for FrP sin kommunestyregruppe, Notodden kommune. Fast årlig godtgjøring."
 indre østfold kommune,Indre Østfold kommune,4,0,1,§2,Kommunestyrerepresentant i Indre Østfold kommune.
 troms fylkesting,Troms fylkesting,4,2,3,§2,Medlem i Troms fylkesting - lønnet
-agder,Agder,4,0,2,§2,"Fylkestingsrepresentant, Agder, godtgjørelse"
+bamble kommune,Bamble kommune,4,0,1,§2,Medlem Bamble Kommunestyre 2023-2027 (møtegodtgjørelse)
+bergens tidende,Bergens Tidende,4,0,2,§3,"Skrev 1 kommentar for Bergens Tidende i mars 2022 mens jeg møtte som vararepresentant på Stortinget i februar/mars 2022, men mottok ikke godtgjørelse for denne kommentaren."
+viken fylkeskommune,Viken fylkeskommune,4,0,2,§2 §4,Mottar etterlønn fra Viken fylkeskommune senest frem til midten av januar 2024.
 byddy,BYDDY,4,1,1,§9,738 aksjer i BYDDY
+oslofjorden friluftsråd,Oslofjorden Friluftsråd,4,0,2,§2,"Fritakssøknaden gjelder også styreverv i Teater Ibsen, Jomfruland Nasjonalpark, Telemarkskanalen, Oslofjorden Friluftsråd, valgkomite Vestfoldmuseene IKS, KS landsting (vara), Bypakke Tønsberg regionen (vara) og KS fylkesmøte."
 stavanger,Stavanger,4,0,1,§2,Kommunestyremedlem Stavanger for SV. Mottar honorar for deltakelse i kommunestyremøter.
 fynboer as,Fynboer AS,4,4,1,§2 §3 §4 §9,Styremedlem Fynboer AS (godtgjørelse).
 arendal kommune,Arendal kommune,4,3,3,§2 §4,Folkevalgt Arendal kommune - bijobb.
+møre og romsdal,Møre og Romsdal,4,1,3,§2,Medlem fylkestinget Møre og Romsdal (44 pst. stilling - godtgjørelse).
+limi limi as,Limi & Limi AS,4,0,1,§2 §3 §9,"Styremedlem og daglig leder i Limi & Limi AS, eget konsulentselskap."
 zimmermann økonomi og regnskap as,Zimmermann Økonomi og Regnskap AS,4,0,1,§2 §3 §4 §9,Styreleder i Zimmermann Økonomi og Regnskap AS. Her har jeg en 20% stilling og mottar lønn for arbeidet som utføres.
 rumasi holding as,Rumasi Holding AS,4,4,1,§2 §3 §9,Daglig Leder og Styreleder i Rumasi Holding AS (Org nr918 613 323) - ikke lønnet.
-moe as,Moe AS,4,0,1,§2 §9,Styreleder Moe AS. Ulønnet
-orten invest as,Orten Invest AS,4,0,1,§2 §9,"Styreleder og daglig leder 999 289 568 Orten Invest AS (eget selskap,
-ikke honorar)"
-oslo kommune,Oslo kommune,4,2,3,§2 §4,"Rådgiver/sosiallærer, Granstangen skole, Oslo kommune"
+alta kommune,Alta kommune,4,3,2,§2 §5,"Permisjon fra Ordførerverv Alta kommune,"
+smite as,Smite AS,4,3,1,§2 §9,Styreleder og daglig leder i Smite AS - Ulønnet
+austevoll kommune,Austevoll kommune,4,3,1,§2,"Medlem av kommunestyret, leiar utval for plan og byggesak og vara til formannskapet i Austevoll kommune, godtgjørelse"
 ivar iks,Ivar IKS,4,4,1,§2,"Varamedlem til kommunalutvalget, utvalg for levekår, utvalg for utbygging, utvalg for oppvekst, Ivar IKS frem til og med 20. oktober 2025 (Godtgjørelse per møte)."
+aftenposten,Aftenposten,4,0,1,§3,"**Fra juni 2015 til mars 2019: Honorar for gjestekommentarer i Aftenposten, kr 6000,- per artikkel. Deler av honoraret er gitt til Care."
+tiden norsk forlag,Tiden Norsk Forlag,4,0,1,§3,"**Bokutgivelse oktober 2020, Tiden Norsk Forlag, samt lydbok av samme utgivelse hos Lydbokforlaget. Honorar iht standardkontrakt."
 agder fylkesting,Agder fylkesting,4,0,2,§2,Medlem av Agder fylkesting. Godtgjørelse.
 europris asa a aksjer,EUROPRIS ASA A-AKSJER,4,0,1,§9,EUROPRIS ASA A-AKSJER 7 000 Aksjer
+unirei as,Unirei AS,4,0,1,§2 §9,"Styremedlem og daglig leder, Unirei AS (ingen godtgjøring)"
 reis elektro as,Reis Elektro AS,4,3,1,§4 §5 §6,Elektriker 100% - Reis Elektro AS. Vært i permisjon siden mai 2025.
 fond for mine to barn,Fond (for mine to barn),4,4,1,§9,DNB Barnefond A
 sbanken fond,Sbanken fond,4,0,1,§9,Holberg Rurik
+horten,Horten,3,0,1,§2,"Kommunestyremedlem, Horten (honorert)"
 stord kommune,Stord kommune,3,3,1,§2,Godtgjørelse/lønn kommunestyrerepresentant i Stord kommune
 fagforbundet telemark,Fagforbundet Telemark,3,3,1,§2 §4,"Leder av ungdomsutvalget Fagforbundet Telemark, godtgjort (permisjon uten lønn mens jeg møter på Stortinget)."
 lo,LO,3,2,3,§2 §4 §5,"Medlem av LOs ungdomsutvalg i Telemark, ikke godtgjort (permisjon uten lønn mens jeg møter på Stortinget)"
+okos telemark,OKOS Telemark,3,1,2,§2,"Vara OKOS Telemark, honorar (permisjon uten lønn mens jeg møter på Stortinget)."
 haugesund,Haugesund,3,0,1,§2,"Bystyremedlem i Haugesund, godtgjøres."
 skien næringsfond as,Skien Næringsfond AS,3,2,3,§2,Skien Næringsfond AS 933 141 896 - Varamedlem - Skal ut av vervet
 rec silicon asa,REC Silicon ASA,3,2,3,§9,"REC Silicon ASA 1373 aksjer kjøpt år 2022 nåverdi 521,-"
 fellesforbundet,Fellesforbundet,3,2,3,§2 §4,Medlem i representantskapet i Fellesforbundet fram til 2027 (ulønnet).
-storehorn as,Storehorn AS,3,3,1,§2 §9,"Styreleder, Storehorn AS (ikke godtgjørelse)"
+elkem asa,Elkem ASA,3,1,2,§9,"Elkem ASA, 320 000 aksjer (0,05%)"
 lerøy seafood group asa,Lerøy Seafood Group ASA,3,1,3,§9,"Lerøy Seafood Group ASA, 190 000 aksjer (0,03%)"
 northern ocean ltd,Northern Ocean LTD,3,1,2,§9,"Northern Ocean LTD, 1 210 000 aksjer (0,40%)"
 austevoll seafood asa,Austevoll Seafood ASA,3,1,2,§9,"Austevoll Seafood ASA, 35 000 aksjer (0,02%)"
+proximar seafood as,Proximar Seafood AS,3,1,2,§9,"Proximar Seafood AS, 1 567 023 aksjer (1,10%)"
+nordic semiconductor asa,Nordic Semiconductor ASA,3,0,3,§9,"Nordic Semiconductor ASA, 5500 aksjer (0,00%)"
+aker solutions asa,Aker Solutions ASA,3,0,3,§9,Aker Solutions ASA (under 1%)
+vår energi asa,Vår Energi ASA,3,0,3,§9,Vår Energi ASA (under 1%)
+kongsberg gruppen asa,Kongsberg Gruppen ASA,3,0,2,§9,Kongsberg Gruppen ASA
 vestfold,Vestfold,3,2,2,§2,Fylkestingsrepresentant Vestfold
+sosialistisk venstreparti,Sosialistisk Venstreparti,3,1,2,§2 §5,Leder i Sosialistisk Venstreparti (ikke lønnet)
 asker,Asker,3,2,2,§2,Kommunestyrerepresentant Asker - godtgjørelse.
+höegh autoliners asa,Höegh Autoliners ASA,3,1,2,§9,Höegh Autoliners ASA (under 1 pst.)
 aker,Aker,3,1,3,§9,03.07.2025   Salg        Aker                           ASA                             100       67361
 hoegh autoliners,Hoegh Autoliners,3,1,3,§9,13.03.2024    Kjøp       Hoegh Autoliners               ASA                          800       77040
 norbit,Norbit,3,0,1,§9,16.06.2025   Salg        Norbit                         ASA                             200       44361
 novo nordisk b,Novo Nordisk B,3,1,2,§9,12.05.2025   Kjøp        Novo Nordisk B                 ASA                              25       16350
+sparebank1 smn,Sparebank1 SMN,3,1,3,§9,08.05.2025   Kjøp        Sparebank1 SMN                 Annet                            46        8592
 freeman as,Freeman AS,3,2,1,§2 §9,Styrets leder Freeman AS ( lønnet t.o.m 01.10.2025 )
-innlandet fylkeskommune,Innlandet fylkeskommune,3,0,2,§2,Medlem fylkestinget Innlandet fylkeskommune.
+foreningen norden,Foreningen Norden,3,0,2,§2,"Styremedlem Landsstyret Foreningen Norden, ikke lønnet"
+ks holding as,KS Holding AS,3,2,3,§2,"Varmedlem KS Holding AS (utgående, aldri møtt, mottar ikke fast godtgjørelse)."
+ks trøndelag,KS Trøndelag,3,1,2,§2,Fylkesstyremedlem KS Trøndelag (utgående. Møtegodtgjørelse).
+sos barnebyer,SOS-barnebyer,3,1,2,§2,Leder av rådet i SOS-barnebyer (ulønnet)
+strømsgodset toppfotball,Strømsgodset Toppfotball,3,0,2,§2,Leder av kontrollutvalget i Strømsgodset Toppfotball (ulønnet)
 vennesla,Vennesla,3,0,1,§2,Varaordfører i Vennesla - godtgjørelse.
 kristiansand kommune,Kristiansand Kommune,3,0,2,§2 §4,"Fagarbeider, Kristiansand Kommune, Parkvesenet"
-lillestrøm kommune,Lillestrøm kommune,3,3,2,§2,"Medlem kommunestyre Lillestrøm kommune, møtegodtgjørelse"
+stiftelsen sor,Stiftelsen SOR,3,0,1,§4 §6,Fagsjef i Stiftelsen SOR (ulønnet permisjon i tiden jeg er innkalt som vararepresentant på stortinget)
+sethaugen as,Sethaugen AS,3,2,1,§2 §9,"Styremedlem Sethaugen AS, ikkje honorar."
+aker horizons,Aker Horizons,3,2,3,§9,- Aker Horizons
+dnb barnefond a,DNB Barnefond A,3,2,1,§9,DNB Barnefond A
 safetywing,SafetyWing,3,2,1,§9,"SafetyWing (amerikansk unotert selskap som formidler forsikringer til
 freelancere). Antall aksjer: 2 093 873 (verdsatt av Carta Valuations
 LLC til 0.04$ per aksje, per 31.12.25)"
-aschehoug forlag,Aschehoug Forlag,3,1,3,§3,"Inntekter fra bokutgivelse «Norge i mitt hjerte: fra flyktning til stortingspresident» 2022, Aschehoug Forlag."
-klassekampen,Klassekampen,3,0,3,§5 §9,"1. Klassekampen, org.nr. 925.350.605, ant aksjer: 2,"
+rec silicon,REC Silicon,3,1,2,§9,REC Silicon (Antall: 355 341)
+as bøndernes hus,AS Bøndernes Hus,3,1,3,§9,3 aksjer i AS Bøndernes Hus
+nortura,Nortura,3,0,3,§9,"Medlem/Andelseier i Nortura, Felleskjøpet, Allskog og Steinkjer kornsilo i forbindelse med gårdsdrifta (ulønnet)."
 olderveggen as,Olderveggen AS,3,0,1,§3 §9,Styreleiar av Olderveggen AS.
 sparebank1 midt norge,Sparebank1 Midt-Norge,3,1,2,§2 §9,"Medlem av Rep.skap i Sparebank1 Midt-Norge, Medlem i valgkomite i samme selskap. Lønnet verv."
-trøndelag fylkeskommune,Trøndelag Fylkeskommune,3,0,2,§2 §4 §5,Leder i Hovedutvalg Kultur i Trøndelag Fylkeskommune. Lønnet verv.
 grønningen eiendom as,Grønningen Eiendom AS,3,0,1,§3 §9,Grønningen Eiendom AS (eier og daglig leder)
-oslo,Oslo,3,2,3,§2,Bystyremedlem Oslo bystyre (godtgjørelse).
-kongsvinger kommune,Kongsvinger kommune,3,0,1,§2 §5,Medlem av Komite for Oppvekst Kongsvinger kommune
-bergen kjøtt,Bergen Kjøtt,3,0,2,§2,"Bergen Kjøtt, styremedlem og nestleder"
 vestland fylke,Vestland fylke,3,2,2,§2,gruppeleder i Vestland fylke
 evenes kommune,Evenes kommune,3,0,1,§2,Evenes kommunestyre (lønnet).
 scanvest as,Scanvest AS,3,0,1,§2 §9,923 186 379 Scanvest AS Styreleder.
 scanvulk as,Scanvulk AS,3,0,1,§2 §4 §9,971 102 837 Scanvulk AS Daglig leder.
+helse nord rhf,Helse Nord RHF,3,2,2,§2,"Styremedlem i Helse Nord RHF, lønnet."
 tønsberg kommune,Tønsberg kommune,3,3,2,§2,"Leder i utvalg for oppvekst og opplæring i Tønsberg kommune, lønnet"
-asker kommune,Asker kommune,3,2,2,§2,"Ulønnet verv som medlem i brukerrådet, Asker kommune"
 horten kommune,Horten Kommune,3,3,1,§2,Hovedutvalgsleder HKMK Horten Kommune- Får godtgjørelse
 tromsø kommune,Tromsø kommune,3,1,2,§2,Medlem i formannskapet i Tromsø kommune - 30 % lønn
+bamble,Bamble,3,2,1,§2,Medlem Bamble Kommunestyre 2023-2027 (møtegodtgjørelse)
 europabevegelsen,Europabevegelsen,3,2,3,§2,Medlem sentralstyret i Europabevegelsen. Ikke lønnet.
 statens pensjonskasse,Statens pensjonskasse,3,1,3,§5,Har eit lån i statens pensjonskasse.
+nordre follo kommune,Nordre Follo kommune,3,2,2,§2 §4 §6,Vara til kommunestyre i Nordre Follo kommune (lønnet ved innkalling og oppmøte).
 alle mot alle,Alle mot alle,3,1,3,§3,"Deltok på innspillingen av en lønnet episode av Alle mot alle mandag 4. oktober 2021, da jeg møtte som vararepresentant i oktober 2021."
+flyktninghjelpen,Flyktninghjelpen,3,0,1,§4,"I tillegg står jeg på en beredskapsliste over norske valgobservatører, som kan sendes på internasjonale observatøroppdrag for Norge. Denne listen administreres av Flyktninghjelpen. Så langt i 2021-2024 har jeg ikke vært en del av noen valgobservasjonsoppdrag og har således ikke mottatt lønn."
+agder næringsselskap as,Agder Næringsselskap AS,3,0,3,§2,"Agder Næringsselskap AS, styreleder, godtgjørelse"
 norgesbeslag as,Norgesbeslag AS,3,0,1,§2 §4 §9,"Styreleder Norgesbeslag AS, lønnet"
 mpc container ships,MPC Container ships,3,1,3,§9,MPC Container ships
 tgs asa,TGS ASA,3,0,2,§9,TGS ASA
-harstad kommune,Harstad Kommune,3,3,1,§2,"Medlem av Harstad Kommunestyre, Formannskapet og partssammensatt utvalg i Harstad Kommune - Ulønnet, mottar møtegodtgjørelse i henhold til reglement: https://www.harstad.kommune.no/politisk-reglement.4880506-177640.html"
-telenor,Telenor,3,3,2,§9,Telenor 75 aksjer
 okea asa,Okea ASA,3,1,2,§9,18.03.2026    Salg         Okea                         ASA                         0  1400        53331
+dof,DOF,3,0,3,§9,03.10.2024    Kjøp         DOF                           ASA                          0    250       21904
+ks landsting,KS landsting,3,0,3,§2,"Fritakssøknaden gjelder også styreverv i Teater Ibsen, Jomfruland Nasjonalpark, Telemarkskanalen, Oslofjorden Friluftsråd, valgkomite Vestfoldmuseene IKS, KS landsting (vara), Bypakke Tønsberg regionen (vara) og KS fylkesmøte."
 sparebank 1 sør norge asa,Sparebank 1 Sør-Norge ASA,3,3,1,§5,Ulønnet permisjon fra Sparebank 1 Sør-Norge ASA (orgnr 937 895 321) i perioden 1. oktober 2025 til 1. oktober 2029.
 scatec asa,Scatec ASA,3,1,2,§9,Selskapsnavn: Scatec ASA. Antall aksjer 70 (min 16 år gamle sønn som eier de via hans ASK som står i mitt navn)
-steinkjer kommune,Steinkjer kommune,3,0,1,§2 §5,Steinkjer kommune- formannskapsmedlem- godtgjøring
-e forlag,E-forlag,3,3,1,§3 §4 §9,"E-forlag - forlag, eneeier"
+møsstrond turist as,Møsstrond Turist AS,3,0,1,§2 §3 §9,Styreleder Møsstrond Turist AS - ulønnet
+cgnoruk,CGNORUK,3,0,1,§3 §9,"CGNORUK - director, eier 33% av firmaet"
 kog,KOG,3,1,1,§9,KOG 100 aksjer
 kongsberg maritime,Kongsberg Maritime,3,1,2,§9,Kongsberg Maritime 100 aksjer (som følge av oppsplitting av KOG)
 ørsta kommune,Ørsta kommune,3,0,1,§2 §4 §5,"Medlem formannskap og kommunestyre, Ørsta kommune (godtgjørelse per møte)."
 frp,FrP,3,2,3,§2,Parlamentarisk nestleder i FrP (lønnet).
-rødt,Rødt,3,2,3,§2,Leder i Rødt. Ikke lengre lønnet.
-venstre,Venstre,3,2,3,§2,Leder i Venstre (godtgjørelse).
+seefood,Seefood,3,2,1,§4,"Deltaker i programmet «Kompani Lauritzen» produsert av Seefood for TV2 (mars 2022). Honorar donert direkte til Kvinnherad Sogelag, Kvinnherad Mållag og Åsnes Finnskog Idrettslag."
 kvinnherad kommune,Kvinnherad kommune,3,0,1,§2,Kvinnherad kommunestyre som fast representant fram til oktober 2023.
 sarpsborg høyre,Sarpsborg Høyre,3,3,1,§2,representant i : Bystyret
-alta kommune,Alta kommune,3,3,2,§2 §5,"Permisjon fra Ordførerverv Alta kommune,"
-smite as,Smite AS,3,3,1,§2 §9,Styreleder og daglig leder i Smite AS - Ulønnet
-austevoll kommune,Austevoll kommune,3,3,1,§2,"Medlem av kommunestyret, leiar utval for plan og byggesak og vara til formannskapet i Austevoll kommune, godtgjørelse"
 lørenskog kommune,Lørenskog kommune,3,0,1,§2,"Representant formannskapet, Lørenskog kommune - godtgjørelse."
+fritt ord,Fritt-Ord,3,2,1,§3,Honorar under 50.000 fra Fritt-Ord for debatt
+verdens beste venner,Verdens beste venner,3,1,1,§3,"Honorar under 50.000 fra """"""""""""""""""""""""""""""""Verdens beste venner"""""""""""""""""""""""""""""""" gitt direkte fra arrangør til Redd Barna"
+kongsberg kommune,Kongsberg kommune,3,0,1,§2,"Kommunestyremedlem, Kongsberg kommune, godtgjøring pr. møte."
 vikhammer jern og farve a s,Vikhammer Jern og Farve A/S,3,0,1,§2 §3 §9,Varamedlem til styret for Vikhammer Jern og Farve A/S (godtgjørelse v. oppmøte)
 flekkefjord utstyrshandel,Flekkefjord Utstyrshandel,3,0,1,§2 §9,Daglig leder Flekkefjord Utstyrshandel - ikke lønnet
 akershus,Akershus,3,2,2,§2,"-Fylkesråd for plan, kulturminner, klima og miljø i Akershus (fast godtgjørelse)."
 ullensaker kommune,Ullensaker kommune,3,2,1,§2,Kommunestyremedlem Ullensaker kommune 2023-2027 (Godtgjørelse)
 norzep ans,Norzep ANS,3,3,1,§2 §9,"Daglig leder, Norzep ANS. Ikke lønnet."
+tiden forlag,Tiden forlag,3,0,1,§4,"**Kontrakt med Tiden forlag om bokutgivelse oktober 2020. Honorar
+iht standardkontrakt."
+vestfjorden vann og avløp,Vestfjorden Vann og Avløp,3,0,2,§9,"Vestfjorden Vann og Avløp - 1 aksje - verdi 11, 075,88"
 møre forsikring as,Møre Forsikring AS,3,3,1,§2 §4 §9,- Styreleder Møre Forsikring AS (ulønnet) (lønnet for arbeid fram til okt 2025).
 valderhaug holding as,Valderhaug Holding AS,3,3,1,§2 §9,- Styreleder Valderhaug Holding AS (ulønnet).
 flekkefjord sparebank,FLEKKEFJORD SPAREBANK,3,0,1,§9,30.09.2024   Salg     FLEKKEFJORD SPAREBANK          Annet              0  1300     144205
 sats asa,SATS ASA,3,0,1,§9,02.09.2024   Salg     SATS ASA                       ASA                0  4000      84721
 ål kommune,Ål kommune,3,3,1,§2 §5 §6,"Ordførar i Ål kommune, 2015 - lønna"
-gamle oslo,Gamle Oslo,3,0,1,§2,Leder i bydelsutvalget i Gamle Oslo. Lønnet.
 cb partner group,Cb Partner Group,3,0,1,§9,"920 682 731 Cb Parner Kirkenes, styremedlem, eierskap via Cb Partner Group."
-vestfold arbeiderparti,Vestfold Arbeiderparti,2,2,1,§2,Tiltredene styret Vestfold Arbeiderparti - ikke honorar.
-okos telemark,OKOS Telemark,2,1,2,§2,"Vara OKOS Telemark, honorar (permisjon uten lønn mens jeg møter på Stortinget)."
+gran kommune,Gran kommune,2,0,1,§2,17.10.2023 - Kommunestyremedlem i Gran kommune. (godtgjørelse). Permisjon fra 1. november 2024.
 telemark fylkesting,Telemark fylkesting,2,1,2,§2,"Fylkestingsrepresentant Telemark fylkesting, godtgjort (permisjon uten lønn mens jeg møter på stortinget)."
 coopsørvest,CoopSørVest,2,0,2,§4,Driftssjef i CoopSørVest
 fremje holding as,Fremje Holding AS,2,0,1,§2 §9,"Styreleder i eget selskap, Fremje Holding AS, godtgjøres ikke."
+vestfold senterparti,Vestfold Senterparti,2,0,2,§2,"Vestfold Senterparti, styreleder, styrehonorar"
 vestfold og telemark idrettskrets,Vestfold og Telemark Idrettskrets,2,0,2,§2,"Vestfold og Telemark Idrettskrets, org.nr: 971542519, styremedlem, ikke honorar"
-gjensidige forsikring asa,Gjensidige Forsikring ASA,2,0,2,§4 §9,"Gjensidige Forsikring ASA, leder Skadeforebygging og Risikostyring Landbruk, lønn."
 sametinget,Sametinget,2,0,2,§2,"Vara i Tana kommunestyre, vara til Sametinget, vara til Samerådet, godtgjørelse ved møte."
 reinbeitedistrikt 9,reinbeitedistrikt 9,2,0,1,§2,"Styremedlem og sekretær i reinbeitedistrikt 9, lønnet sekretærdel."
 modulservice as,Modulservice AS,2,1,1,§2 §5,Styremedlem Modulservice AS 998 210 585 - Lønnet
 knipodden holding as,Knipodden Holding AS,2,0,1,§2 §9,Knipodden Holding AS 927 242 923 - Styreleder - Avhendes
 fellesforbundet avd 16 midtnorsk transportarbeiderforening,Fellesforbundet avd. 16 Midtnorsk Transportarbeiderforening,2,2,1,§2 §4,Styreleder Fellesforbundet avd. 16 Midtnorsk Transportarbeiderforening (lønnet).
-pactum epsilon as,Pactum Epsilon AS,2,2,1,§2 §9,"Styreleder, Pactum Epsilon AS (ikke godtgjørelse)"
 afry ab,AFRY AB,2,1,1,§9,"AFRY AB, 90 000 aksjer (0,08%)"
 alna big box as,Alna Big Box AS,2,1,1,§9,"Alna Big Box AS, 2475 aksjer (24,75%)"
 anchorman as,Anchorman AS,2,1,1,§9,"Anchorman AS, 850 aksjer (8,5%)"
@@ -209,7 +275,6 @@ arctic fish holding as,Arctic Fish Holding AS,2,1,1,§9,"Arctic Fish Holding AS,
 bonheur asa,Bonheur ASA,2,1,1,§9,"Bonheur ASA, 15 003 aksjer (0,04%)"
 driva aquaculture as,Driva Aquaculture AS,2,1,1,§9,"Driva Aquaculture AS, 130 322 aksjer (22,61%)"
 eden research plc,Eden Research PLC,2,1,1,§9,"Eden Research PLC, 47500 aksjer (0,01%)"
-elkem asa,Elkem ASA,2,1,1,§9,"Elkem ASA, 320 000 aksjer (0,05%)"
 entra asa,Entra ASA,2,1,1,§9,"Entra ASA, 207 756 aksjer (0,11%)"
 euromedica norge as,Euromedica Norge AS,2,1,1,§9,"Euromedica Norge AS, 110 500 aksjer (5,92%)"
 fukuoka stainless as,Fukuoka Stainless AS,2,1,1,§9,"Fukuoka Stainless AS, 85 000 aksjer (8,5%)"
@@ -249,26 +314,45 @@ castellum ab,Castellum AB,2,0,1,§9,"Castellum AB, 200 000 aksjer (0,04%)"
 matas as,Matas AS,2,0,1,§9,"Matas AS, 60 000 aksjer (0,16%)"
 seadrill ltd,Seadrill Ltd.,2,0,1,§9,"Seadrill Ltd., 20 000 aksjer (0,03%)"
 nordic weco as,Nordic Weco AS,2,0,1,§9,"Nordic Weco AS, 184 131 aksjer (21,25%)"
-proximar seafood as,Proximar Seafood AS,2,1,2,§9,"Proximar Seafood AS, 1 567 023 aksjer (1,10%)"
+noram drilling as,Noram Drilling AS,2,0,1,§9,"Noram Drilling AS, 854 755 aksjer (1,98%)"
+parcar as,Parcar AS,2,0,1,§9,"Parcar AS, 982 aksjer (9,82%)"
+fukuoka stainless 3 as,Fukuoka Stainless 3 AS,2,0,1,§9,"Fukuoka Stainless 3 AS, 170 000 aksjer (17,00%)"
+greenbit energy as,Greenbit Energy AS,2,0,1,§9,"Greenbit Energy AS, 10 000 000 (2,50%)"
+aker carbon capture asa,Aker Carbon Capture ASA,2,0,1,§9,"Aker Carbon Capture ASA, 3 870 000 aksjer (0,64%)"
+alimak group ab,Alimak Group AB,2,0,1,§9,"Alimak Group AB, 575 341 aksjer (0,53%)"
+coor service management holding ab,Coor Service Management Holding AB,2,0,1,§9,"Coor Service Management Holding AB, 485 000 aksjer (0,51%)"
+hafnia limited,Hafnia Limited,2,0,1,§9,"Hafnia Limited, 162 500 aksjer (0,03%)"
+kone oyj,Kone OYJ,2,0,1,§9,"Kone OYJ, 60 000 aksjer (0,01%)"
+novo nordisk a s,Novo Nordisk A/S,2,0,1,§9,"Novo Nordisk A/S, 20 000 aksjer (0,0%)"
+sampo plc a,Sampo PLC A,2,0,1,§9,"Sampo PLC A, 400 000 aksjer (0,01%)"
+securitas ab,Securitas AB,2,0,1,§9,"Securitas AB, 550 000 aksjer (0,1%)"
+valmet oyj,Valmet OYJ,2,0,1,§9,"Valmet OYJ, 200 000 aksjer (0,11%)"
+epiroc ab b aksjer,"Epiroc AB, B-aksjer",2,0,1,§9,"Epiroc AB, B-aksjer, 200 000 aksjer (0,05%)"
+essity ab b aksjer,"Essity AB, B-aksjer",2,0,1,§9,"Essity AB, B-aksjer, 200 000 aksjer (0,03%)"
+schlumberger n v,Schlumberger N.V.,2,0,1,§9,"Schlumberger N.V., 20 000 aksjer (0,00%)"
+otovo asa,Otovo ASA,2,0,2,§9,"Otovo ASA, 35000 aksjer (0,01%)"
+odfjell drilling ltd,Odfjell Drilling Ltd.,2,1,2,§9,Odfjell Drilling Ltd.
+telenor as,Telenor AS,2,0,2,§9,Telenor AS
 den norske helsingforskomite,Den norske Helsingforskomite,2,2,2,§2,"Fra 2019: medlem av rådet Den norske Helsingforskomite, ulønnet"
 ålesund kommune,Ålesund kommune,2,1,2,§2 §5,Har permisjon uten løn frå mi tidligare stilling som sjukepleier i Ålesund kommune.
 buskerud,Buskerud,2,0,1,§2 §4,Fylkestingsmedlem i Buskerud - lønnet
 ringerike kommune,Ringerike kommune,2,0,1,§2 §4,Varaordfører i Ringerike kommune- lønnet
 fagforbundet bergen avd 056,"Fagforbundet Bergen, avd. 056",2,0,1,§2 §4,"Fagforbundet Bergen, avd. 056. Leder. Frikjøpt 100 %."
 palestinabutikken i bergen as,Palestinabutikken i Bergen AS,2,1,2,§9,1 aksje i Palestinabutikken i Bergen AS (Org. nr. 919672137).
-sosialistisk venstreparti,Sosialistisk Venstreparti,2,1,2,§2 §5,Leder i Sosialistisk Venstreparti (ikke lønnet)
+vestfold og telemark,Vestfold og Telemark,2,0,2,§2,Medlem av fellesnemnd for Vestfold og Telemark
 asplan viak as,Asplan Viak AS,2,1,2,§2 §5,Styremedlem i Asplan Viak AS - styrehonorar.
 feddie ocean distillery as,Feddie Ocean Distillery AS,2,1,2,§9,Eier en meget liten andel av Feddie Ocean Distillery AS (88 181 aksjer)
 karl ove bjørnstad eiendom as,Karl-Ove Bjørnstad Eiendom AS,2,0,1,§2 §9,"Styreleder, Karl-Ove Bjørnstad Eiendom AS. Ikke lønnet."
 smp eiendom as,SMP Eiendom AS,2,0,1,§2 §9,"Styremedlem, SMP Eiendom AS. Ikke lønnet."
 peninsula invest as,Peninsula Invest AS,2,0,1,§3 §9,"Innehaver, Peninsula Invest AS"
-aker bp asa,Aker BP ASA,2,0,2,§9,Aker BP ASA (under 1 pst.)
-höegh autoliners asa,Höegh Autoliners ASA,2,1,2,§9,Höegh Autoliners ASA (under 1 pst.)
+norbit asa,Norbit ASA,2,0,1,§9,Norbit ASA (1467 aksjer)
 aker solutions,Aker Solutions,2,1,2,§9,26.06.2025   Salg        Aker Solutions                 ASA                           2552        88771
 crayon group holding,Crayon Group Holding,2,0,1,§9,11.04.2025   Salg        Crayon Group Holding           ASA                             800       90000
 lerøy seafood group,Lerøy Seafood Group,2,1,2,§9,02.07.2025   Salg        Lerøy Seafood Group            ASA                           2647      126906
-sparebank1 smn,Sparebank1 SMN,2,1,2,§9,08.05.2025   Kjøp        Sparebank1 SMN                 Annet                            46        8592
+crayon group holding asa,Crayon Group Holding ASA,2,0,1,§9,Crayon Group Holding ASA (under 1 pst.)
+photocure asa,Photocure ASA,2,0,2,§9,Photocure ASA (under 1 pst.)
 vestfold og telemark arbeiderparti,Vestfold og Telemark Arbeiderparti,2,2,2,§2,Styremedlem i Vestfold og Telemark Arbeiderparti
+tv2,TV2,2,0,2,§3 §4,"Deltagelse i tv-programmet """"""""""""""""""""""""""""""""Huskestue"""""""""""""""""""""""""""""""" på TV2, august 2020. Honorar er gitt bort."
 hoegh autoliner,Hoegh Autoliner,2,2,1,§9,"20.08.2026   Kjøp          Hoegh Autoliner              ASA                         0    107     17922,5"
 høegh autoliners,Høegh Autoliners,2,1,2,§9,"24.02.2026   Kjøp          Høegh Autoliners             ASA                    0,0002    510       62000"
 wallenius wilhelmsen,Wallenius Wilhelmsen,2,1,2,§9,Wallenius Wilhelmsen 585 aksjer
@@ -276,43 +360,48 @@ lillehammer kommune,Lillehammer kommune,2,0,1,§2,Medlem kommunestyret og forman
 anders brabrand as,Anders Brabrand AS,2,0,1,§3 §9,Har et aksjeselskap Anders Brabrand AS for inntekter fra legevakt.
 årdal kommune,Årdal kommune,2,0,1,§2,Formannskapet i Årdal kommune (godtgjørelse).
 unge venstre,Unge Venstre,2,1,2,§2,Leder av Unge Venstre (godtgjørelse).
-foreningen norden,Foreningen Norden,2,0,2,§2,"Styremedlem Landsstyret Foreningen Norden, ikke lønnet"
-ks holding as,KS Holding AS,2,2,2,§2,"Varmedlem KS Holding AS (utgående, aldri møtt, mottar ikke fast godtgjørelse)."
-sos barnebyer,SOS-barnebyer,2,1,2,§2,Leder av rådet i SOS-barnebyer (ulønnet)
-strømsgodset toppfotball,Strømsgodset Toppfotball,2,0,2,§2,Leder av kontrollutvalget i Strømsgodset Toppfotball (ulønnet)
+finnmark,Finnmark,2,0,2,§2,og Fylkestinget Finnmark
+viken idrettskrets,Viken idrettskrets,2,0,1,§2,Medlem i anleggsutvalget i Viken idrettskrets (ulønnet)
 1 vennesla speidergruppe og foreldreforeningen,1.Vennesla Speidergruppe og foreldreforeningen,2,0,1,§2,"speiderleder, styremedlem 1.Vennesla Speidergruppe og foreldreforeningen- ikke godtgjørelser."
 energirådet energihovedstaden stavanger,Energirådet/Energihovedstaden Stavanger,2,1,2,§2,"Energiråd UNG, ungdomsrådet til Energirådet/Energihovedstaden Stavanger (ulønna)"
 bluenord,BlueNord,2,2,1,§9,01.04.2026    Salg         BlueNord                     ASA                               64       35121
 unitaid,Unitaid,2,0,1,§2,Styremedlem og Norges representant i den globale organisasjonen Unitaid. (ulønnet).
+oslo bystyre,Oslo bystyre,2,0,2,§2,Varamedlem Oslo bystyre (godtgjøring/ møtegodtgjøring)
 øst pd,Øst pd,2,2,1,§4 §5,Permisjon som politi ved Øst pd. Får ingen lønn eller godtgjørelse under permisjon.
 forsvarsbygg,Forsvarsbygg,2,1,2,§5,Permisjon uten lønn fra Forsvarsbygg.
 klavenes combi carriers,Klavenes Combi Carriers,2,0,1,§9,18.11.2024    Salg       Klavenes Combi Carriers        ASA                 1E-05   6100      479872
+klavenes combination carriers,Klavenes Combination Carriers,2,0,1,§9,"24.05.2024    Kjøp       Klavenes Combination           ASA                0,0001   6100      632082
+Carriers"
 klavenes combi carriers asa,Klavenes Combi Carriers ASA,2,0,1,§9,18.11.2024    Salg       Klavenes Combi Carriers        ASA                 1E-05   6100      479872
 senterungdommen,Senterungdommen,2,0,2,§2 §5,Nestleder Senterungdommen.
 drammen frp,Drammen FrP,2,1,2,§2,"Leder av Drammen FrP, ulønnet."
 brewdog public limited company,"BrewDog, Public Limited Company",2,1,2,§9,"2 aksjer i BrewDog, Public Limited Company."
-sethaugen as,Sethaugen AS,2,2,1,§2 §9,"Styremedlem Sethaugen AS, ikkje honorar."
+geopark sunnhordland as,Geopark Sunnhordland AS,2,1,1,§2,"Styremedlem Geopark Sunnhordland AS, ikkje honorar"
 sparebanken øst,Sparebanken Øst,2,2,2,§9,Sparebanken Øst 1000 aksjer
 stiftelsen vegaøyan verdensarv,Stiftelsen Vegaøyan Verdensarv,2,1,2,§2,"Vara for stortingsrepresentant Øystein Mathisen til styret for Stiftelsen
 Vegaøyan Verdensarv.
 Ett ikke-lønnet verv"
-aker horizons,Aker Horizons,2,2,2,§9,- Aker Horizons
+porsgrunn kommune,Porsgrunn kommune,2,1,1,§2,Bystyremedlem i Porsgrunn kommune
+teater ibsen,Teater Ibsen,2,0,2,§2,Styremedlem Teater Ibsen (fritak)
+hydrogenpro,HydrogenPro,2,1,2,§9,- HydrogenPro
 møre og romsdal fylkesting,Møre og Romsdal Fylkesting,2,1,2,§2,Representant Møre og Romsdal Fylkesting
 vestnes kommune,Vestnes Kommune,2,2,1,§2,Kommunestyrerepresentant Vestnes Kommune
 havkraft as,Havkraft AS,2,1,2,§9,Havkraft AS (50 aksjer)
 den norske atlanterhavskomiteen,Den norske Atlanterhavskomiteen,2,2,2,§2,"Styremedlem i Den norske Atlanterhavskomiteen, ulønnet"
 troms arbeiderparti,Troms Arbeiderparti,2,2,2,§2,"Leder Troms Arbeiderparti, ulønnet"
 høgskolen i østfold,Høgskolen i Østfold,2,1,2,§4 §5,- Studentvakt. Høgskolen i Østfold. Stillingsprosent: 39
-dnb barnefond a,DNB Barnefond A,2,2,1,§9,DNB Barnefond A
+di norge ii aksjefond,DI Norge II (aksjefond),2,1,1,§9,"DI Norge II (aksjefond) 21,5584 andeler."
 sparebank 1 sør norge,SpareBank 1 Sør-Norge,2,1,2,§9,"SpareBank 1 Sør-Norge, 1475 aksjer."
 sparebanken møre,Sparebanken Møre,2,1,2,§9,"Sparebanken Møre, 2560 aksjer."
-rec silicon,REC Silicon,2,1,2,§9,REC Silicon (Antall: 355 341)
 skatteetaten,skatteetaten,2,0,1,§4 §5,Permisjon fra skatteetaten
-orkla asa,Orkla ASA,2,1,2,§9,Orkla ASA (Eierandel 100 aksjer)
-as bøndernes hus,AS Bøndernes Hus,2,1,2,§9,3 aksjer i AS Bøndernes Hus
-nortura,Nortura,2,0,2,§9,"Medlem/Andelseier i Nortura, Felleskjøpet, Allskog, og Steinkjer kornsilo i forbindelse med gårdsdrifta (ulønnet)."
+steinkjer,Steinkjer,2,0,2,§2,Permisjon fra vervet som kommunestyremedlem i Steinkjer (Ingen godtgjørelse i permisjonstiden).
+allskog,Allskog,2,1,2,§9,"Medlem/Andelseier i Nortura, Felleskjøpet, Allskog og Steinkjer kornsilo i forbindelse med gårdsdrifta (ulønnet)."
+felleskjøpet,Felleskjøpet,2,1,2,§9,"Medlem/Andelseier i Nortura, Felleskjøpet, Allskog og Steinkjer kornsilo i forbindelse med gårdsdrifta (ulønnet)."
+steinkjer kornsilo,Steinkjer kornsilo,2,1,2,§9,"Medlem/Andelseier i Nortura, Felleskjøpet, Allskog og Steinkjer kornsilo i forbindelse med gårdsdrifta (ulønnet)."
 gadus as,Gadus AS,2,0,1,§4 §5,Daglig leder Gadus AS
+sunnfjord utvikling as,Sunnfjord Utvikling AS,2,0,1,§2,Nestleder Sunnfjord Utvikling AS. Vervet er lønna.
 olve grotle as nå olderveggen as,Olve Grotle AS (nå Olderveggen AS),2,0,1,§5,Eg dreiv som advokat i aksjeselskapet Olve Grotle AS (nå Olderveggen AS).
+ørland kommune,Ørland kommune,2,0,1,§2 §5,"Ordfører i Ørland kommune, godtgjørelse"
 my nordic travel as,My Nordic Travel AS,2,2,1,§2 §9,Styreleder i My Nordic Travel AS (ikke-lønnet verv).
 wert international,WERT-international,2,1,1,§2,Advisory board member of WERT-international (ikke-lønnet verv)
 kraftfylka,Kraftfylka,2,1,2,§2,Vararepresentant i Kraftfylka (lønna verv)
@@ -321,10 +410,16 @@ innovasjon norge,Innovasjon Norge,2,0,2,§4,"Internship (60% stilling), Innovasj
 September 2021 - Mars 2022"
 akershus fylkestingsgruppe,Akershus Fylkestingsgruppe,2,0,1,§2,"Akershus Fylkestingsgruppe, 1.vara til Samferdsel og 1. vara til Plan&Næring, 2015-2019."
 northern norway travel as,Northern Norway Travel AS,2,0,1,§4 §5,100%-stilling som Bookingsmedarbeider i Northern Norway Travel AS.
+kongsvinger,Kongsvinger,2,0,1,§2,Medlem av kommunestyre i Kongsvinger.
+ks fylkesmøte,KS fylkesmøte,2,0,2,§2,- Representant til KS fylkesmøte
 carleli as,CARLELI AS,2,0,1,§2 §9,Styreleder i CARLELI AS
 asko rogaland,ASKO Rogaland,2,1,1,§5 §6,Har permisjon fra min stilling som HR-leder ved ASKO Rogaland
 domizil as,Domizil AS,2,0,1,§2 §9,"Styreleder, Domizil AS (ikke lønnet)"
 pareto bank,Pareto Bank,2,1,2,§9,Pareto Bank 500 aksjer
+axactor,Axactor,2,1,2,§9,3500 aksjer Axactor
+nordic mining,Nordic Mining,2,0,2,§9,5000 aksjer Nordic Mining
+dnb bank,DNB bank,2,1,2,§9,100 aksjer DNB bank
+orkla,Orkla,2,0,2,§9,234 aksjer Orkla
 foreininga for fjordvegen riksveg 13,Foreininga for Fjordvegen Riksveg 13,2,2,2,§2,"Foreininga for Fjordvegen Riksveg 13, Org nr 987 550 341 (ikke honorar)"
 stiftelsen bergen kjøtt,Stiftelsen Bergen Kjøtt,2,2,1,§2,Styremedlem og nestleder i Stiftelsen Bergen Kjøtt Org nr 922 635 471 (honorar)
 arbeidergata eiendom as,Arbeidergata Eiendom AS,2,0,1,§2 §9,984 653 913 Arbeidergata Eiendom AS.
@@ -338,26 +433,40 @@ mitas,Mitas,2,0,1,§2 §9,919 430 788 Mitas Styremedlem.
 svanvik folkehøyskole,Svanvik Folkehøyskole,2,0,1,§2 §4,"Svanvik Folkehøyskole, styremedlem."
 tr invest as,Tr.Invest AS,2,0,1,§2 §9,"916 108 362 Tr.Invest AS, styremedlem."
 øst invest as,Øst-Invest AS,2,0,1,§2 §9,981 657 985 Øst-Invest AS Styreleder.
-ntl forsvar,NTL Forsvar,2,0,1,§2 §4,Leder NTL Forsvar (lønnet)
+telemarksforsking,Telemarksforsking,2,0,1,§2,"Telemarksforsking, styremedlem tom 060624, honorar"
+kompetansesenter helse og miljø,Kompetansesenter Helse og miljø,2,0,1,§2,"Kompetansesenter Helse og miljø, ikke honorar."
+veifinans as vestfold og telemark,Veifinans AS Vestfold og Telemark,2,0,1,§2,"Veifinans AS Vestfold og Telemark tom 22.04.24, honorar."
+telemarkskanalen,Telemarkskanalen,2,0,2,§2,"Telemarkskanalen, styrehonorar."
+forsvarets personellservice,Forsvarets personellservice,2,0,2,§2,Styremedlem Forsvarets personellservice (honorert)
+ntl,NTL,2,0,2,§2,Medlem NTLs landsstyre (ulønnet)
 fremskrittspartiets hovedorganisasjon,Fremskrittspartiets hovedorganisasjon,2,2,2,§5 §6,Har permisjon fra stilling som rådgjevar i Fremskrittspartiets hovedorganisasjon. Mottar ikkje løn.
 veturia holding as,Veturia Holding AS,2,0,1,§2 §9,Styreleder Veturia Holding AS
 thon hotels,Thon Hotels,2,0,1,§3 §6,Oppdrag for Thon Hotels av internasjonal karakter
+norsk vann,Norsk Vann,2,1,2,§2,Varamedlem styret i Norsk Vann (godtgjørelse)
 sundrevegen 86 as,Sundrevegen 86 as,2,2,1,§9,Styreleder
 skagen kon tiki a,Skagen Kon-Tiki A,2,0,2,§9,Skagen Kon-Tiki A
 levanger kommune,Levanger kommune,2,2,1,§5,Ulønnet permisjon fra stilling som kontaktperson i barnevernstjenesten i Levanger kommune.
 bydel nordre aker oslo,"Bydel Nordre Aker, Oslo",2,0,1,§2,"Medlem av kultur- og oppvekstutvalget Bydel Nordre Aker, Oslo (møtegodtgjørelse)."
-bamble,Bamble,2,2,1,§2,Medlem Bamble Kommunestyre 2023-2027 (møtegodtgjørelse)
-bamble kommune,Bamble kommune,2,0,1,§2,Medlem Bamble Kommunestyre 2023-2027 (møtegodtgjørelse)
+fremskrittspartiets stortingsgruppe,Fremskrittspartiets stortingsgruppe,2,1,1,§2,Parlamentarisk 2. nestleder Fremskrittspartiets stortingsgruppe (lønn) fra 12.05.21-
+hoksrud consulting,Hoksrud Consulting,2,1,1,§3,Hoksrud Consulting.
 halden kommune,Halden kommune,2,1,2,§2,"Gruppeleder, Halden kommune (Godtgjøring iht. Halden kommunes
 reglement)"
 nordkapp kommune,Nordkapp kommune,2,0,1,§2,"Medlem i kommunestyret og formannskap i Nordkapp kommune.
 Møtegodtgjørelse"
-nordre follo kommune,Nordre Follo kommune,2,2,2,§2 §4,Vara til kommunestyre i Nordre Follo kommune (lønnet ved innkalling og oppmøte).
+akershus ap,Akershus Ap,2,1,2,§2,Leder av styret Akershus Ap.
+hellerasten barnehage,Hellerasten barnehage,2,1,1,§2,Nestleder i samarbeidsutvalget Hellerasten barnehage (ulønnet).
+kahoot,KAHOOT!,2,0,2,§9,eier 5610 aksjer i KAHOOT!
 nav,NAV,2,2,1,§5 §6,Har ulønnet permisjon fra stillingen som veileder i NAV.
-bergens tidende,Bergens Tidende,2,0,2,§3,"Skrev 1 kommentar for Bergens Tidende i mars 2022 mens jeg møtte som vararepresentant på Stortinget i februar/mars 2022, men mottok ikke godtgjørelse for denne kommentaren."
-agder næringsselskap as,Agder Næringsselskap AS,2,0,2,§2,"Agder Næringsselskap AS, styreleder, godtgjørelse"
+kunnskapsdepartementet,Kunnskapsdepartementet,2,0,1,§4,Fra oktober 2021 til våren 2022 hadde jeg et lønnet engasjementet som medlem av ekspertutvalget som skal se på akademisk ytringsfrihet. Dette lønnes som vanlig utvalgsarbeid gjennom Kunnskapsdepartementet.
+aust agder museum og arkiv iks,Aust-Agder museum og arkiv IKS,2,0,2,§2,"Aust-Agder museum og arkiv IKS, styreleder, godtgjørelse"
+konsesjonskraft iks,Konsesjonskraft IKS,2,0,2,§2,"Konsesjonskraft IKS, styremedlem, godtgjørelse"
+ok kompetanse as,OK Kompetanse AS,2,0,2,§2,"OK Kompetanse AS, styremedlem, godtgjørelse"
+sørlandets kunstmuseum kunstsilo,"Sørlandets kunstmuseum, Kunstsilo",2,0,2,§2,"Sørlandets kunstmuseum, Kunstsilo, styremedlem, godtgjørelse"
+visit sørlandet,Visit Sørlandet,2,0,2,§2,"Visit Sørlandet, styremedlem, godtgjørelse"
+averøy kommune,Averøy Kommune,2,0,1,§2,"Leder kontrollutvalget i Averøy Kommune, lønnet"
 sg metallteknikk as,SG Metallteknikk AS,2,0,1,§2 §9,"Styreleder SG Metallteknikk AS, lønnet"
 sgx dvlop as,SGX DVLOP AS,2,0,1,§2 §9,"Styreleder SGX DVLOP AS, lønnet"
+zebra graphic as,Zebra Graphic AS,2,0,1,§2 §9,"Styreleder Zebra Graphic AS, ulønnet"
 klaveness combination carriers,Klaveness Combination Carriers,2,0,2,§9,Klaveness Combination Carriers
 kongsberg automotive,Kongsberg Automotive,2,1,2,§9,Kongsberg Automotive
 kvam herad,Kvam herad,2,0,1,§2,Representant i Kvam herad - møtegodtgjørelse
@@ -377,13 +486,14 @@ protector forsikring,Protector forsikring,2,2,2,§9,89 aksjer i Protector forsik
 salmar asa,Salmar ASA,2,1,2,§9,73 aksjer i Salmar ASA
 sparebank1 nordmøre,Sparebank1 Nordmøre,2,2,1,§9,824 grunnfondsbevis i Sparebank1 Nordmøre
 sunndal sparebank,Sunndal sparebank,2,1,1,§9,862 grunnfondsbevis i Sunndal sparebank
-yara asa,Yara ASA,2,1,2,§9,18.03.2026    Salg         Yara                         ASA                         0     44       24673
 salmon evolution,Salmon Evolution,2,0,1,§9,09.03.2026    Salg         Salmon Evolution             ASA                       0  4500        19446
 ørsted,Ørsted,2,0,1,§9,13.01.2026    Salg         Ørsted                       ASA                       0     80       16954
 scandic hotels group ab,Scandic Hotels Group AB,2,0,1,§9,250 aksjer i Scandic Hotels Group AB
 stora enso oyj r,Stora Enso Oyj R,2,0,1,§9,225 aksjer i Stora Enso Oyj R
 atrium ljungberg b,Atrium Ljungberg B,2,0,1,§9,26.09.2024    Salg         Atrium Ljungberg B            AS                           0    200       51000
 lvmh,LVMH,2,0,1,§9,5 aksjer i LVMH
+dnb teknologi a,DNB teknologi A,2,0,2,§9,"4,3 andeler i DNB teknologi A"
+byddy as,BYDDY AS,2,0,1,§9,"15.04.2024    Kjøp      BYDDY                           AS                      0,0001     88       51000"
 ullensvang kommune,Ullensvang kommune,2,2,1,§2,"Ullensvang kommune, kommunestyre- og formannskapsmedlem."
 agdir drift as,Agdir Drift AS,2,2,2,§9,Agdir Drift AS (mindre enn 1 %)
 forlaget manifest,Forlaget Manifest,2,1,2,§3,"Bokutgivelse: """"""""""""""""""""""""""""""""Hjelp, de drar til Sveits!"""""""""""""""""""""""""""""""", Forlaget Manifest, våren
@@ -391,10 +501,17 @@ forlaget manifest,Forlaget Manifest,2,1,2,§3,"Bokutgivelse: """""""""""""""""""
 manifest forlag,Manifest forlag,2,1,1,§3,"royalties fra utgivelser på Manifest forlag overstiger ikke 50.000 kroner verken 2022, 2023
 eller 2024 (men trolig i 2025)."
 nordland fylkesting,Nordland Fylkesting,2,0,1,§2,Representant i Nordland Fylkesting (møtegodtgjørelse)
+mist,MIST,2,0,1,§2,Eierrepresentant MIST
+snk,SNK,2,0,1,§2,Eierrepresentant SNK
+nordland fylkeskommune,Nordland Fylkeskommune,2,1,2,§2,"Nordland Fylkeskommune, representant, møtegodtgjørelse."
 stall ekvipasjen,Stall Ekvipasjen,2,1,1,§3,"Enkeltmannsforetak: Stall Ekvipasjen, 980 988 767"
 eqnr,eqnr,2,1,1,§9,30.03.2026    Salg         eqnr                         AS                          0    100       40191
+sas,SAS,2,1,2,§9,SAS 566 aksjer
+marker kommune,Marker Kommune,2,0,1,§2,"Kommunestyremedlem Marker Kommune 2023 - 2027
+(møtegodtgjøring )"
+rødenes og øymark travselskap,Rødenes og Øymark Travselskap,2,0,1,§2,Leder Rødenes og Øymark Travselskap (ulønnet )
+stiftelsen norsk rikstoto,Stiftelsen Norsk Rikstoto,2,0,1,§2,Nestleder Stiftelsen Norsk Rikstoto ( Styregodtgjøring )
 fagforbundet kristiansand,Fagforbundet Kristiansand,2,2,1,§2 §4,Leder av Fagforbundet Kristiansand. Dette er lønnet.
-møre og romsdal,Møre og Romsdal,2,1,2,§2,Medlem fylkestinget Møre og Romsdal (44 pst. stilling - godtgjørelse).
 brekkeveien 43 as,Brekkeveien 43 AS,2,1,1,§2,"I styrehonoraret for Futuragruppen AS, inngår styremedlem i Follo Futura AS, Opplæringskontoret i Follo AS og Brekkeveien 43 AS"
 empo as,EMPO AS,2,1,1,§2,"Styremedlem EMPO AS, heleid av Nordre Follo kommune (styrehonorar) - avsluttet 29.09.26."
 felleslegatet for kråkstad sokn,Felleslegatet for Kråkstad Sokn,2,1,1,§2,Styremedlem Felleslegatet for Kråkstad Sokn (ikke honorar).
@@ -404,22 +521,28 @@ opplæringskontoret i follo as,Opplæringskontoret i Follo AS,2,1,1,§2,"I styre
 stepp inn as,Stepp Inn AS,2,0,1,§2,"I styrehonoraret for Futuragruppen AS, inngår styremedlem i Follo Futura AS, Stepp Inn AS, Opplæringskontoret i Follo AS og Brekkeveien 43 AS"
 as fasaden,AS Fasaden,2,0,1,§2,"Varamedlem AS Fasaden, (honorar kun ved deltakelse i møter)."
 vestfossen innkjøpslag as,Vestfossen Innkjøpslag AS,2,0,1,§2 §9,Styreleder Vestfossen Innkjøpslag AS (10000kr i årlig godtgjørelse)
+litteraturhuset i bergen,Litteraturhuset i Bergen,2,0,2,§3 §4,"I forbindelse med boken har Teateret i Kristiansand, Litteraturhuset i Trondheim og Litteraturhuset i Bergen dekket utgifter i forbindelse med reise til arrangementer på disse stedene."
 lillestrøm ap,Lillestrøm AP,2,2,1,§2,Kommunestyrerepresentant for Lillestrøm AP / Lønnet
-seefood,Seefood,2,2,1,§4,"Deltaker i programmet «Kompani Lauritzen» produsert av Seefood for TV2 (mars 2022). Honorar donert direkte til Kvinnherad Sogelag, Kvinnherad Mållag og Åsnes Finnskog Idrettslag."
 venstres stortingsgruppe,Venstres stortingsgruppe,2,1,2,§2,Parlamentarisk leder av Venstres stortingsgruppe (godtgjørelse).
 moe korn as,Moe Korn AS,2,0,1,§2 §9,Daglig leder Moe Korn AS. Ulønnet.
 xanabo as,Xanabo AS,2,0,1,§2 §9,Styremedlem Xanabo AS. Ulønnet
+ola borten moe enkeltpersonforetak,Ola Borten Moe (Enkeltpersonforetak),2,0,1,§9,Ola Borten Moe (Enkeltpersonforetak)
 attvin as,Attvin AS,2,2,2,§2,Medlem valgkomiteen til Attvin AS - honorar
 enkeltmannsforetak,Enkeltmannsforetak,2,1,2,§3,"Enkeltmannsforetak org.nr. 926089609, 79.121 Aktiviteter utført av utflukts- og eventarrangører. Foretaket har aldri hatt noen aktivitet."
 vino bar as,Vino Bar AS,2,1,1,§4,"Timebasert hos Vino Bar AS med arbeid som sommelier, med vinkurs og arbeid som servitør."
+stiftelsen ribo,Stiftelsen RIBO,2,0,1,§2,"Nestleder i Stiftelsen RIBO, godtgjørelse."
 myren maskindrift as,Myren Maskindrift AS,2,0,1,§2 §9,"Styremedlem Myren Maskindrift AS, ikke lønnet"
 vegårshei kommune,Vegårshei kommune,2,0,1,§2,"Kommunestyrerepresentant og medlem av utvalg i Vegårshei kommune, møtegodtgjørelse"
+den norsk tyske willy brandt stiftelsen,Den norsk-tyske Willy Brandt-stiftelsen,2,1,1,§2,Styreleder i Den norsk-tyske Willy Brandt-stiftelsen (ingen godtgjørelse).
 utdanningsforbundet trøndelag,Utdanningsforbundet Trøndelag,2,2,1,§2 §4,Styremedlem Utdanningsforbundet Trøndelag (lønnet)
 vend marketplaces,Vend Marketplaces,2,1,1,§9,Vend Marketplaces
-kongsberg gruppen asa,Kongsberg Gruppen ASA,2,0,1,§9,17.04.2026   Kjøp          Kongsberg Gruppen             ASA                             53       19922
 storebrand as,Storebrand AS,2,0,2,§9,23.03.2026   Salg          Storebrand                    AS                             83        13773
 hubso group,Hubso Group,2,0,1,§9,Hubso Group
 vino piemonte as,VINO PIEMONTE AS,2,2,1,§9,"Aksjer i VINO PIEMONTE AS, 2000 aksjer"
+kværner,Kværner,2,0,1,§9,Aksjer i Kværner. Eierandel: mindre enn 1%
+sørlandet sykehus arendal,Sørlandet sykehus Arendal,2,1,1,§4,Sykepleier i fast 100% stilling hos avdeling 2C på Sørlandet sykehus Arendal
+sortland kommunestyre,Sortland kommunestyre,2,0,1,§2,Vara Sortland kommunestyre - godtgjørelse etter møte og reglement.
+ship to gaza,Ship to Gaza,2,1,1,§2,Styremedlem Ship to Gaza (Ubetalt).
 gjerpen utvikling as,Gjerpen Utvikling AS,2,2,1,§2 §9,Gjerpen Utvikling AS - styremedlem (ikke godtgjort).
 oda eiendom as,Oda Eiendom AS,2,2,1,§2 §9,Oda Eiendom AS - styreleder (ikke godtgjort).
 hjartdal kommune,Hjartdal kommune,2,2,1,§4 §5,Ordfører i Hjartdal kommune i valgperioden 2023 - 2027
@@ -430,40 +553,70 @@ mdg,MDG,2,2,2,§2 §4,gruppeleder for MDG i Øygarden kommune 2023-2027
 nrk vestland,NRK Vestland,2,1,2,§2,Medlem av distriktsprogramrådet i NRK Vestland - vald av fylkestinget i Vestland (lønna)
 vestland,Vestland,2,2,1,§2,Medlem av fylkestinget i Vestland (2023-2027) (lønna)
 raet raad as,Raet Raad AS,2,2,1,§2 §9,Styreleder - Raet Raad AS- ikke betalt.
+salangen kommune,Salangen kommune,2,0,1,§2,"- Kommunestyrerepresentant Salangen kommune, møtegodtgjøring"
+troms og finnmark fylkeskommune,Troms og Finnmark fylkeskommune,2,0,1,§2,"- Fylkestingsrepresentant Troms og Finnmark fylkeskommune 2019-2023), permisjon uten godtgjøring."
 lebesby kommune,Lebesby Kommune,2,2,1,§2,Ordfører Lebesby Kommune. Lønnet- permisjon fra vervet.
-fritt ord,Fritt-Ord,2,2,1,§3,Honorar under 50.000 fra Fritt-Ord for debatt
+ippforb com,IPPFORB.com,2,1,1,§2,"Styreleder IPPFORB.com (fra høsten 2022, ulønnet)"
+maskorama,Maskorama,2,1,1,§3,Honorar mer enn 50.000 fra Maskorama gitt direkte fra arrangør til Redd Barna
+nff,NFF,2,1,1,§3,Honorert under 50.000 oppdrag som stipendkomitemedlem NFF
 plan b,Plan-B,2,2,1,§3,Diverse ulike bokforedrag for Plan-B samlet mer enn 50.000 kr
+viaplay global,Viaplay/Global,2,1,1,§3,"Salg av bokrettigheter Min Skyld til Viaplay/Global - mer enn kr. 50.000, og fornyelse"
 os kommune,Os kommune,2,2,1,§2,Kommunestyrerepresentant i Os kommune (godtgjørelse)
+mizuchi karateklubb,Mizuchi karateklubb,2,0,1,§2,Kontrollkomitemedlem i Mizuchi karateklubb (ulønnet).
+construction city cluster,Construction City Cluster,2,0,1,§4 §6,Daglig leder /CEO i Construction City Cluster
 skien høyre,Skien Høyre,2,2,1,§2,"- Gruppeleder Skien Høyre, godtgjøring"
 suldal kommune,Suldal Kommune,2,2,1,§2,"Kommunestyrerepresentant, Suldal Kommune, mottar godtgjersle."
-helse nord rhf,Helse Nord RHF,2,2,1,§2,Permisjon fra styreverv valgt av de ansatte i Helse Nord RHF frem til nyvalg i mai 2026.
-oslofjorden friluftsråd,Oslofjorden friluftsråd,2,0,1,§2,"Oslofjorden friluftsråd, rådsmedlem/ representant til årsmøtet"
+eventrix,Eventrix,2,0,2,§2,"Styreleder Eventrix, sommer 2022. (godtgjørelse)"
+lovisenberg diakonale høgskole,Lovisenberg Diakonale Høgskole,2,0,2,§2,"Styremedlem Lovisenberg Diakonale Høgskole fra juni 2013
+(godtgjørelse)"
+helse sør øst,Helse Sør Øst,2,0,2,§5,"Permisjon ulønnet, til oktober 2025, fra Helse Sør Øst"
+follo krets av norges speiderforbund,Follo krets av Norges speiderforbund,2,0,1,§2,-Nestleder i Follo krets av Norges speiderforbund (ingen godtgjørelse).
 alver kommune,Alver kommune,2,0,1,§2 §4,Ordførar i Alver kommune (løna). Mottar ikkje godtgjering som ordførar i dagane eg er inne som vararepresentant på Stortinget.
 elden advokatfirma,Elden Advokatfirma,2,2,1,§3 §5,Permisjon fra stilling som advokat i Elden Advokatfirma
 advokatfirmaets indre selskap,advokatfirmaets indre selskap,2,2,1,§3 §5,og er stille deltaker i advokatfirmaets indre selskap.
 aker horizons asa,Aker Horizons ASA,2,1,1,§9,Aker Horizons ASA. 14 aksjer.
 take two interactive software,Take-Two Interactive Software,2,1,1,§9,Take-Two Interactive Software. 78 aksjer
 troms og finnmark,Troms og Finnmark,2,0,1,§4 §6,Starter som Statsforvalter i Troms og Finnmark 15. august 2025.
+nordland,Nordland,2,1,2,§2,Medlem av fylkestinget i Nordland. Ubetalt. Fritak fra 01.10.2021.
 aldersund allaktivitetshus as,Aldersund Allaktivitetshus AS,2,2,1,§9,"5 aksjer i Aldersund Allaktivitetshus AS. Selskapet har 2353 aksjer, slik at min eierandel er 0,21%."
 eidsvoll kommune,Eidsvoll kommune,2,0,1,§2,Eidsvoll kommune - kommunestyrerepresentant
 capgemini norge as,Capgemini Norge AS,2,0,1,§4 §6,Capgemini Norge AS - Salgsleder
 landssamanslutninga av vasskraftkommunar lvk,Landssamanslutninga av Vasskraftkommunar (LVK),2,2,1,§2,Er nyvalgt inn i Landssamanslutninga av Vasskraftkommunar (LVK) sitt landsstyre og i AU. Er usikker på om det er lønnet eller ikke.
 malvik kommune,Malvik kommune,2,2,1,§2,Malvik kommune - formannskapet (godtgjørelse).
 lhl landsforeningen for hjerte og lungesyke,LHL - Landsforeningen for hjerte- og lungesyke,2,1,1,§5 §6,Ansatt i LHL - Landsforeningen for hjerte- og lungesyke. Permisjon fra og med høsten 2023.
+apotek1 norge as,Apotek1 Norge AS,2,0,1,§5 §6,"Jeg er ansatt som, men har permisjon fra stilling som regionsjef i Apotek1 Norge AS."
 british norwegian chamber of commerce bncc,British-Norwegian Chamber of Commerce (BNCC),2,1,1,§2,British-Norwegian Chamber of Commerce (BNCC) Ikke lønnet.
 sikkerhetskonferansen i münchens foundation council,Sikkerhetskonferansen i Münchens Foundation Council,2,2,1,§2,"Medlem av Sikkerhetskonferansen i Münchens Foundation Council, oppstart november 2025"
 gyldendal,Gyldendal,2,2,1,§3,"- Inntekt fra bokutgivelse """"""""""""""""""""""""""""""""Min Historie"""""""""""""""""""""""""""""""". Gyldendal 2016."
 femstø as,Femstø AS,2,2,1,§2 §9,Styreleder i Femstø AS (ulønnet)
 nei til atomvåpens råd,Nei til Atomvåpens Råd,2,1,1,§2,"Rådsmedlem i Nei til Atomvåpens Råd, org. nr. 971527676 - ulønnet."
 landsorganisasjonen i norge,Landsorganisasjonen i Norge,2,1,1,§5 §6,"Permisjon fra Landsorganisasjonen i Norge, org nr. 971074337 - ulønnet."
+stranda kommune,Stranda kommune,2,1,1,§2,Kommunestyret i Stranda kommune -betalt verv
+torggården butikkdrift as,Torggården Butikkdrift AS,2,1,1,§2,Styremedlem Torggården Butikkdrift AS (ikke lønnet)
+stranda hamnevesen,Stranda Hamnevesen,2,0,1,§2,Nestleiar i Stranda Hamnevesen - betalt verv
+svorka energi,Svorka energi,2,0,1,§2,Styremedlem i Svorka energi - betalt verv
+åknes tafjord iks,Åknes/Tafjord IKS,2,0,1,§2,Styreleiar i Åknes/Tafjord IKS - betalt verv
 trøndelag senterparti,Trøndelag Senterparti,2,2,1,§2,"Fylkesleder Trøndelag Senterparti, (årsgodgjøring)."
-nrk p2,NRK P2,2,0,1,§3,"**Honorar 2012 for oppdrag i forbindelse med programposten """"""""""""""""""""""""""""""""Jul i P2"""""""""""""""""""""""""""""""" på NRK P2, utbetalt direkte til menneskerettighetsorganisasjonen Norsk PEN."
-tiden norsk forlag,Tiden Norsk Forlag,2,0,1,§3,"**Bokutgivelse oktober 2020, Tiden Norsk Forlag, samt lydbok av samme utgivelse hos Lydbokforlaget. Honorar iht standardkontrakt."
+mensa oslo,Mensa Oslo,2,0,2,§2,Styreleder i Mensa Oslo - ikke lønnet
+inin analytics,Inin Analytics,2,0,2,§4,100 % stilling i Inin Analytics - en del av Inin Group
+nordisk banijay,Nordisk Banijay,2,0,1,§3,"**Deltaker på """"""""""""""""""""""""""""""""Skal vi danse"""""""""""""""""""""""""""""""", produsert av Nordisk Banijay og sendt på TV 2 høsten 2023. Honorar utbetalt i sin helhet direkte til Stiftelsen Ingrid Aunes Minnefond."
+seefood tv,Seefood TV,2,0,1,§3,"**Deltaker på """"""""""""""""""""""""""""""""Huskestue"""""""""""""""""""""""""""""""", produsert av Seefood TV, sendes på TV2 høsten 2024. Honorar utbetalt i sin helhet direkte til Stiftelsen Ingrid Aunes Minnefond."
+tajik media,Tajik Media,2,0,1,§3,**Enkeltmannsforetak Tajik Media. Foredrag/ tekster. Siste utbetaling i 2015. Tajik Media ble lagt ned i 2019.
+gyldendal norsk forlag,Gyldendal Norsk Forlag,2,0,1,§3,"**Bokutgivelse oktober 2023, Tiden Norsk Forlag, samt lydbok av samme utgivelse hos Gyldendal Norsk Forlag. Honorar iht standardkontrakt."
+lydbokforlaget,Lydbokforlaget,2,0,1,§3,"**Bokutgivelse oktober 2020, Tiden Norsk Forlag, samt lydbok av samme utgivelse hos Lydbokforlaget. Honorar iht standardkontrakt."
 gjemnes kommune,Gjemnes kommune,2,2,1,§2 §5,Kommunestyremedlem Gjemnes kommune - møtegodtgjersle
+stiftelsen oslo hospital,Stiftelsen Oslo Hospital,2,0,1,§2,Leder av styret i Stiftelsen Oslo Hospital (godtgjørelse).
 kragerø kommune,Kragerø kommune,2,0,1,§2,Ordfører Kragerø kommune (lønnet)
+astero as,Astero AS,2,0,2,§2,Astero AS - godtgjøres via fylkeskommunens godtgjøring
+molde,Molde,2,0,2,§2,Molde folkevalgt i kommunestyre og folkevalgt - godgjøres
+molde kino as,Molde Kino AS,2,0,2,§2,Molde Kino AS - godtgjøres via kommunestyrets godtgjøring
+molde kommune,Molde Kommune,2,0,2,§4,Molde Kommune - Lektor og rådgiver på Bergmo ungdomsskole (100% stilling)
 skagen global a,SKAGEN Global A,2,0,1,§9,SKAGEN Global A
+etrinell,Etrinell,2,0,2,§9,"Etrinell - antall 2000 - verdi 0,00 - utbytte 1500,00 (2022)"
+snowcastle games,SnowCastle Games,2,0,2,§9,"SnowCastle Games - antall 130 - verdi 13 827, Utbytte 0,00"
 åmdalsverk daglegvare as,Åmdalsverk Daglegvare AS,2,0,1,§2 §9,"Åmdalsverk Daglegvare AS, styreleiar"
 næringsforeninga i ålesundregionen,Næringsforeninga i Ålesundregionen,2,2,1,§4 §5,-Næringsforeninga i Ålesundregionen. Permisjon uten lønn fra oktober 2025.
+econa,Econa,2,0,1,§4 §5,Sjeføkonom i Econa. Lønnet.
 kitron asa,KITRON ASA,2,0,1,§9,KITRON ASA 3 000 Aksjer
 xxl asa a aksjer,XXL ASA A-AKSJER,2,0,1,§9,XXL ASA A-AKSJER 15 000 Aksjer
 krydder kommunikasjon as,Krydder Kommunikasjon AS,2,2,1,§3 §9,Forefallende kontorarbeid i Krydder Kommunikasjon AS
@@ -473,25 +626,30 @@ snåsa ap,Snåsa Ap,2,0,1,§2,Medlem formannskap og kommunestyre for Snåsa Ap -
 tingvoll kommune,Tingvoll kommune,2,0,1,§2 §4,Ordfører Tingvoll kommune (godtgjørelse)
 fagforbundet oslo,Fagforbundet Oslo,2,0,1,§2,"Styremedlem Fagforbundet Oslo, ulønnet."
 ewib holding as,Ewib holding AS,2,2,1,§2 §9,"Styreleder, Ewib holding AS(eget holdingselskap, ingen godtgjøring)"
+pling eiendom as,Pling Eiendom AS,2,0,1,§2 §9,"Styreleder, Pling Eiendom AS(ingen godtgjøring)"
 tønsberg,Tønsberg,2,0,1,§2,Medlem av kommunestyret i Tønsberg. Godtgjøres
 modum kommune,Modum kommune,2,2,1,§2,Medlem av kommunestyret i Modum kommune. Honoreres med møtegodtgjørelse per møte.
 larvik kommune,Larvik Kommune,2,1,1,§2,"Kommunestyremedlem, Larvik Kommune. Godtgjøres, sagt det fra meg i vara perioden."
 fellesforbundet avd 647 glåmdal fagforening,Fellesforbundet Avd 647 Glåmdal Fagforening,2,2,1,§2 §4,Styreleder Fellesforbundet Avd 647 Glåmdal Fagforening (lønnet)
 fakultet for humaniora og pedagogikk uia,"Fakultet for humaniora og pedagogikk, UiA",2,1,1,§2,"- Eksternt styremedlem i styret ved Fakultet for humaniora og pedagogikk, UiA (1.1.2024-31.7.2027). Godtgjøres per møte."
 nasjonal kommunikasjonsmyndighet nkom,Nasjonal kommunikasjonsmyndighet (Nkom),2,1,1,§4 §5,Fast ansatt i Nasjonal kommunikasjonsmyndighet (Nkom) - 100%.
+eget borettslag,eget borettslag,2,0,1,§2,"(Ikke møtende) vara i styret i eget borettslag, ikke honorert."
+halleraker as,Halleraker AS,2,0,1,§9,- 55% i Paladio
 gamle bæreiavegen boligsameie,Gamle Bæreiavegen boligsameie,1,0,1,§2,Styreleder Gamle Bæreiavegen boligsameie (lønnet)
 oslo tingrett,Oslo tingrett,1,1,1,§5,Ulønnet permisjon fra stilling som tingrettsdommer i Oslo tingrett (innvilget av Domstoladministrasjonen).
 horten arbeiderparti,Horten Arbeiderparti,1,1,1,§2,Tiltredende styret i Horten Arbeiderparti - ikke honorar.
+stiftelsen gamle åsgårdstrand,Stiftelsen gamle Åsgårdstrand,1,0,1,§2,"Vara, Stiftelsen gamle Åsgårdstrand"
 bølebåtens venner,Bølebåtens venner,1,1,1,§2,Styreleder i Bølebåtens venner - org.nr. 992 528 443 (ulønnet)
 telemarkskanalen vestfold og telemark fylkeskommmue,Telemarkskanalen - Vestfold og Telemark Fylkeskommmue,1,0,1,§2,Styremedlem Telemarkskanalen - Vestfold og Telemark Fylkeskommmue (honorar)
 el it forbundet vestfold telemark,EL & IT Forbundet Vestfold/Telemark,1,0,1,§5,Permisjon fra EL & IT Forbundet Vestfold/Telemark
-gran kommune,Gran kommune,1,0,1,§2,17.10.2023 - Kommunestyremedlem i Gran kommune. (godtgjørelse). Permisjon fra 1. november 2024.
 hapro as,Hapro AS,1,0,1,§2,9. 5. 2025 - Styremedlem Hapro AS (godtgjørelse).
 sameiet sandødegården bosted,Sameiet Sandødegården (bosted),1,0,1,§2,01.02.2016 - Styremedlem Sameiet Sandødegården (bosted) - (godtgjørelse)
 stiftelsen norsk folkemuseum,Stiftelsen Norsk Folkemuseum,1,0,1,§2,1.7. 2025 - Styremedlem i Stiftelsen Norsk Folkemuseum (godtgjørelse).
+sameiet sandødegården,Sameiet Sandødegården,1,0,1,§2,01.02.2016 - Styremedlem Sameiet Sandødegården (bosted) - (godtgjørelse)
 vekstpartner stig abrahamsen,Vekstpartner Stig Abrahamsen,1,1,1,§3,Innehaver av enkeltpersonforetak Vekstpartner Stig Abrahamsen
 lo i sunnhordland,LO i Sunnhordland,1,1,1,§2,Ulønnet styremedlem i LO i Sunnhordland
 trondheim,Trondheim,1,1,1,§2,Vararepresentant for SV til bystyret i Trondheim (honorar)
+regnbuedagene i bergen as,Regnbuedagene i Bergen AS,1,0,1,§2,"- Styremedlem, Regnbuedagene i Bergen AS, ikke lønnet"
 friluftsrådet vest,Friluftsrådet Vest,1,0,1,§2,"Medlem av representantskapet i Friluftsrådet Vest, godtgjøres."
 haugaland interkommunale miljøverk,Haugaland Interkommunale Miljøverk,1,0,1,§2,"Medlem av representantskapet i Haugaland Interkommunale Miljøverk, godtgjøres."
 karmsund havn iks,Karmsund Havn IKS,1,0,1,§2,"Varamedlem til havnestyret i Karmsund Havn IKS, godtgjøres."
@@ -499,7 +657,6 @@ fjellnettverket,Fjellnettverket,1,0,1,§2,"Fjellnettverket, styremedlem, ikke ho
 nord jarlsberg avfallsselskap iks,Nord-Jarlsberg Avfallsselskap IKS,1,0,1,§2,"Nord-Jarlsberg Avfallsselskap IKS, org.nr: 851224882, styremedlem, styrhonorar"
 telemark og vestfold regionteater as,Telemark og Vestfold Regionteater AS,1,0,1,§2,"Telemark og Vestfold Regionteater AS, org.nr: 930096741, Styremedlem, styrehonorar."
 vegfinans vestfold og telemark,Vegfinans Vestfold og Telemark,1,0,1,§2,"Vegfinans Vestfold og Telemark, org.nr: 923888349, styremedlem, styrehonorar."
-vestfold senterparti,Vestfold Senterparti,1,0,1,§2,"Vestfold Senterparti, styreleder, styrehonorar"
 vestfold og telemark fylkesting,Vestfold og Telemark Fylkesting,1,0,1,§2,"Vestfold og Telemark Fylkesting, fylkestingsrepr. politikergodtgjørelse"
 luohkka vannverk,Luohkka vannverk,1,0,1,§2,"Styremedlem i Sirma bygdelag, Sirma grendehus og Luohkka vannverk, ikke lønnet,"
 samerådet,Samerådet,1,0,1,§2,"Vara i Tana kommunestyre, vara til Sametinget, vara til Samerådet, godtgjørelse ved møte."
@@ -532,9 +689,49 @@ tomra systems asa,Tomra Systems ASA,1,0,1,§9,"Tomra Systems ASA, 45 000 (0,02%)
 hafnia ltd,Hafnia LTD,1,0,1,§9,"Hafnia LTD, 105 650 aksjer (0,02%)"
 bw lpg ltd,BW LPG LTD,1,0,1,§9,"BW LPG LTD. 80 000 aksjer (0,05%)"
 autostore holdings ltd,Autostore Holdings LTD,1,0,1,§9,"Autostore Holdings LTD, 650 000 aksjer (0,02%)"
-noram drilling as,Noram Drilling AS,1,0,1,§9,"Noram Drilling AS, 854 755 aksjer (1,98%)"
-parcar as,Parcar AS,1,0,1,§9,"Parcar AS, 982 aksjer (9,82%)"
-fukuoka stainless 3 as,Fukuoka Stainless 3 AS,1,0,1,§9,"Fukuoka Stainless 3 AS, 170 000 aksjer (17,00%)"
+epiroc ab,Epiroc AB,1,0,1,§9,"Epiroc AB, B-aksjer, 200 000 aksjer (0,05%)"
+essity ab,Essity AB,1,0,1,§9,"Essity AB, B-aksjer, 240 000 aksjer (0,04%)"
+schibsted asa,Schibsted ASA,1,0,1,§9,"Schibsted ASA, B, 50 000 aksjer (0,04%)"
+schibsted asa b,"Schibsted ASA, B",1,0,1,§9,"Schibsted ASA, B, 50 000 aksjer (0,04%)"
+occi invest as,OCCI Invest AS,1,0,1,§9,"OCCI Invest AS, 829 aksjer (8,29%)"
+sampo plc,Sampo PLC,1,0,1,§9,"Sampo PLC, 80 000 aksjer (0,02%)"
+vestas wind systems as,Vestas Wind Systems AS,1,0,1,§9,"Vestas Wind Systems AS, 60 000 aksjer (0,01%)"
+valaris plc,Valaris PLC,1,0,1,§9,"Valaris PLC, 17 000 aksjer (0,02%)"
+schibsted asa b aksjer,Schibsted ASA B-aksjer,1,0,1,§9,"Schibsted ASA B-aksjer, 50 000 aksjer (0,04%)"
+olav thon eiendomsselskap asa,Olav Thon Eiendomsselskap ASA,1,0,1,§9,"Olav Thon Eiendomsselskap ASA, 50 084 aksjer (0,05%)"
+akva group asa,Akva Group ASA,1,0,1,§9,"Akva Group ASA, 4012 aksjer (0,01%)"
+assa abloy ab,Assa Abloy AB,1,0,1,§9,"Assa Abloy AB, 50 000 aksjer (0,00%)"
+alfen n v,Alfen N.V.,1,0,1,§9,"Alfen N.V., 21 250 aksjer (0,10%)"
+nov inc,Nov Inc,1,0,1,§9,"Nov Inc, 48 000 aksjer (0,01%)"
+mandatum holding oyj,Mandatum Holding OYJ,1,0,1,§9,"Mandatum Holding OYJ, 60 000 aksjer (0,01%)"
+cool company ltd,Cool Company Ltd.,1,0,1,§9,Cool Company Ltd. (under 1%)
+noram drilling company as,Noram Drilling Company AS,1,0,1,§9,"Noram Drilling Company AS (5,1%)"
+project pissarro dis,Project Pissarro DIS,1,0,1,§9,Project Pissarro DIS (25%)
+burgundy container as,Burgundy Container AS,1,0,1,§9,"Burgundy Container AS (21,78%)"
+floatel internationa ltd,Floatel Internationa Ltd.,1,0,1,§9,Floatel Internationa Ltd.
+schlumberger ltd,Schlumberger Ltd.,1,0,1,§9,Schlumberger Ltd. (under 1%)
+conocophilips,ConocoPhilips,1,0,1,§9,ConocoPhilips
+cool company inc,Cool Company Inc,1,0,1,§9,Cool Company Inc
+energeia as,Energeia AS,1,0,1,§9,Energeia AS
+euronav nv,Euronav NV,1,0,1,§9,Euronav NV
+green cube innovation,Green Cube Innovation,1,0,1,§9,Green Cube Innovation
+greenbarge dis,Greenbarge DIS,1,0,1,§9,Greenbarge DIS
+noble corporation plc,Noble Corporation PLC,1,0,1,§9,Noble Corporation PLC
+nordwinter container as,Nordwinter Container AS,1,0,1,§9,Nordwinter Container AS
+spg group bostad vega ab,SPG Group Bostad Vega AB,1,0,1,§9,SPG Group Bostad Vega AB
+ship finance ltd,Ship Finance Ltd.,1,0,1,§9,Ship Finance Ltd.
+sole shipping special opportunities ii llp,Sole Shipping Special Opportunities II LLP,1,0,1,§9,Sole Shipping Special Opportunities II LLP
+sole shipping special opportunities iii llp,Sole Shipping Special Opportunities III LLP,1,0,1,§9,Sole Shipping Special Opportunities III LLP
+umas 22 as,UMAS 22 AS,1,0,1,§9,UMAS 22 AS
+union real estate fund holding as,Union Real Estate Fund Holding AS,1,0,1,§9,Union Real Estate Fund Holding AS
+union real estate fund ii holding as,Union Real Estate Fund II Holding AS,1,0,1,§9,Union Real Estate Fund II Holding AS
+union real estate fund iii holding as,Union Real Estate Fund III Holding AS,1,0,1,§9,Union Real Estate Fund III Holding AS
+wilh wilhelmsen holding asa,Wilh. Wilhelmsen Holding ASA,1,0,1,§9,Wilh. Wilhelmsen Holding ASA
+avance gas holding ltd,Avance Gas Holding Ltd,1,0,1,§9,Avance Gas Holding Ltd
+brennaveien 20 invest as,Brennaveien 20 Invest AS,1,0,1,§9,Brennaveien 20 Invest AS
+københavn kontorbygg ii as,København Kontorbygg II AS,1,0,1,§9,København Kontorbygg II AS
+okee henri asparcar as,Okee Henri ASParcar AS,1,0,1,§9,Okee Henri ASParcar AS
+standard supply as,Standard Supply AS,1,0,1,§9,Standard Supply AS
 furutangen hyttevelforening,Furutangen Hyttevelforening,1,1,1,§2,"Leder interesseorganisasjon, Furutangen Hyttevelforening (org.nr. 996849015), godtgjørelse."
 the seagulls norway,The Seagulls Norway,1,1,1,§2,"Leder interesseorganisasjon, The Seagulls Norway (org.nr 922151458), ikke lønnet"
 pendlerforeningen indre østfold,Pendlerforeningen Indre Østfold,1,0,1,§2,"Leder interesseorganisasjon, Pendlerforeningen Indre Østfold (org.nr 929360990), ikke lønnet"
@@ -543,6 +740,7 @@ furutangen aktivitetssenter as,Furutangen Aktivitetssenter AS,1,1,1,§9,"Selskap
 Selskapsform: Aksjeselskap
 Antall aksjer: 3
 Formueverdi: 5.217"
+manifest analyse,Manifest Analyse,1,0,1,§2,Styremedlem Manifest Analyse
 frivillighetssentralen,Frivillighetssentralen,1,1,1,§2,Styremedlem i Frivillighetssentralen. Ikke godtgjørelse.
 hamar ap,Hamar AP,1,1,1,§2,Styremedlem i Hamar AP. Ikke godtgjørelse.
 nok,NOK,1,1,1,§2,"Styremedlem i organisasjonen NOK, Hamar. Mottar honorar for oppmøte."
@@ -553,16 +751,18 @@ ringeriksbadet as,Ringeriksbadet AS,1,0,1,§2,Styreleder i Ringeriksbadet AS- l�
 krønsj,Krønsj,1,0,1,§3,"Gruppeinstruktør i aerobic (Krønsj), ingen inntekt."
 fagforbundet vestland,Fagforbundet Vestland,1,0,1,§2,Vara til styret i Fagforbundet Vestland. Honorar.
 lo bergen og omland,LO Bergen og omland,1,0,1,§2,Styremedlem LO Bergen og omland. Ikke lønnet.
-vestfold og telemark,Vestfold og Telemark,1,0,1,§2,Medlem av fellesnemnd for Vestfold og Telemark
 nøtterøy videregående skole vestfold fylkeskommune,Nøtterøy videregående skole (Vestfold Fylkeskommune),1,0,1,§4,Stilling som lærer/lektor ved Nøtterøy videregående skole (Vestfold Fylkeskommune).
 akershus universitetssykehus,Akershus universitetssykehus,1,1,1,§5,Ulønnet permisjon fra Akershus universitetssykehus i stortingsperioden.
 hordaland senterparti,Hordaland senterparti,1,0,1,§2,Fylkesleiar Hordaland senterparti
+kveik as,Kveik AS,1,0,1,§2,Styremedlem Kveik AS (lønna)
 voss veksel og landmandsbank,Voss Veksel og Landmandsbank,1,0,1,§9,Voss Veksel og Landmandsbank 1000 aksjar.
 united world college red cross nordic,United World College Red Cross Nordic,1,0,1,§2,Medlem i Representantskapet (Member of Council) i United World College Red Cross Nordic - ikkje lønna.
+stiftinga sagastad,Stiftinga Sagastad,1,0,1,§2,Styremedlem Stiftinga Sagastad (ikkje lønna)
 nordfjordbrua as,Nordfjordbrua AS,1,0,1,§9,"Nordfjordbrua AS - 2 aksjar (0,03%)"
 akershus høyre,Akershus Høyre,1,1,1,§2,Leder Akershus Høyre - ingen godtgjørelse.
 akershus fylkesting,Akershus fylkesting,1,0,1,§2,Gruppeleder Akershus fylkesting - godtgjørelse.
 sahara forest project foundation,Sahara Forest Project Foundation,1,0,1,§2,Styremedlem i Sahara Forest Project Foundation - ingen godtgjørelse.
+grieg investor as,Grieg Investor AS,1,0,1,§2,Styremedlem i Grieg Investor AS - styrehonorar.
 sameiet festningsgt 15,Sameiet Festningsgt. 15,1,0,1,§2,"Styremedlem, Sameiet Festningsgt. 15. Ikke lønnet."
 sameiet haldensgt 2,Sameiet Haldensgt. 2,1,0,1,§2,"Styremedlem, Sameiet Haldensgt. 2. Ikke lønnet."
 trondheim havn iks,Trondheim Havn IKS,1,0,1,§2,"Styremedlem, Trondheim Havn IKS. Godtgjøring."
@@ -582,7 +782,6 @@ mm9 utbygging as,MM9 Utbygging AS,1,0,1,§9,"MM9 Utbygging AS (19,8 pst.)"
 nb byggentreprenør as,NB Byggentreprenør AS,1,0,1,§9,"NB Byggentreprenør AS (16,22 pst)"
 nb gruppen as,NB Gruppen AS,1,0,1,§9,"NB Gruppen AS (16,22 pst.)"
 nedre grillstadkleiva 1 3 as,Nedre Grillstadkleiva 1-3 AS,1,0,1,§9,"Nedre Grillstadkleiva 1-3 AS (19,8 pst.)"
-norbit asa,Norbit ASA,1,0,1,§9,Norbit ASA (1467 aksjer)
 novo nordisk b a s,Novo Nordisk B A/S,1,0,1,§9,Novo Nordisk B A/S (under 1 pst.)
 repslagergården as,Repslagergården AS,1,0,1,§9,"Repslagergården AS (19,8 pst)"
 sas ab,SAS AB,1,0,1,§9,SAS AB (under 1 pst.)
@@ -599,15 +798,37 @@ bewi,Bewi,1,0,1,§9,30.06.2025   Salg        Bewi                           ASA 
 subsea 7 s a,Subsea 7 S.A.,1,0,1,§9,14.07.2025   Salg        Subsea 7 S.A.                  Annet                           764     152059
 veidekke,Veidekke,1,0,1,§9,23.12.2024   Kjøp        Veidekke                       ASA                             700       98500
 vår energi,Vår Energi,1,0,1,§9,05.05.2025   Salg        Vår Energi                     ASA                           4341      120074
+bewi asa,BEWi ASA,1,0,1,§9,BEWi ASA (under 1 pst.)
+belships asa,Belships ASA,1,0,1,§9,23.12.2024   Salg        Belships                       ASA                          2500        50086
+frontline asa,Frontline ASA,1,0,1,§9,29.08.2024   Kjøp        Frontline                      ASA                            184       45000
+hoegh autoliners asa,Hoegh Autoliners ASA,1,0,1,§9,13.03.2024   Kjøp        Hoegh Autoliners               ASA                            800       77040
+novo nordisk b as,Novo Nordisk B AS,1,0,1,§9,20.12.2024   Kjøp        Novo Nordisk B                 AS                              85       80000
+nordic semiconductors asa,Nordic Semiconductors ASA,1,0,1,§9,Nordic Semiconductors ASA (under 1 pst.)
+f3 utbygging as,F3 Utbygging AS,1,0,1,§9,F3 Utbygging AS (18 pst.)
+nb utleie as,NB-Utleie AS,1,0,1,§9,NB-Utleie AS (4 pst.)
+nye innherresveien 103 as,Nye Innherresveien 103 AS,1,0,1,§9,"Nye Innherresveien 103 AS (18 pst.) Bytter snarlig navn til """"""""""""""""""""""""""""""""Via Rosendal AS"""""""""""""""""""""""""
+næringsbygg as,Næringsbygg AS,1,0,1,§9,"Næringsbygg AS (3,922 pst.)"
+næringsbygg betong as,Næringsbygg Betong AS,1,0,1,§9,"Næringsbygg Betong AS (2,02 pst.)"
+saxe viks vei 2 as,Saxe Viks Vei 2 AS,1,0,1,§9,Saxe Viks Vei 2 AS (18 pst.)
+goodtech asa,Goodtech ASA,1,0,1,§9,Goodtech ASA (under 1 pst.)
+kahoot asa,Kahoot! ASA,1,0,1,§9,Kahoot! ASA (under 1 pst.)
+sparebank 1 nord norge asa,Sparebank 1 Nord-Norge ASA,1,0,1,§9,Sparebank 1 Nord-Norge ASA (under 1 pst.)
+sparebanken øst asa,Sparebanken Øst ASA,1,0,1,§9,Sparebanken Øst ASA (under 1 pst.)
+cadeler a s,Cadeler A/S,1,0,1,§9,Cadeler A/S (under 1 pst.)
+carnival corporation ltd,Carnival Corporation Ltd.,1,0,1,§9,Carnival Corporation Ltd. (under 1 pst.)
+diamond offshore drilling inc,"Diamond Offshore Drilling, Inc.",1,0,1,§9,"Diamond Offshore Drilling, Inc. (under 1 pst.)"
+golden ocean group ltd,Golden Ocean Group Ltd.,1,0,1,§9,Golden Ocean Group Ltd. (under 1 pst.)
 senteret mot incest og seksuelle overgrep skien,"Senteret mot Incest og Seksuelle overgrep, Skien",1,1,1,§2,"Styremedlem i Senteret mot Incest og Seksuelle overgrep, Skien (godtgjørelse)"
 vestfold telemark og agder kontrollutvalgssekretariat iks,Vestfold Telemark og Agder Kontrollutvalgssekretariat IKS,1,1,1,§2,Styremedlem i Vestfold Telemark og Agder Kontrollutvalgssekretariat IKS (godtgjørelse).
 blikra consulting,Blikra Consulting,1,1,1,§3,Enkeltpersonforetaket Blikra Consulting - orgnr. 923661840. Etablert i 2019. Ingen aktivitet i selskapet. Avvikles i løpet av 2023
 politidistrikt sør øst,Politidistrikt Sør-Øst,1,1,1,§5,Opprettholder avtale om pensjonsrettigheter i Statens Pensjonskasse fra tidligere arbeidsgiver Politidistrikt Sør-Øst
+brannvesenet sør rogaland,Brannvesenet Sør- Rogaland,1,0,1,§2,"Styremedlem i Brannvesenet Sør- Rogaland, lønnet."
+watoto,Watoto,1,0,1,§2,"Styremedlem i Watoto, ulønnet."
 kopinor,Kopinor,1,0,1,§3,Kopinor 2024 det er etter folk hørt lydboken min med samme tittel.
 monster entertainment as,Monster Entertainment AS,1,0,1,§3,Monster Entertainment AS 2020 TV-opptak
 seefood as,SEEFOOD AS,1,0,1,§3,SEEFOOD AS TV-opptak 2020
 tv norge,TV Norge,1,0,1,§3,"Deltagelse i tv-programmet """"""""""""""""""""""""""""""""4-stjerners middag"""""""""""""""""""""""""""""""" på TV Norge, mars 2021. Honorar er gitt bort."
-tv2,TV2,1,0,1,§3,"Deltagelse i tv-programmet """"""""""""""""""""""""""""""""Huskestue"""""""""""""""""""""""""""""""" på TV2, august 2020. Honorar er gitt bort."
+samlaget,Samlaget,1,0,1,§3,"Inntekt fra bokutgivelse """"""""""""""""""""""""""""""""Snakk sant om livet"""""""""""""""""""""""""""""""", Samlaget juni 2021"
 stavanger universitetssykehus,Stavanger Universitetssykehus,1,0,1,§5,Ulønnet permisjon fra Stavanger Universitetssykehus.
 forus næringspark,Forus Næringspark,1,1,1,§2,Varamedlem Forus Næringspark ( godtgjørelse ved innkalling og møtedeltakelse)
 fryd forvaltning 8,Fryd Forvaltning 8,1,1,1,§2,Styrets leder Fryd Forvaltning 8 (ingen godtgjørelse )
@@ -634,11 +855,9 @@ unge høyre,Unge Høyre,1,1,1,§2,Medlem av Unge Høyres desisjonskomite. Ikke l
 kusandens venner,Kusandens venner,1,0,1,§2,"Styremedlem Kusandens venner, ikke lønnet"
 øksnes ap,Øksnes AP,1,0,1,§2,"Styremedlem Øksnes AP, ikke lønnet"
 karianne b bråthen,Karianne B Bråthen,1,0,1,§3,"Har et enkeltpersonforetak, Karianne B Bråthen, men denne er passiv nå. Ikke lønn."
-finnmark,Finnmark,1,0,1,§2,og Fylkestinget Finnmark
 kautokeino,Kautokeino,1,0,1,§2,Vararepresentant til kommunestyret i Kautokeino
 flyplassalliansen,Flyplassalliansen,1,1,1,§2,"Styremeldem i Flyplassalliansen (utgående, mottar ikke godtgjørelse)."
 hitterdal og djupsjølia grunneierlag,Hitterdal og Djupsjølia grunneierlag,1,1,1,§2,Styremedlem Hitterdal og Djupsjølia grunneierlag (mottar ikke godtgjørelse)
-ks trøndelag,KS Trøndelag,1,1,1,§2,Fylkesstyremedlem KS Trøndelag (utgående. Møtegodtgjørelse).
 kommunenes interesseforening for lokalsykehus,Kommunenes Interesseforening For Lokalsykehus,1,1,1,§2,"Varamedlem Kil, Kommunenes Interesseforening For Lokalsykehus (utgående, aldri møtt, mottar ikke godtgjørelse)"
 norges verdensarvs politiske råd,Norges Verdensarvs politiske råd,1,1,1,§2,Leder av Norges Verdensarvs politiske råd (utgående. Mottar ikke godtgjørelse).
 peder hiorts stiftelse,Peder Hiorts Stiftelse,1,1,1,§2,Styreleder i Peder Hiorts Stiftelse (utgående. Vervet følger ordfører-vervet. Mottar ikke godtgjørelse).
@@ -659,7 +878,7 @@ nordhordlandsparken as,Nordhordlandsparken AS,1,0,1,§2,Styremedlem i Nordhordla
 tromsø matsentral,Tromsø Matsentral,1,1,1,§2,Nestleder i Tromsø Matsentral - (ingen godtgjørelse)
 tromsø parkering as,Tromsø Parkering AS,1,1,1,§2,Varamedlem Tromsø Parkering AS - (ingen godtgjørelse) har bedt om å fratre.
 stiftelsen guts,Stiftelsen Guts,1,0,1,§2,Styremedlem i Stiftelsen Guts (ulønnet)
-viken idrettskrets,Viken idrettskrets,1,0,1,§2,Medlem i anleggsutvalget i Viken idrettskrets (ulønnet)
+stortingets rettferdsverderlagsutvalg,Stortingets rettferdsverderlagsutvalg,1,0,1,§2,Medlem Stortingets rettferdsverderlagsutvalg (godtgjøring)
 sunnfjord miljøverk,Sunnfjord Miljøverk,1,1,1,§2,"Nestleiar i styret i Sunnfjord Miljøverk, får godtgjersle, planlagt å gå ut av vervet fra våren 2026"
 helse møre og romsdal,Helse Møre og Romsdal,1,1,1,§4,"Har 0-kontrakt med Helse Møre og Romsdal som generellkirurg og urolog. Planlegger å jobbe ca 1 dag per måned, når det lar seg gjøre."
 leger uten grenser,Leger Uten Grenser,1,1,1,§6,Er i dialog med Leger Uten Grenser om nye oppdrag som kirurg
@@ -675,8 +894,6 @@ drivenes og honnemyr maskin da,Drivenes og Honnemyr Maskin DA,1,0,1,§3,Medeier 
 giv iks,GIV IKS,1,0,1,§2,Styremedlem i (representant) i GIV IKS (ulønnet).
 norsk kulturskoleråd,Norsk kulturskoleråd,1,0,1,§2,Styremedlem i Norsk kulturskoleråd (lønnet).
 statistisk sentralbyrå,Statistisk sentralbyrå,1,0,1,§4,"Spesialrådgiver, Statistisk sentralbyrå"
-haugesund kommune,Haugesund kommune,1,0,1,§2,"Bystyremedlem Haugesund kommune (2023-2027), godtgjørelse
-(Fritak så lenge jeg møter fast på Stortinget)"
 rogaland revisjon,Rogaland Revisjon,1,0,1,§2,"Rogaland Revisjon, varamedlem til styret, ingen fast godtgjørelse"
 interkommunalt hjorteviltutvalg,interkommunalt Hjorteviltutvalg,1,0,1,§2,"Leder av interkommunalt Hjorteviltutvalg (2019-2023), Godtgjørelse"
 statkraft as,Statkraft AS,1,1,1,§5,Har permisjon uten lønn fra fast jobb 100% stilling hos Statkraft AS.
@@ -699,54 +916,67 @@ hårek elvenes bedriftsrådgivning,Hårek Elvenes Bedriftsrådgivning,1,1,1,§3,
 holtan partners as,Holtan +Partners AS,1,1,1,§6,Ansatt i Holtan +Partners AS fra 01.01.2026
 aker bp as,Aker BP AS,1,0,1,§9,"Aksjer Aker BP AS
 Eierandel 0,000321%"
-klavenes combination carriers,Klavenes Combination Carriers,1,0,1,§9,"24.05.2024    Kjøp       Klavenes Combination           ASA                0,0001   6100      632082
-Carriers"
 frontline as,Frontline AS,1,0,1,§9,"03.05.2024    Salg       Frontline                      AS                  1E-05   2300     621135,2"
 klavenes combination carriers asa,Klavenes Combination Carriers ASA,1,0,1,§9,"24.05.2024    Kjøp       Klavenes Combination           ASA                0,0001   6100      632082
 Carriers"
 stjørdal,Stjørdal,1,0,1,§2,Kommunestyremedlem Stjørdal kommunestyre.
 accept servicepartner as,Accept Servicepartner AS,1,0,1,§5,"Skal i tillegg gjøres opp et lån fra Accept Servicepartner AS til meg på 50 000,-"
-aker solutions asa,Aker Solutions ASA,1,0,1,§9,"Aker Solutions ASA, 180 stk."
 grieg seafood asa,Grieg Seafood ASA,1,0,1,§9,"Grieg Seafood ASA, 100 stk."
 norwegian air shuttle tr,Norwegian Air Shuttle TR,1,0,1,§9,"Norwegian Air Shuttle TR, 162 stk"
 norwegian energy company asa,Norwegian Energy Company ASA,1,0,1,§9,"Norwegian Energy Company ASA, 6 stk."
+likestillingssenteret på hamar,Likestillingssenteret på Hamar,1,0,1,§2,"Rådsmedlem, Likestillingssenteret på Hamar. Ulønnet."
+trysil kommune,Trysil kommune,1,0,1,§2,Permisjon fra vervet som kommunestyrerepresentant og tilhørende verv i Trysil kommune i den tid jeg fungerer som stortingsrepresentant. Mottar ikke godtgjørelse i denne perioden.
+østby idrettslag,Østby Idrettslag,1,0,1,§2,"Nestleder, Østby Idrettslag. Ulønnet."
+østby løradal arbeiderlag,Østby/Løradal Arbeiderlag,1,0,1,§2,"Sekretær, Østby/Løradal Arbeiderlag. Ulønnet."
+abakus as,Abakus AS,1,0,1,§5,Har permisjon fra stilling som jurist/innkjøpsrådgiver i Abakus AS i den tid jeg fungerer som stortingsrepresentant. Mottar ingen økonomiske ytelser i denne perioden.
 egersund frp,Egersund FrP,1,0,1,§2,Gruppeleder Egersund FrP - årlig godtgjørelse.
 eigersund næring og havn,Eigersund Næring og Havn,1,0,1,§2,Styremedlem Eigersund Næring og Havn - møtegodtgjørelse.
 jernhagen barnehage,Jernhagen Barnehage,1,0,1,§4,"Pedagogisk leder Jernhagen Barnehage, 100 pst. stilling, Eigersund kommune."
-geopark sunnhordland as,Geopark Sunnhordland AS,1,1,1,§2,"Styremedlem Geopark Sunnhordland AS, ikkje honorar"
 løvebakken mållag,Løvebakken Mållag,1,1,1,§2,Styremedlem Løvebakken Mållag (ikke honorar)
 kulturskulerådet,kulturskulerådet,1,1,1,§2,"Leiar i nasjonal valkomite kulturskulerådet, mottek møtegodtgjerdsle og evt dekka reise"
+nasjonal valkomite kulturskulerådet,nasjonal valkomite kulturskulerådet,1,0,1,§2,"Leiar i nasjonal valkomite kulturskulerådet, mottek møtegodtgjerdsle og evt dekka reise"
+sentech as,Sentech AS,1,0,1,§2,"Varamedlem Sentech AS, ikkje honorar."
 dyrskar as,Dyrskar AS,1,1,1,§9,Dyrskar AS - 25% eigar
 rimsvarde as,Rimsvarde AS,1,1,1,§9,"Rimsvarde AS 30,25% eigar"
 skrog eigedom as,Skrog Eigedom AS,1,1,1,§9,Skrog Eigedom AS 11% eigar
 totland utvikling as,Totland Utvikling AS,1,1,1,§9,"Totland Utvikling AS 24,81% eigar"
 tysnes sparebank,Tysnes Sparebank,1,1,1,§9,Tysnes Sparebank 3738 aksjer (Slås sammen med Haugesund Sparebank ila 2024)
+rimsvarde,Rimsvarde,1,0,1,§9,"- Rimsvarde 30,25% eigar"
+skrog eiendom as,Skrog Eiendom as,1,0,1,§9,- 12% i Skrog Eiendom as
+skrog eigedom,Skrog Eigedom,1,0,1,§9,- Skrog Eigedom 11% eigar
+totland utvikling,Totland Utvikling,1,0,1,§9,"- Totland Utvikling 24,81% eigar"
+euler ceramic systems as,Euler Ceramic Systems as,1,0,1,§9,"-Euler Ceramic Systems as, 16,9% eigar"
+sentech holding,Sentech Holding,1,0,1,§9,"- Sentech Holding - 57,26% eigar"
 volden innovasjon,Volden Innovasjon,1,0,1,§9,Volden Innovasjon sovende enkeltmannsforetak 100%
 trøndelag idrettskrets,Trøndelag idrettskrets,1,1,1,§2,Varamedlem til styret i Trøndelag idrettskrets (møtegodtgjørelse).
 betanien skien,Betanien Skien,1,1,1,§2,Styremedlem Betanien Skien
-porsgrunn kommune,Porsgrunn kommune,1,1,1,§2,Bystyremedlem i Porsgrunn kommune
+mekonomen rabbenkroken,Mekonomen Rabbenkroken,1,0,1,§2,Varamedlem til Mekonomen Rabbenkroken (ulønnet)
+vestfold telemark fylkesting,Vestfold Telemark fylkesting,1,0,1,§2,Fylkestingsmedlem i Vestfold Telemark fylkesting
 bdo norge,BDO Norge,1,1,1,§5,Permisjon fra stilling i BDO Norge
 borr,Borr,1,1,1,§9,- Borr
 cadeler,Cadeler,1,1,1,§9,- Cadeler
 dno,DNO,1,1,1,§9,- DNO
 desert controll,Desert Controll,1,1,1,§9,- Desert Controll
 diverse fond,Diverse fond,1,1,1,§9,Diverse fond
-hydrogenpro,HydrogenPro,1,1,1,§9,- HydrogenPro
 mpc,MPC,1,1,1,§9,- MPC
 odfjell,Odfjell,1,1,1,§9,- Odfjell
 odfjell tech,Odfjell Tech,1,1,1,§9,- Odfjell Tech
 shelf,Shelf,1,1,1,§9,- Shelf
 siem offshore,Siem Offshore,1,1,1,§9,- Siem Offshore
 standard supply,Standard Supply,1,1,1,§9,- Standard Supply
+aow,AOW,1,0,1,§9,- AOW
+aker horizons odfjell,Aker Horizons- Odfjell,1,0,1,§9,- Aker Horizons- Odfjell
+koa,KOA,1,0,1,§9,- KOA
+telemark bryggeri,Telemark Bryggeri,1,0,1,§9,- Telemark Bryggeri
 dovre kommune,Dovre kommune,1,1,1,§2,Kommunestyremedlem Dovre kommune (møtegodtgjørelse)
 nasjonalparkstyre for dovrefjell sunndalsfjella nasjonalparkstyre,Nasjonalparkstyre for Dovrefjell/Sunndalsfjella nasjonalparkstyre,1,1,1,§2,Styreleder Nasjonalparkstyre for Dovrefjell/Sunndalsfjella nasjonalparkstyre (møtegodtgjørelse)
 norsks villreinsenter,norsks villreinsenter,1,1,1,§2,Styremedlem norsks villreinsenter (møtegodtgjørelse)
 prosjekt villreinfangsten som verdensarv,"prosjekt """"""""villreinfangsten som verdensarv""""""""",1,1,1,§2,"Styremedlem i prosjekt """"""""villreinfangsten som verdensarv"""""""" (møtegodtgjørelse)"
+villreinfangsten som verdensarv,villreinfangsten som verdensarv,1,0,1,§2,"Styremedlem i prosjekt """"""""""""""""""""""""""""""""villreinfangsten som verdensarv"""""""""""""""""""""""""""""""" (møtegodtgjørelse)"
 møreforskning as,Møreforskning AS,1,1,1,§2,Styremedlem Møreforskning AS
 sørsida eiendom 2 as,Sørsida Eiendom 2 AS,1,1,1,§2,Styreleder Sørsida Eiendom 2 AS
 interkommunale selskap iks og as,"interkommunale selskap, IKS og AS",1,1,1,§2,"Vara for Fylkesordfører i interkommunale selskap, IKS og AS"
 arkeologisk museum ved universitetet i stavanger,Arkeologisk museum ved Universitetet i Stavanger,1,1,1,§2,Vara til styret for Arkeologisk museum ved Universitetet i Stavanger. Mottek ikkje godtgjering.
-time kommune,Time kommune,1,1,1,§2,Første vara til kommunestyret i Time kommune. Mottek ikkje godtgjering.
 sandnes vidaregåande skule rogaland fylkeskommune,"Sandnes vidaregåande skule, Rogaland fylkeskommune",1,1,1,§5,"Ulønna permisjon frå stillinga som lærar ved Sandnes vidaregåande skule, Rogaland fylkeskommune."
 dag og tid as,Dag og Tid AS,1,1,1,§9,1 aksje i Dag og Tid AS.
 nordfjord havn,Nordfjord Havn,1,0,1,§2,Nestleder styret Nordfjord Havn (lønnet)
@@ -769,8 +999,14 @@ palestina komiteen i finnmark,Palestina komiteen i Finnmark,1,1,1,§2,Ulønnet s
 fritt ukraina,Fritt Ukraina,1,0,1,§2,Styreleder i (og grunnlegger av) den frivillige organisasjonen Fritt Ukraina (ikke honorert).
 cappellen damm,Cappellen Damm,1,1,1,§3,"Avtale med Cappellen Damm om utgivelse av boken """"""""""""""""""""""""""""""""Om krigen kommer"""""""""""""""""""""""""""""""" med medforfatter Birger Emmanuelsen, inngått 2026. Royalty av salg: 13%"
 universitetsforlaget,Universitetsforlaget,1,1,1,§3,Kontrakt med Universitetsforlaget inngått 22.4.15 om å skrive lærebok i kontraktsrett. Royalty av salg: 13 pst.
-di norge ii aksjefond,DI Norge II (aksjefond),1,1,1,§9,"DI Norge II (aksjefond) 21,5584 andeler."
+univ forlaget,Univ.forlaget,1,0,1,§4,Kontrakt med Univ.forlaget inngått 22.4.15 om å skrive lærebok i kontraktsrett. Royalty av salg: 13 pst.
+dnb global emerging markets a,DNB Global Emerging Markets A,1,0,1,§9,DNB Global Emerging Markets A
+dnb norden a,DNB Norden A,1,0,1,§9,DNB Norden A
+dnb norge indeks,DNB Norge Indeks,1,0,1,§9,DNB Norge Indeks
+dnb teknologi,DNB Teknologi,1,0,1,§9,DNB Teknologi
+dnb usa indeks a,DNB USA Indeks A,1,0,1,§9,DNB USA Indeks A
 øst 180 sentralen iks,Øst 180 sentralen IKS,1,0,1,§2,Styremedlem i Øst 180 sentralen IKS juni 2025-2027- 45 000 kr pr år
+4h norge,4H Norge,1,0,1,§2,Ordfører i 4H Norge - ingen godtgjøring
 sb 1 østfold ak,SB 1 ØSTFOLD AK,1,0,1,§9,Grunnsfondsbevis SB 1 ØSTFOLD AK markedsverdi 93 000
 sv,SV,1,0,1,§3,Selvstendig næringsdrivende - oppdrag på vegne av SV ifm valgkampen 2013 fra april til september.
 teknologirådet,Teknologirådet,1,0,1,§5,Avtale Med Teknologirådet om ulønnet permisjon ut perioden fra 1. oktober 2013.
@@ -781,18 +1017,15 @@ gimsan gård,Gimsan Gård,1,0,1,§3,Jeg eier og driver gårdsbruket Gimsan Gård
 nho trøndelag,NHO Trøndelag,1,0,1,§4,Jeg er regiondirektør i NHO Trøndelag - men har 100% permisjon ifm varaoppdraget fra Stortinget.
 aøf driftsorganisasjonen for folkets hus i trondheim,"AØF, driftsorganisasjonen for Folkets Hus i Trondheim",1,1,1,§2,"Styreleder i AØF, driftsorganisasjonen for Folkets Hus i Trondheim. Honoreres etterskuddsvis i henhold til årsmøtevedtak."
 kagge forlag as,Kagge Forlag AS,1,1,1,§3,"Noe inntekt fra bokutgivelse: """"""""""""""""""""""""""""""""Verdt å sloss for"""""""""""""""""""""""""""""""" 2023, Kagge Forlag AS."
+norske landbrukstenester sunnfjord,Norske Landbrukstenester Sunnfjord,1,0,1,§4,Norske Landbrukstenester Sunnfjord - oppdrag som avløser/omstilling av gårsdrifta ifm min fars dødsfall. Inntekt i 2018 (timebasis): 40.355 (i tillegg utbetalt feriepenger i 2019 - ingen forventede inntekter i 2019 utover dette).
 industriholding norge as,Industriholding Norge AS,1,0,1,§9,"2. Industriholding Norge AS, 6097 aksjer (selskapet er konkurs)"
 stiftelsen justismuseet nasjonalt museum for politi rettsvesen og kriminalomsorg,"Stiftelsen Justismuseet - Nasjonalt museum for politi, rettsvesen og kriminalomsorg",1,1,1,§2,"Styremedlem i Stiftelsen Justismuseet - Nasjonalt museum for politi, rettsvesen og kriminalomsorg.
 (Lønnet verv)."
-steinkjer,Steinkjer,1,0,1,§2,Kommunestyremedlem i Steinkjer. Møtegodtgjøring.
-allskog,Allskog,1,1,1,§9,"Medlem/Andelseier i Felleskjøpet, Allskog, og Steinkjer kornsilo i forbindelse med gårdsdrifta (ulønnet)."
-felleskjøpet,Felleskjøpet,1,1,1,§9,"Medlem/Andelseier i Felleskjøpet, Allskog, og Steinkjer kornsilo i forbindelse med gårdsdrifta (ulønnet)."
-steinkjer kornsilo,Steinkjer kornsilo,1,1,1,§9,"Medlem/Andelseier i Felleskjøpet, Allskog, og Steinkjer kornsilo i forbindelse med gårdsdrifta (ulønnet)."
 hjartland as,Hjartland AS,1,1,1,§4,Daglig leder Hjartland AS (Ikke aktivt)
 holtålen kommune,Holtålen kommune,1,0,1,§2,Kommunestyremedlem i Holtålen kommune (ingen godtgjørelse)
 coop oppdal,Coop Oppdal,1,0,1,§5,Permisjon uten lønn fra Coop Oppdal
 haltdalen sparebank,Haltdalen Sparebank,1,0,1,§9,"Aksjer i Haltdalen Sparebank, Holtålen kommune (eierandel mindre enn 1%)"
-sunnfjord utvikling as,Sunnfjord Utvikling AS,1,0,1,§2,Nestleder Sunnfjord Utvikling AS. Vervet er lønna.
+sunnfjord kommune,Sunnfjord kommune,1,0,1,§2,Eg hadde også nokre andre verv i eigenskap av ordførar i Sunnfjord kommune.
 klagenemndssekretariatet,Klagenemndssekretariatet,1,1,1,§5,Avtale om ulønnet permisjon med Klagenemndssekretariatet så lenge jeg er innkalt som stortingsrepresentant.
 filminvest as,Filminvest AS,1,0,1,§2,"Trøndelag Teater AS, Midt-Norsk Filmsenter AS, Filminvest AS, Kunsthall Trondheim AS, MiST AS, Museet-Midt IKS, KonSek IKS."
 konsek iks,KonSek IKS,1,0,1,§2,"Trøndelag Teater AS, Midt-Norsk Filmsenter AS, Filminvest AS, Kunsthall Trondheim AS, MiST AS, Museet-Midt IKS, KonSek IKS."
@@ -805,6 +1038,8 @@ trøndelag teater as,Trøndelag Teater AS,1,0,1,§2,"Trøndelag Teater AS, Midt-
 grønningen lyd,Grønningen Lyd,1,0,1,§3,Grønningen Lyd (enkeltmannsforetak)
 grønnlia samdrift da,Grønnlia Samdrift DA,1,0,1,§3,Gårdbruker og deltager i Grønnlia Samdrift DA.
 høyres fylkestingsgruppe,Høyres Fylkestingsgruppe,1,0,1,§4,60% Høyres Fylkestingsgruppe
+fosen næringshage,Fosen Næringshage,1,0,1,§2,"Styremedlem Fosen Næringshage, honorar"
+fosenvegene as,Fosenvegene AS,1,0,1,§2,"Styreleder Fosenvegene AS, honorar"
 hølonda bygdeungdomslag,Hølonda Bygdeungdomslag,1,0,1,§2,"Varamedlem til styret i Hølonda Bygdeungdomslag, ulønnet"
 melhus kommune,Melhus Kommune,1,0,1,§2,Har permisjon fra vervet som kommunestyrerepresentant i Melhus Kommune
 alternative development organisation,Alternative Development Organisation,1,1,1,§2,Styreleder i Alternative Development Organisation (ikke-lønnet verv).
@@ -843,12 +1078,20 @@ oslo seilforening,Oslo Seilforening,1,0,1,§2,Vara styremedlem Oslo Seilforening
 haabeth consulting epf,Haabeth Consulting (EPF),1,0,1,§3,Haabeth Consulting (EPF)
 climatepoint as,Climatepoint AS,1,0,1,§9,Climatepoint AS (Eierandel: 1 %)
 otovo as,OTOVO AS,1,0,1,§9,OTOVO AS (Eierandel: under 1%)
-hedmark senterparti,Hedmark Senterparti,1,0,1,§2,"Styremedlem (regionkontakt) i Hedmark Senterparti
-Årlig godtgjøring på 2500,-"
-kongsvinger,Kongsvinger,1,0,1,§2,Medlem av kommunestyre i Kongsvinger.
+arko,ARKO,1,0,1,§2,o Styreleder ARKO
+glåmdal brannvesen iks,Glåmdal brannvesen IKS,1,0,1,§2,- Representantskapsmedlem i Glåmdal brannvesen IKS
+gunnar a kjerrets legat,Gunnar A Kjerrets legat,1,0,1,§2,o Styreleder av Gunnar A Kjerrets legat
+jernbaneforum kongsvingerbanen,Jernbaneforum Kongsvingerbanen,1,0,1,§2,o Representant i Jernbaneforum Kongsvingerbanen
+kongsvingerregionen interkommunale politiske råd,Kongsvingerregionen interkommunale politiske råd,1,0,1,§2,o Representant i Kongsvingerregionen interkommunale politiske råd sitt styre og representantskap
+norsk skogfinsk museum,Norsk skogfinsk museum,1,0,1,§2,o Medlem styringsgruppe for nytt museumsbygg Norsk skogfinsk museum
+osloregionen interkommunalt politisk råd,Osloregionen interkommunalt politisk råd,1,0,1,§2,o Representantskapsmedlem Osloregionen interkommunalt politisk råd
+visit kongsvingerregionen,Visit Kongsvingerregionen,1,0,1,§2,o Observatør i styret i Visit Kongsvingerregionen
+interkommunal kommunedelplan strekningen e16 kongsvinger e6,interkommunal kommunedelplan strekningen E16 Kongsvinger – E6,1,0,1,§2,o Representant i styret for interkommunal kommunedelplan strekningen E16 Kongsvinger – E6
 hedmark alkemiske destilleri as,Hedmark Alkemiske Destilleri AS,1,1,1,§9,Ca 7 % eiendeler i Hedmark Alkemiske Destilleri AS
 berge sag gruppen as,Berge Sag Gruppen AS,1,0,1,§2,Styremedlem Berge Sag Gruppen AS (godtgjørelse)
 auto store,Auto store,1,0,1,§9,Auto store 4000 aksjer
+edda wind,Edda Wind,1,0,1,§9,2000 aksjer Edda Wind
+sparebank 1 sr bank,Sparebank 1 Sr bank,1,0,1,§9,100 aksjer Sparebank 1 Sr bank
 stjørdal venstre,Stjørdal Venstre,1,0,1,§2,-Styremedlem i Stjørdal Venstre (mottar ingen godtgjørelse)
 sameiet vikans minde,sameiet Vikans Minde,1,0,1,§2,-Styreleder i sameiet Vikans Minde (mottar ingen godtgjørelse/lønn).
 aasen sparebank,Aasen Sparebank,1,0,1,§9,Eier 826 egenkapitalbevis i Aasen Sparebank som er en del Lokalbank alliansen på verdipapirkonto i Norne Securities.
@@ -862,16 +1105,20 @@ verdensarvrådet bryggen,Verdensarvrådet Bryggen,1,1,1,§2,leder i Verdensarvr�
 sjalg hamnes,Sjalg Hamnes,1,0,1,§3,"Sjalg Hamnes, enkeltpersonforetak. Allmenn legetjeneste, legevaktsarbeid."
 widerøe grand handling as,Widerøe Grand Handling AS,1,0,1,§4,"Flyarbeider Widerøe Grand Handling AS, Harstad/Narvik Lufthavn (permisjon fra mai 2021 t.o.m. 28.02.2022)."
 sparebank 68 grader nord,Sparebank 68 Grader NORD,1,0,1,§9,"Sparebank 68 Grader NORD (eierandel: 0,011%)."
+trondheim arbeidersamfunn,Trondheim Arbeidersamfunn,1,0,1,§2,Leder i Trondheim Arbeidersamfunn
+trøndelag arbeiderparti,Trøndelag Arbeiderparti,1,0,1,§2,Nestleder i Trøndelag Arbeiderparti
 tcb marine as,Tcb Marine AS,1,0,1,§2,"997 928 784 Tcb Marine AS, varamedlem."
+norsk industriarbeider museum,Norsk industriarbeider museum,1,0,1,§2,"Norsk industriarbeider museum, styrehonorar."
+ungt entrepenørskap,Ungt Entrepenørskap,1,0,1,§2,"Ungt Entrepenørskap, ulønnet."
 nav vestfold og telemark,NAV Vestfold og Telemark,1,0,1,§4,Avdelingsdirektør NAV Vestfold og Telemark
 fjæreheia amfi as,Fjæreheia Amfi AS,1,0,1,§2,"Styremedlem i Fjæreheia Amfi AS, innvalgt i mai 2023. Styrehonorar er kr. 24.000,- pr. år."
 icombo,ICOMBO,1,0,1,§2,"Styremedlem i ICOMBO, ulønnet, fra og med mai 2025"
 røyken sogn,Røyken sogn,1,0,1,§2,"Ulønnet verv i Meningshetsrådet, i Røyken sogn"
 spedbarnsboken,Spedbarnsboken,1,0,1,§2,"Ulønnet verv, i fagpanelet i Spedbarnsboken, med ansvar for kapittelet om flerlinger, Sandvik forlag gir ut boken"
 interesseorganisasjonen for tvillingforeldre,interesseorganisasjonen for tvillingforeldre,1,0,1,§2,"Ulønnet verv, som frivillig, i interesseorganisasjonen for tvillingforeldre"
+sydskolen skole,Sydskolen skole,1,0,1,§2,Ulønnet verv i SU/SMU på Sydskolen skole.
+tankesmia,Tankesmia,1,0,1,§2,Ulønnet verv i styret i Tankesmia.
 tvillingforeldreforeningen,Tvillingforeldreforeningen,1,0,1,§6,Jeg har fått innvilget ulønnet permisjon fra min stilling som daglig leder i Tvillingforeldreforeningen den tid jeg møter som fast vara på Stortinget.
-forsvarets personellservice,Forsvarets personellservice,1,0,1,§2,Styremedlem Forsvarets personellservice (honorert)
-ntl,NTL,1,0,1,§2,Medlem NTLs landsstyre (ulønnet)
 holtanveiens borettslag ii horten,"Holtanveiens Borettslag II, Horten",1,1,1,§2,"Varamedlem i Holtanveiens Borettslag II, Horten. (Ingen godtgjerdsle)."
 kurs akademiet ans,Kurs Akademiet Ans,1,1,1,§3,"Enkeltpersonforetak Kurs Akademiet Ans, Org.nr.: 982058066 (Sovende, ingen aktivitet)."
 konsulent kristoffer robin haug,Konsulent Kristoffer Robin Haug,1,0,1,§3,Enkeltpersonforetak: Konsulent Kristoffer Robin Haug
@@ -883,6 +1130,8 @@ follo brannvesen iks,Follo Brannvesen IKS,1,0,1,§4,Ansatt som Rådgiver/arkivar
 iec publishing as,IEC Publishing AS,1,0,1,§9,Eier aksjer i IEC Publishing AS. Kjøpsverdi 5000 kroner.
 norlandia health care group as,Norlandia Health & Care Group AS,1,0,1,§2,Styremedlem i Norlandia Health & Care Group AS (godtgjørelse).
 reitan retail,Reitan Retail,1,0,1,§2,Styremedlem i Reitan Retail (godtgjørelse).
+norsk krisesenterforbund,Norsk Krisesenterforbund,1,0,1,§2,Styremedlem i Norsk Krisesenterforbund (møtegodtgjørelse)
+wada,WADA,1,0,1,§2,Visepresident i WADA (ulønnet)
 bellatrix norway as,Bellatrix Norway AS,1,0,1,§3,"Bellatrix Norway AS, frittstående konsulentoppdrag."
 alfred berg humanfond,Alfred Berg Humanfond,1,0,1,§9,"Alfred Berg Humanfond 25,5206 andeler"
 dnb global,DnB Global,1,0,1,§9,"DnB Global – 0,9800 andel"
@@ -894,19 +1143,23 @@ odin emerging markets,Odin Emerging Markets,1,0,1,§9,Odin Emerging Markets
 traktern a s,Traktern A/S,1,1,1,§2,Styremedlem Traktern A/S- Ikke betalt
 enkeltpersonforetak,Enkeltpersonforetak,1,0,1,§3,Enkeltpersonforetak - skribent og foredragsvirksomhet.
 vestland frp,Vestland FrP,1,1,1,§2,Styremedlem i Vestland FrP (ikke lønnet).
+jostedal historielag,Jostedal historielag,1,0,1,§2,Styremedlem i Jostedal historielag (uløna)
+luster mållag,Luster mållag,1,0,1,§2,"Leiar i Luster mållag (ingen aktivitet, uløna)"
+høgskulen på vestlandet campus sogndal,Høgskulen på Vestlandet (campus Sogndal),1,0,1,§6,§ 6: Permisjon frå fast stilling (100 %) som professor i historie ved Høgskulen på Vestlandet (campus Sogndal)
+l l det norske teatret,L/L Det Norske Teatret,1,0,1,§9,Ein aksje i L/L Det Norske Teatret (kjøpt 1953)
 nordkvaløya rebbenesøya landskapsverneområde,Nordkvaløya-Rebbenesøya landskapsverneområde,1,0,1,§2,Varamedlem i Nordkvaløya-Rebbenesøya landskapsverneområde
 nordnorges europakontor,Nordnorges Europakontor,1,0,1,§2,Styret i Nordnorges Europakontor
 tromsø,Tromsø,1,0,1,§2,Leder for helse- og velferdsutvalget i Tromsø - 70 % lønn
 tromsø arbeiderparti,Tromsø Arbeiderparti,1,0,1,§2,Gruppeleder i Tromsø Arbeiderparti
 statsforvalteren i troms og finnmark,Statsforvalteren i Troms og Finnmark,1,0,1,§4,Permisjon fra stilling som jurist hos Statsforvalteren i Troms og Finnmark
 1000 klubben,1000 klubben,1,1,1,§2,President i 1000 klubben fra September 2024 (ulønnet)
-fremskrittspartiets stortingsgruppe,Fremskrittspartiets stortingsgruppe,1,1,1,§2,Parlamentarisk 2. nestleder Fremskrittspartiets stortingsgruppe (lønn) fra 12.05.21-
 grenland brann og redning,Grenland Brann og redning,1,1,1,§2,Medlem i Generalforsamlingen i Grenland Brann og redning (møtegodtgjørelse)
 stiftelsen for utleieboliger i bamble,stiftelsen for utleieboliger i Bamble,1,1,1,§2,Leder av stiftelsen for utleieboliger i Bamble (Møtegodtgjørelse)
 bamble formannskap,Bamble Formannskap,1,0,1,§2,2. Varamedlem til Bamble Formannskap 2023-2027 (møtegodtgjørelse) Vedtatt å gå fra 1 varamedlem til 2 varamedlem i forbindelse med nyvalg den 08.09.25)
 bamble kommunestyre,Bamble Kommunestyre,1,0,1,§2,Medlem Bamble Kommunestyre 2023-2027 (møtegodtgjørelse)
 stortingets utvalg for rettferdsvederlag,Stortingets utvalg for rettferdsvederlag,1,0,1,§2,Varamedlem Stortingets utvalg for rettferdsvederlag (godtgjøring)
-hoksrud consulting,Hoksrud Consulting,1,1,1,§3,Hoksrud Consulting.
+fkt forum for kontroll og tilsyn,FKT (forum for Kontroll og tilsyn),1,0,1,§2,Styremedlem FKT (forum for Kontroll og tilsyn) 2020-2022 (Ikke godtgjørelse)
+telemark fk,Telemark FK,1,0,1,§2,Medlem av samferdselsutvalget i Telemark FK 2015-2019 (møtegodtgjørelse).
 tv3,TV3,1,1,1,§3,"Deltakelse """"""""""""""""""""""""""""""""I lomma på Silje"""""""""""""""""""""""""""""""", TV3 2020 (Honorar)"
 trosby superen as,Trosby superen AS,1,1,1,§4,Vært sommer hjelper på Trosby Underbar (Trosby superen AS Bamble) hjulpet til i sommer og har mottatt 13 930 kr i lønn (selvangivelsen 2025).
 trosby superen as bamble,Trosby superen AS Bamble,1,0,1,§4,Vært sommer hjelper på Trosby Underbar (Trosby superen AS Bamble) hjulpet til i sommer og har mottatt i underkant av 12 300 kr i netto lønn. Av dette er så langt 5000kr overført til Mental Helse Bamble i September 2025.
@@ -932,11 +1185,11 @@ moster 2024 as,Moster 2024 AS,1,0,1,§2,"Medlem i Hovudkomiteen for Moster 2024 
 Feiringa av jubileet vert skjer i regi av Moster 2024 AS som er eit selskap eigd av Vestland fylkeskommune og Bømlo fylkeskommune.
 Vervet i hovudkomiteeen er uløna."
 stord politistasjon sør vest politidistrikt,Stord politistasjon/Sør-vest politidistrikt,1,0,1,§5,Eg har uløna permisjon frå stilling som politistasjonssjef ved Stord politistasjon/Sør-vest politidistrikt.
-akershus ap,Akershus AP,1,1,1,§2,Styremedlem Akershus AP (ulønnet).
-hellerasten barnehage,Hellerasten barnehage,1,1,1,§2,Nestleder i samarbeidsutvalget Hellerasten barnehage (ulønnet).
 helsingforskomiteens,Helsingforskomiteens,1,1,1,§2,Medlem i rådet i Helsingforskomiteens (ulønnet)
 kloden as,Kloden AS,1,1,1,§2,Styremedlem i Kloden AS (lønnet).
 prio,PRIO,1,1,1,§2,Vara til styre i PRIO (lønnet)
+home start familiekontakten,Home-Start familiekontakten,1,0,1,§2,Styremedlem i Home-Start familiekontakten (ulønnet).
+kolden as,Kolden AS,1,0,1,§2,Styremedlem i Kolden AS (lønnet).
 norgesgruppen,NorgesGruppen,1,1,1,§5,"Jeg har permisjon fra jobben som næringspolitisk sjef i
 NorgesGruppen. I permisjonstiden har jeg følgelig ikke noe
 lønnsbetaling fra NorgesGruppen. Heller ikke noen velferdsgoder."
@@ -950,18 +1203,11 @@ det store bildet,Det Store Bildet,1,0,1,§3,"Fra våren 2022 er jeg programleder
 hvl,HVL,1,0,1,§3,"Holdt foredrag om akademisk skriving for HVL om kvelden, da jeg på kort varsel måtte møte som vararepresentant 30. mars."
 sofie høgestøl formidling,Sofie Høgestøl Formidling,1,0,1,§3,"Enkeltpersonsforetak """"""""""""""""""""""""""""""""Sofie Høgestøl Formidling"""""""""""""""""""""""""""""""" (Org. nr. 926 168 088), forskjellige typer formidlingsoppdrag."
 uib,UiB,1,0,1,§3,"Var i et lønnet oppdrag som moderator for Bærekraftskonferansen til UiB i februar 2022, men det fant sted før jeg tok sete og fikk lønn som vararepresentant 15. februar 2022."
+bærekraftskonferansen til uib,Bærekraftskonferansen til UiB,1,0,1,§3,"Var i et lønnet oppdrag som moderator for Bærekraftskonferansen til UiB i februar 2022, men det fant sted før jeg tok sete og fikk lønn som vararepresentant 15. februar 2022."
 arendalsuka,Arendalsuka,1,0,1,§4,Fra september 2022 har jeg et lønnet engasjement som medlem av Hovedprogramkomiteen til Arendalsuka.
-flyktninghjelpen,Flyktninghjelpen,1,0,1,§4,"I tillegg står jeg på en beredskapsliste over norske valgobservatører, som kan sendes på internasjonale observatøroppdrag for Norge. Denne listen administreres av Flyktninghjelpen. Så langt i 2021-2024 har jeg ikke vært en del av noen valgobservasjonsoppdrag og har således ikke mottatt lønn."
-kunnskapsdepartementet,Kunnskapsdepartementet,1,0,1,§4,Fra oktober 2021 til våren 2022 hadde jeg et lønnet engasjementet som medlem av ekspertutvalget som skal se på akademisk ytringsfrihet. Dette lønnes som vanlig utvalgsarbeid gjennom Kunnskapsdepartementet.
 universitetet i oslo,Universitetet i Oslo,1,0,1,§4,"Har fast stilling som førsteamanuensis ved Det juridisk fakultet, Universitetet i Oslo. Tar ulønnet permisjon i de periodene hvor jeg møter på Stortinget."
 grimstad kommune,Grimstad kommune,1,1,1,§4,Permisjon fra 100 % stilling som rådgiver i Grimstad kommune.
-aust agder museum og arkiv iks,Aust-Agder museum og arkiv IKS,1,0,1,§2,"Aust-Agder museum og arkiv IKS, styreleder, godtgjørelse"
-konsesjonskraft iks,Konsesjonskraft IKS,1,0,1,§2,"Konsesjonskraft IKS, styremedlem, godtgjørelse"
-ok kompetanse as,OK Kompetanse AS,1,0,1,§2,"OK Kompetanse AS, styremedlem, godtgjørelse"
-sørlandets kunstmuseum kunstsilo,"Sørlandets kunstmuseum, Kunstsilo",1,0,1,§2,"Sørlandets kunstmuseum, Kunstsilo, styremedlem, godtgjørelse"
-visit sørlandet,Visit Sørlandet,1,0,1,§2,"Visit Sørlandet, styremedlem, godtgjørelse"
 visit fredrikstad og hvaler as,Visit Fredrikstad og Hvaler AS,1,0,1,§2,Styremedlem i Visit Fredrikstad og Hvaler AS.
-viken fylkeskommune,Viken fylkeskommune,1,0,1,§4,Mottar etterlønn fra Viken fylkeskommune senest frem til midten av januar 2024.
 remarkable,reMarkable,1,1,1,§5,Ordinær permisjon fra min stilling i reMarkable. Avtalen om permisjon inneholder ingen klausuler om noen form for lønnsutbetaling eller annen økonomisk gevinst i permisjonstiden.
 remarkable employee share holding i as,Remarkable Employee Share Holding i AS,1,1,1,§9,"Navn
 Remarkable Employee Share Holding i AS
@@ -975,15 +1221,22 @@ oslo miljøpartiet de grønne,Oslo Miljøpartiet De Grønne,1,0,1,§4,"Fraksjons
 Grønnes bystyregruppe i 80% stilling."
 for finnmark,For Finnmark,1,0,1,§2,Styremedlem For Finnmark (ingen godtgjørelse).
 gjenreis kystnorge,Gjenreis Kystnorge,1,0,1,§2,Styremedlem Gjenreis Kystnorge (ingen godtgjørelse).
+hasvik kommune,Hasvik kommune,1,0,1,§2,Kommunestyrerepresentant i Hasvik kommune. Godtgjørelse.
+sørøy havfiskeklubb,Sørøy Havfiskeklubb,1,0,1,§2,Leder Sørøy Havfiskeklubb ikke lønnet
+vefik,Vefik,1,0,1,§2,Styremedlem Vefik ikke lønnet. Godtgjørelse.
 hasvik skole,Hasvik skole,1,0,1,§5,Har permisjon fra stilling som lærer ved Hasvik skole.
 løkkevikfjellet vann og avløpslag sa,Løkkevikfjellet vann- og avløpslag SA,1,1,1,§2,"Styremedlem Løkkevikfjellet vann- og avløpslag SA, org. nr. 926105000 (ingen godtgjørelse)."
 oslo idrettskrets,Oslo Idrettskrets,1,0,1,§2,Nestleder Oslo Idrettskrets (honorar)
+norsk scenekunstbruk,Norsk Scenekunstbruk,1,0,1,§2,3. Styremedlem Norsk Scenekunstbruk- nasjonal formidler av scenekunsr og et kompetansenettverk for scenekunstfeltet for barn og unge. Honoreres.
+riksscenen,Riksscenen,1,0,1,§2,"1. Styreleder i Riksscenen, den nasjonale scenen for folkemusikk og folkedans. Stiftelse stiftet av Juoigiid Searvi, FolkOrg, Noregs Ungdomslag og Samspill International Music Network. Vervet er honorert."
+voksenåsen nasjonalgaven,Voksenåsen-Nasjonalgaven,1,0,1,§2,2. Styremedlem av Voksenåsen-Nasjonalgaven utnevnt av den svenska stat. Vervet er honorert.
 askøy arbeiderparti,Askøy Arbeiderparti,1,0,1,§2,Politisk nestleder Askøy Arbeiderparti.
 raftostiftelsens venner,Raftostiftelsens venner,1,0,1,§2,Styremedlem Raftostiftelsens venner.
 ntl ung,NTL ung,1,0,1,§4,Studentsekretær NTL ung (30 % stilling)
 human etisk forbund,Human-Etisk Forbund,1,1,1,§5,Ulønnet permisjon frem til 30.09.2029 fra stilling som rådgiver i Human-Etisk Forbund.
-averøy kommune,Averøy Kommune,1,0,1,§2,"Leder kontrollutvalget i Averøy Kommune, lønnet"
-vår energi asa,Vår Energi ASA,1,0,1,§9,Vår Energi ASA
+atlanterhavstunnelen as,Atlanterhavstunnelen AS,1,0,1,§2,"Nestleder Atlanterhavstunnelen AS, Godtgjørelse"
+averøy,Averøy,1,0,1,§2,"Medlem av Kommunestyret i Averøy, Godtgjørelse"
+unika as,Unika AS,1,0,1,§2,"Styreleder Unika AS, Godtgjørelse"
 høgskolen i buskerud,Høgskolen i Buskerud,1,0,1,§5,Permisjon fra Høgskolen i Buskerud.
 høgskolen i sørøst norge,Høgskolen i Sørøst-Norge,1,0,1,§6,"Avtale om gjeninntreden i Høgskolen i Sørøst-Norge i lederstilling på nivå en eller to, ikke spesifisert dette ytteligere."
 danefjellveien 1,Danefjellveien 1,1,1,1,§9,Danefjellveien 1
@@ -997,8 +1250,10 @@ lildog as,Lildog AS,1,1,1,§9,Lildog AS: 50 000 aksjer
 stack by me as,Stack By Me AS,1,1,1,§9,Stack By Me AS: 4 500 aksjer
 torghatten aqua as,Torghatten Aqua AS,1,1,1,§9,Torghatten Aqua AS: 300 aksjer
 lilbit as,LILBIT AS,1,0,1,§9,LILBIT AS: 50 000 aksjer
-nordic semiconductor asa,Nordic Semiconductor ASA,1,0,1,§9,"28.04.2026    Kjøp        Nordic Semiconductor          ASA                           2000   386189,1"
 fontenehuset hadeland as,Fontenehuset Hadeland AS,1,0,1,§2,"Styremedlem Fontenehuset Hadeland AS, godtgjort kr 5000,-"
+stiftelsen røysumtunet,Stiftelsen Røysumtunet,1,0,1,§2,"Styremedlem, Stiftelsen Røysumtunet, godtgjort. AVSLUTTET mars 24."
+fabu barne og ungdomsteater,FABU Barne- og ungdomsteater,1,0,1,§2,Styremedlem FABU Barne- og ungdomsteater - opphørt oktober 2022
+nordvand dc sites,Nordvand DC Sites,1,0,1,§2,Styremedlem Nordvand DC Sites - opphørt juni 2022
 sos barnebyer norge,SOS-Barnebyer Norge,1,1,1,§5,Permisjon fra SOS-Barnebyer Norge
 fagforbundet kirkens bymisjon virksomhet familieforum øst,"Fagforbundet, Kirkens bymisjon, Virksomhet Familieforum Øst",1,1,1,§2,"Plasstillitsvalgt for Fagforbundet, Kirkens bymisjon, Virksomhet Familieforum Øst, ikke godtgjørelse."
 fagforbundet region øst stiftelsen kirkens bymisjon,"(Fagforbundet) Region øst, Stiftelsen Kirkens Bymisjon",1,1,1,§4,"Hovedtillitsvalgt (Fagforbundet) Region øst, Stiftelsen Kirkens Bymisjon"
@@ -1022,7 +1277,6 @@ apple,Apple,1,1,1,§9,Apple 1 aksje
 cardinal health,Cardinal Health,1,1,1,§9,Cardinal Health 20 aksjer
 cavendish hydrogen,Cavendish Hydrogen,1,1,1,§9,Cavendish Hydrogen 9 aksjer
 coinbase global a,Coinbase Global A,1,1,1,§9,Coinbase Global A 4 aksjer
-dnb bank,DNB Bank,1,1,1,§9,DNB Bank 61 aksjer
 gamestop,GameStop,1,1,1,§9,GameStop 92 aksjer
 johnson johnson,Johnson & Johnson,1,1,1,§9,Johnson & Johnson 14 aksjer
 kmc properties,KMC Properties,1,1,1,§9,KMC Properties 10 aksjer
@@ -1072,15 +1326,34 @@ vestas,Vestas,1,0,1,§9,13.01.2026    Salg         Vestas                       
 xxl asa,XXL ASA,1,0,1,§9,4 aksjer i XXL ASA
 ørsted as,Ørsted AS,1,0,1,§9,80 aksjer i Ørsted AS
 atrium ljungberg,Atrium Ljungberg,1,0,1,§9,20.11.2024    Kjøp         Atrium Ljungberg              AS                           0    200       40334
-dof,DOF,1,0,1,§9,03.10.2024    Kjøp         DOF                           ASA                          0    250       21904
 diös fastigheter,Diös Fastigheter,1,0,1,§9,23.04.2025    Kjøp         Diös Fastigheter              Annet                        0    300       20100
 fabege,Fabege,1,0,1,§9,23.04.2025    Kjøp         Fabege                        Annet                        0    250       21000
 hemnet group ab,Hemnet Group AB,1,0,1,§9,17.06.2025    Kjøp         Hemnet Group AB               Annet                        0     75       20763
 novo nordisk,Novo Nordisk,1,0,1,§9,04.08.2025    Kjøp         Novo Nordisk                  ASA                          0     40       20284
 public property invest,Public Property Invest,1,0,1,§9,18.03.2025    Kjøp         Public Property Invest        ASA                          0  1500        28272
 zaptec,Zaptec,1,0,1,§9,13.11.2024    Kjøp         Zaptec                        ASA                          0  2600        25221
+zaptec asa,Zaptec ASA,1,0,1,§9,2600 aksjer i Zaptec ASA
+kron indeks,Kron indeks,1,0,1,§9,Omtrent 50.000 kroner i Kron indeks
+nordnet global indeks,Nordnet Global Indeks,1,0,1,§9,259 andeler i Nordnet Global Indeks
+nordnet indeksfond danmark b,Nordnet Indeksfond Danmark B,1,0,1,§9,53 andeler i Nordnet Indeksfond Danmark B
+nordnet indeksfond norge,Nordnet Indeksfond Norge,1,0,1,§9,73 andeler i Nordnet Indeksfond Norge
+nordnet indeksfond sverige,Nordnet Indeksfond Sverige,1,0,1,§9,46 andeler i Nordnet Indeksfond Sverige
+nordnet indeksirahasto suomi,Nordnet Indeksirahasto Suomi,1,0,1,§9,32 andeler i Nordnet Indeksirahasto Suomi
+storebrand global multifaktor n,Storebrand Global Multifaktor N,1,0,1,§9,"9,9 andeler i Storebrand Global Multifaktor N"
+swedbank robur fastighet,Swedbank Robur fastighet,1,0,1,§9,80 fondsandeler i Swedbank Robur fastighet
+klp obligasjon 5 år,KLP Obligasjon 5 år,1,0,1,§9,24 andeler i KLP Obligasjon 5 år
+nordnet indexfond sverige,Nordnet Indexfond Sverige,1,0,1,§9,46 andeler i Nordnet Indexfond Sverige
+brookfield renewable corporation class a subordinate voting shares,Brookfield Renewable Corporation Class A Subordinate Voting Shares,1,0,1,§9,15 aksjer i Brookfield Renewable Corporation Class A Subordinate Voting Shares
+brookfield renewable partners lp unit,Brookfield Renewable Partners LP Unit,1,0,1,§9,60 aksjer i Brookfield Renewable Partners LP Unit
 sk revisjon,SK-revisjon,1,1,1,§4,Forvaltningsrevisor i SK-revisjon.
-orkla,Orkla,1,0,1,§9,940 aksjer i Orkla.
+bypakke tønsberg regionen,Bypakke Tønsberg regionen,1,0,1,§2,"Fritakssøknaden gjelder også styreverv i Teater Ibsen, Jomfruland Nasjonalpark, Telemarkskanalen, Oslofjorden Friluftsråd, valgkomite Vestfoldmuseene IKS, KS landsting (vara), Bypakke Tønsberg regionen (vara) og KS fylkesmøte."
+gjensidigestiftelsen,Gjensidigestiftelsen,1,0,1,§2,Kundevalgt representant i Gjensidigestiftelsen - lønnet.
+jomfruland nasjonalpark,Jomfruland Nasjonalpark,1,0,1,§2,"Fritakssøknaden gjelder også styreverv i Teater Ibsen, Jomfruland Nasjonalpark, Telemarkskanalen, Oslofjorden Friluftsråd, valgkomite Vestfoldmuseene IKS, KS landsting (vara), Bypakke Tønsberg regionen (vara) og KS fylkesmøte."
+kringkastingsrådet,Kringkastingsrådet,1,0,1,§2,"Medlem i Kringkastingsrådet perioden 2017 -2021. Siden jeg ikke kan sitte der som stortingsrepresentant, har jeg gitt beskjed om at det må innkallas vara fram til ny blir valgt."
+vestfold og telemark fylkeskommune,Vestfold og Telemark fylkeskommune,1,0,1,§2,"Fylkestingsrepresentant i Vestfold og Telemark fylkeskommune. Søkt fritak fra 1. oktober 2021 for alle fylkeskommunale verv som innvalgt på fylkestinget i Vestfold og Telemark 2019 -2023. Frasagt meg all godtgjøring fra 1. oktober 2021. Søknad om fritak vil, slik jeg har fått oppgitt, bli behandlet 9. november 2021 i Fylkestinget."
+vestfoldmuseene iks,Vestfoldmuseene IKS,1,0,1,§2,"Fritakssøknaden gjelder også styreverv i Teater Ibsen, Jomfruland Nasjonalpark, Telemarkskanalen, Oslofjorden Friluftsråd, valgkomite Vestfoldmuseene IKS, KS landsting (vara), Bypakke Tønsberg regionen (vara) og KS fylkesmøte."
+surnadal sparebank,Surnadal Sparebank,1,0,1,§2,Leiar i forstandarskapet Surnadal Sparebank(godtgjering)
+eget måleri,Eget måleri,1,0,1,§3,Sporadisk sal av eigne måleri.
 sameiet nytorget 6 stavanger,"Sameiet Nytorget 6, Stavanger",1,0,1,§2,"Styremedlem Sameiet Nytorget 6, Stavanger. Årlig honorar kr 5000"
 stiftelsen utleieboliger stavanger,Stiftelsen Utleieboliger Stavanger,1,0,1,§2,Varamedlem Stiftelsen Utleieboliger Stavanger. Ulønnet
 den norske filmfestivalen,Den Norske Filmfestivalen,1,0,1,§2,Styremedlem i Den Norske Filmfestivalen - lønnet.
@@ -1097,7 +1370,6 @@ styret (ulønnet)."
 gjerstad kommune,Gjerstad kommune,1,1,1,§3,"Legevirksomhet, Gjerstad kommune."
 legevakt i arendal,Legevakt i Arendal,1,1,1,§3,Legevirksomhet Legevakt i Arendal.
 overgrepsmottaket i agder,Overgrepsmottaket i Agder,1,1,1,§4,Lege Overgrepsmottaket i Agder - bijobb.
-arendals fossekompani,Arendals Fossekompani,1,1,1,§9,Arendals Fossekompani (mindre enn 1 %)
 norse atlantic asa,Norse Atlantic ASA,1,1,1,§9,Norse Atlantic ASA (mindre enn 1 %)
 norske skog asa,Norske Skog ASA,1,1,1,§9,Norske Skog ASA (mindre enn 1 %)
 wilhelm wilhelmsen holding asa,Wilhelm Wilhelmsen Holding ASA,1,1,1,§9,Wilhelm Wilhelmsen Holding ASA (mindre enn 1 %)
@@ -1109,6 +1381,7 @@ Godtgjørelse."
 beveg kristiansand,Beveg Kristiansand,1,0,1,§2,Styremedlem: Beveg Kristiansand (orgnr: 930 528 641) Ikke godtgjørelse.
 nrc group asa,NRC Group ASA,1,1,1,§9,Ticker Oslo Børs: NRC. Selskapsnavn: NRC Group ASA. Antall aksjer 1200
 sparebank1 sør norge as,SpareBank1 Sør Norge AS,1,1,1,§9,Ticker Oslo Børs: SB1NO. Selskapsnavn: SpareBank1 Sør Norge AS. Antall aksjer 1631.
+stavangerregionen havn iks,Stavangerregionen havn IKS,1,0,1,§2,"Medlem av styret i Stavangerregionen havn IKS (har søkt om fritak fra vervet, blir innvilget ila høsten 2021. Lønnet styreverv)."
 24 stjerners julekalender,24 stjerners julekalender,1,1,1,§3,"Deltakelse i """"""""""""""""""""""""""""""""24 stjerners julekalender"""""""""""""""""""""""""""""""", desember 2024. Honorar var
 på 64.000 kroner og betales i partiskatt til Rødt."
 norsk forfattersentrum,Norsk Forfattersentrum,1,1,1,§3,"Oppdrag samlet hos Norsk Forfattersentrum overstiger 50.000 kroner i
@@ -1118,6 +1391,8 @@ organisasjonsnummer 896 218 972."
 mørch og vm,Mørch og VM,1,1,1,§4,"Fast gjest i podkasten """"""""""""""""""""""""""""""""Mørch og VM"""""""""""""""""""""""""""""""" under verdensmesterskapet i fotball. Honorar: 30.000 kroner, som blir donert videre til organisasjonen Blå Kors."
 klassekampens venner klassekampen as,Klassekampens venner (Klassekampen AS),1,1,1,§9,Eier 1 aksje i foreningen Klassekampens venner (Klassekampen AS).
 vikings venner as,Vikings venner AS,1,1,1,§9,Eier 1 aksje i foreningen Vikings venner AS.
+foreningen klassekampens venner,foreningen Klassekampens venner,1,0,1,§9,Eier 1 aksje i foreningen Klassekampens venner.
+foreningen vikings venner,foreningen Vikings venner,1,0,1,§9,Eier 1 aksje i foreningen Vikings venner.
 fafo,FAFO,1,0,1,§2,Styremedlem FAFO (styrehonorar)
 sb1 forsikring,SB1 Forsikring,1,0,1,§2,Styremedlem SB1 Forsikring (styrehonorar).
 international consolidated airlines group sa,International Consolidated Airlines Group SA.,1,1,1,§9,International Consolidated Airlines Group SA. 2200 aksjer. Notert på børsen i London.
@@ -1156,26 +1431,38 @@ frp i fredrikstad kommune,FrP i Fredrikstad kommune,1,0,1,§2,"Gruppeleder for F
 unikom as,Unikom AS,1,0,1,§2,"Styremedlem Unikom AS, Fredrikstad, styrehonorar."
 naboer,Naboer,1,0,1,§2,Styremedlem Naboer-godtgjøring pr.møte
 den nordiske investeringsbanken,den nordiske investeringsbanken,1,0,1,§2,Medlem kontrollkomiteen i den nordiske investeringsbanken- godtgjøring
+distriktsprogrammet nrk,Distriktsprogrammet NRK,1,0,1,§2,Vara Distriktsprogrammet NRK
+eriksaks invest as,ErikSaks Invest AS,1,0,1,§2,Vara ErikSaks Invest AS frem til 31.august 2021- Nytt valg ble gjort i generalforsamling 31. august 2021. Ikke ført i Brønnøysunsregisteret enda.
+filminvest,Filminvest,1,0,1,§2,Eierrepresentant Filminvest
+filmsenteret,Filmsenteret,1,0,1,§2,Eierrepresentant Filmsenteret
+kunsthallen,Kunsthallen,1,0,1,§2,Eierrepresentant Kunsthallen
+meldalshallen,Meldalshallen,1,0,1,§2,Eierrepresentant Meldalshallen
+museet midt,Museet Midt,1,0,1,§2,Representantskapsmedlem Museet Midt
+tkmidt,TKMidt,1,0,1,§2,"Styreleder TKMidt, godtgjøring pr. møte"
+tso trondheim symfoniorkester,TSO/Trondheim Symfoniorkester,1,0,1,§2,Leder valgkomite TSO/Trondheim Symfoniorkester
+trøndelag teater,Trøndelag Teater,1,0,1,§2,Eierrepresentant Trøndelag Teater
+turneteateret,Turneteateret,1,0,1,§2,Eierrepresentant Turneteateret
 lier frp,Lier FrP,1,1,1,§2,Nestleder Lier FrP (ikke godtgjørelse).
-nordland fylkeskommune,Nordland Fylkeskommune,1,1,1,§2,"Nordland Fylkeskommune, representant, møtegodtgjørelse."
 vefsn kommunestyre,Vefsn kommunestyre,1,1,1,§2,"Vefsn kommunestyre, representant, møtegodtgjørelse."
 hanssen larsen import ans,Hanssen & Larsen Import ANS,1,1,1,§3,"Ansvarlig selskap: Hanssen & Larsen Import ANS, 965 086 102"
 krossbakkmyri hytteforening,Krossbakkmyri Hytteforening,1,1,1,§2,Styremedlem Krossbakkmyri Hytteforening - ulønnet
+stiftelsen sti for øye,stiftelsen Sti for øye,1,0,1,§2,Styremedlem stiftelsen Sti for øye - lønnet
+vestfold og telemark høyre,Vestfold og Telemark Høyre,1,0,1,§2,Nestleder Vestfold og Telemark Høyre - ulønnet
 norske skogindustri,Norske Skogindustri,1,1,1,§9,"Norske Skogindustri 7000 aksjer (vet ikke hvorfor den dukket opp, har ikke kjøpt)"
 norwegian air shutle,Norwegian Air Shutle,1,1,1,§9,Norwegian Air Shutle 5 aksjer
 otello corporation,Otello Corporation,1,1,1,§9,Otello Corporation 820 aksjer
 solstad maritime,Solstad maritime,1,1,1,§9,Solstad maritime 508
 techstep,Techstep,1,1,1,§9,Techstep 110 aksjer
 vestfold flyplassinvest,Vestfold flyplassinvest,1,1,1,§9,Vestfold flyplassinvest 12 aksjer
-telenor as,Telenor AS,1,0,1,§9,"20.07.2026    Kjøp         Telenor                         AS                         0    150        133,8"
 yara as,Yara AS,1,0,1,§9,02.01.2026    Salg         Yara                            AS                               56       23181
 eqnr as,eqnr AS,1,0,1,§9,30.03.2026    Salg         eqnr                            AS                         0    100       40191
 akh,AKH,1,0,1,§9,AKH 28 aksjer
 acc,ACC,1,0,1,§9,ACC 220 aksjer
 amsc,AMSC,1,0,1,§9,AMSC 400 aksjer
-as raadhuset,AS Raadhuset,1,0,1,§9,09.05.2025    Salg         AS Raadhuset                 AS                         100     30       23422
 xxl,XXL,1,0,1,§9,XXL 1 aksje
 yar,YAR,1,0,1,§9,27.12.2024    Kjøp         YAR                          AS                                 56       16847
+agas,AGAS,1,0,1,§9,AGAS 150 aksjer
+itcl,ITCL,1,0,1,§9,ITCL 120 aksjer
 helgesens gate 79as,Helgesens gate 79AS,1,0,1,§2,Styremedlem i Helgesens gate 79AS (honorert)
 auf,AUF,1,0,1,§4,"Politisk rådgiver i AUF, fast 100%"
 akva group,AKVA group,1,0,1,§2,AKVA group - styremedlem - honorar.
@@ -1188,11 +1475,11 @@ stiftelsen futuro bolivia,Stiftelsen Futuro Bolivia,1,0,1,§2,Stiftelsen Futuro 
 strand høyreforening,Strand Høyreforening,1,0,1,§2,Strand Høyreforening - ikke lønnet
 strand kommune,Strand Kommune,1,0,1,§2,Ordfører i Strand Kommune - mottar godtgjørelse som trekkes fra den tiden jeg er på Stortinget.
 nygård heng ans,Nygård Heng ANS,1,0,1,§3,Nygård Heng ANS ( org nr 996182290)
-marker kommune,Marker Kommune,1,0,1,§2,"Kommunestyremedlem Marker Kommune 2023 - 2027
-(møtegodtgjøring )"
 retura østfold as,Retura Østfold AS,1,0,1,§2,"Styremedlem Retura Østfold AS , fra 19 juni 2025( Møtegodtgjøring )"
-rødenes og øymark travselskap,Rødenes og Øymark Travselskap,1,0,1,§2,Leder Rødenes og Øymark Travselskap (ulønnet )
+marker ap,Marker AP,1,0,1,§2,Varamedlem styret Marker AP (ulønnet )
 handel og kontor norge,Handel og Kontor Norge,1,0,1,§5,Ulønnet permisjon fra Handel og Kontor Norge
+kopparn utvikling as,Kopparn Utvikling AS,1,0,1,§2,"Styremedlem Kopparn Utvikling AS, Alf Nebbs gate 2, 7160 Bjugn, ingen godtgjørelse."
+stiftelsen kystmuseet hitra,"Stiftelsen Kystmuseet, Hitra",1,0,1,§2,"Styreleder Stiftelsen Kystmuseet, Hitra, ingen godtgjørelse."
 fagforeningshuset kongensgate24 as,Fagforeningshuset Kongensgate24 AS,1,1,1,§2,Styreleder i Fagforeningshuset Kongensgate24 AS. Dette er ulønnet.
 lier sv,Lier SV,1,1,1,§2,"Styremedlem i Lier SV, ikke lønnet"
 lier kommune,Lier kommune,1,1,1,§2,"Vararepresentant til Lier kommunestyre, møtegodtgjørelse ved oppmøte."
@@ -1201,13 +1488,24 @@ rovdefjordsambandet,Rovdefjordsambandet,1,0,1,§2,Styremedlem Rovdefjordsambande
 østa skisenter,Østa skisenter,1,0,1,§2,Styremedlem Østa skisenter (ikke godtgjørelse).
 pil holding as sovende,Pil Holding AS (sovende),1,0,1,§9,Pil Holding AS (sovende).
 stordal skisenter,Stordal Skisenter,1,0,1,§9,Stordal Skisenter (20/1 000?)
+ica eiendom norge as,ICA Eiendom Norge AS,1,0,1,§3,"Største oppdragsgiver i 2012 og 2013 har vært ICA
+Eiendom Norge AS."
 ec play as,EC-Play AS,1,1,1,§9,EC-Play AS 223000 aksjer
 kvinesdal kommune,Kvinesdal kommune,1,0,1,§2,"Kommunestyremedlem i Kvinesdal kommune, vervet er lønnet."
 nbhk norsk bosnisk handelskammer,NBHK Norsk Bosnisk Handelskammer,1,0,1,§2,"Styreleder i NBHK Norsk Bosnisk Handelskammer, dette vervet er ulønnet."
 advokatfirma folkman as,Advokatfirma Folkman AS,1,0,1,§4,"Stilling som advokat, Advokatfirma Folkman AS"
 nissedal entreprenør as,Nissedal Entreprenør AS,1,0,1,§9,50% av aksjene i Nissedal Entreprenør AS
 folkets hus sandvika as,Folkets Hus Sandvika AS,1,1,1,§2,"Styremedlem, Folkets Hus Sandvika AS, ulønnet"
+bærum arbeiderparti,Bærum Arbeiderparti,1,0,1,§2,"Styremedlem, Bærum Arbeiderparti, ulønnet"
+perfect living as,Perfect Living AS,1,0,1,§2,"Styremedlem, Perfect Living AS, ulønnet"
+viken fylkesting,Viken Fylkesting,1,0,1,§2,"Møtende vara i Viken Fylkesting, lønnet"
+normex trading as,NORMEX Trading AS,1,0,1,§3,"Daglig leder, NORMEX Trading AS (inaktivt selskap, ulønnet)"
+deloitte advokatfirma as,Deloitte Advokatfirma AS,1,0,1,§4,"Team assistant, Deloitte Advokatfirma AS, 100% stilling"
 høyskolen i østfold,Høyskolen i Østfold,1,1,1,§4,Ansatt ved Høyskolen i Østfold
+brekkeveien 43,Brekkeveien 43,1,0,1,§2,"styremedlem i Brekkeveien 43, som er under stiftelse 01.12.23"
+follo futura holding as,Follo Futura Holding AS,1,0,1,§2,"Styremedlem Follo Futura Holding AS, (styrehonorar)."
+fasaden as,Fasaden AS,1,0,1,§2,"Styremedlem Fasaden AS, styrehonorar."
+follo futura,Follo Futura,1,0,1,§2,"Styremedlem Follo Futura, styrehonorar."
 frps stortingsgruppe,FrPs Stortingsgruppe,1,1,1,§2,Parlamentarisk leder FrPs Stortingsgruppe (mottar godtgjørelse)
 kuas kokkenes utvikling as,KUAS - Kokkenes utvikling AS,1,1,1,§2,"Leder i KUAS - Kokkenes utvikling AS - sovende selskap, ikke mottatt honorar eller møtegodtgjørelse"
 libir iks,LiBiR IKS,1,1,1,§2,Leder av representantskapet i LiBiR IKS - møtegodtgjørelse
@@ -1221,11 +1519,11 @@ scandic alta,Scandic Alta,1,1,1,§4,"Fast ansatt som resepsjonist ved Scandic Al
 Arbeidsgiver er Scandic Alta"
 manifest media as,Manifest Media AS,1,0,1,§2,"Styreleder i Manifest Media AS, fra oktober 2024. Ulønnet."
 bokmagasinet til klassekampen,Bokmagasinet til Klassekampen,1,0,1,§3,"Skrevet bokanmeldelser for Bokmagasinet til Klassekampen, honorar."
-litteraturhuset i bergen,Litteraturhuset i Bergen,1,0,1,§3,"I forbindelse med boken har Teateret i Kristiansand, Litteraturhuset i Trondheim og Litteraturhuset i Bergen dekket utgifter i forbindelse med reise til arrangementer på disse stedene."
 litteraturhuset i trondheim,Litteraturhuset i Trondheim,1,0,1,§3,"I forbindelse med boken har Teateret i Kristiansand, Litteraturhuset i Trondheim og Litteraturhuset i Bergen dekket utgifter i forbindelse med reise til arrangementer på disse stedene."
 teateret i kristiansand,Teateret i Kristiansand,1,0,1,§3,"I forbindelse med boken har Teateret i Kristiansand, Litteraturhuset i Trondheim og Litteraturhuset i Bergen dekket utgifter i forbindelse med reise til arrangementer på disse stedene."
 mothership,Mothership,1,0,1,§4,"Liten birolle i en episode av NRK-serien """"""""""""""""""""""""""""""""Rykter"""""""""""""""""""""""""""""""". Lønn for en dag og reise t/r Bergen fra produsentselskapet Mothership."
 avisen klassekampen,avisen Klassekampen,1,0,1,§9,7 aksjer i avisen Klassekampen.
+foreldredrevet barnehage samvirkeforetak,foreldredrevet barnehage (samvirkeforetak),1,0,1,§9,1 medlemsandel à kr 5 000 i foreldredrevet barnehage (samvirkeforetak).
 frivillighet norge,Frivillighet Norge,1,0,1,§2,"Frivillighet Norge, styremedlem, godtgjørelse."
 norges musikkorps forbund,Norges Musikkorps Forbund,1,0,1,§2,"Norges Musikkorps Forbund, president/styremedlem, godtgjørelse."
 norsk musikkråd,Norsk Musikkråd,1,0,1,§2,"Norsk Musikkråd, styremedlem, godtgjørelse."
@@ -1237,6 +1535,7 @@ sands advokatfirma,SANDS Advokatfirma,1,1,1,§5,Permisjon fra stilling som advok
 lønseth eiendom as,Lønseth Eiendom AS,1,1,1,§9,"Aksjonær i Lønseth Eiendom AS, (25 aksjer)."
 haugalands museet,Haugalands museet,1,0,1,§2,"Varamedlem Haugalands museet: f.o.m mars 2025 t.o.m mars 2026, mottar ikke honorar."
 pårørendesenteret,Pårørendesenteret,1,0,1,§2,"Styremedlem Pårørendesenteret f.o.m mars 2025 t.o.m. mars 2027, mottar ikke honorar, mens jeg sitter som stortingsrepresentant."
+vindafjord kommunestyre,Vindafjord kommunestyre,1,0,1,§2,Framleis valgt representant til Vindafjord kommunestyre.
 vindafjord kommune,Vindafjord kommune,1,0,1,§5,"Har permisjon fra stilling som helsefagarbeider, Vindafjord kommune t.o.m 30/9.25. Jeg mottar selvsagt ikke lønn i permisjonstiden."
 lo på nedre romerike,LO på Nedre Romerike,1,1,1,§2,LO på Nedre Romerike Nestleder / Lønnet
 utdanningsetaten oslo,Utdanningsetaten Oslo,1,1,1,§2,Prøvenemndsmedlem for Utdanningsetaten Oslo / Lønnet
@@ -1244,6 +1543,9 @@ litteraturhuset i stavanger,Litteraturhuset i Stavanger,1,1,1,§2,"- Medlem i st
 ut)."
 manifest,Manifest,1,1,1,§2,- Medlem i styret til Manifest (ulønnet).
 solidaritet med kurdistan,Solidaritet med Kurdistan,1,1,1,§2,- Medlem i styret til Solidaritet med Kurdistan (ulønnet).
+skrivekunstakademiet i hordaland,Skrivekunstakademiet i Hordaland,1,0,1,§2,"- Vara i styret til Skrivekunstakademiet i Hordaland
+(møtegodtgjørelse)."
+bergen,Bergen,1,0,1,§2,"Permisjon fra verv som gruppeleder i bystyret i Bergen, samt medlem av utvalg for miljø- og byutvikling, utvalg for fullmakter og politisk styringssystem, valgstyret og midlertidig utvalg under korona."
 universitetet i bergen,Universitetet i Bergen,1,0,1,§2,"Medlem av Studentparlamentet ved Universitetet i Bergen (ikkje
 lønna)"
 velferdstinget vest,Velferdstinget Vest,1,0,1,§2,Delegat til Velferdstinget Vest (ikkje lønna)
@@ -1254,6 +1556,9 @@ rådet for andøy space education,Rådet for Andøy Space Education,1,1,1,§2,R�
 elden advokatfirma as,Elden Advokatfirma AS,1,1,1,§5,Elden Advokatfirma AS
 bergen carbon solutions as,Bergen Carbon Solutions AS,1,1,1,§9,Bergen Carbon Solutions AS (under 1 pst.)
 kahoot as,Kahoot AS,1,1,1,§9,Kahoot AS (under 1 pst.)
+elliptic laboratories as,Elliptic Laboratories AS,1,0,1,§9,Elliptic Laboratories AS (under 1 pst.)
+next biometrics group asa,Next Biometrics Group ASA,1,0,1,§9,Next Biometrics Group ASA (under 1 pst.)
+cicero,CICERO,1,0,1,§2,Vara til styret i CICERO fra 1/1-16
 bergslien kunstsenter,Bergslien kunstsenter,1,1,1,§2,Styremedlem i Bergslien kunstsenter- ikke lønnet
 nærøydalen verdensarvpark,Nærøydalen Verdensarvpark,1,1,1,§2,Vara Nærøydalen Verdensarvpark- ikke lønnet
 vestnorsk kulturakademi,Vestnorsk Kulturakademi,1,1,1,§2,Styremedlem i Vestnorsk Kulturakademi- ikke lønnet
@@ -1267,6 +1572,8 @@ nvmh as,Nvmh AS,1,1,1,§2,Styremedlem i Nvmh AS (Org nr926 733 451) - ikke lønn
 lien mangesysleri sa,Lien Mangesysleri SA,1,1,1,§2,Styreleder i Lien Mangesysleri SA - ulønnet
 minilager trondheim,Minilager Trondheim,1,0,1,§2,Styremedlem og daglig leder Minilager Trondheim. Ulønnet
 skjefstad 166 1,Skjefstad 166/1,1,0,1,§2,Daglig leder Skjefstad 166/1. Ulønnet
+moe minilager,Moe Minilager,1,0,1,§2,Daglig leder Moe Minilager. Ulønnet
+spoven 4h,Spoven 4H,1,0,1,§2,Klubbrådgiver Spoven 4H.
 ola borten moe enk,Ola Borten Moe ENK,1,0,1,§3,Ola Borten Moe ENK. Gårdsbruk 165/1 Trondheim kommune.
 siva,SIVA,1,0,1,§5,"Diverse pensjonsavtaler Trondheim kommune, Stortinget, staten, SIVA og OKEA"
 staten,staten,1,0,1,§5,"Diverse pensjonsavtaler Trondheim kommune, Stortinget, staten, SIVA og OKEA"
@@ -1278,8 +1585,11 @@ oss craft distillery as,OSS Craft Distillery AS,1,0,1,§9,OSS Craft Distillery A
 okea as,Okea AS,1,0,1,§9,Okea AS                     780 617 aksjer
 skjefstad 166 1 under stifting,Skjefstad 166/1 (under stifting),1,0,1,§9,Skjefstad 166/1 (under stifting) 50%
 snåsavann as,Snåsavann AS,1,0,1,§9,Snåsavann AS              2 000 aksjer
+kardinal as,Kardinal AS,1,0,1,§9,Kardinal AS                      63 aksjer
+way as,Way AS,1,0,1,§9,Way AS                       44 060 aksjer
+kongsberggruppen,Kongsberggruppen,1,0,1,§9,Kongsberggruppen          1 000 aksjer
 ny norsk kulturpris,Ny norsk kulturpris,1,1,1,§2,Styreleder i Ny norsk kulturpris - ikke godtgjørelse
-fronted as,Fronted AS,1,0,1,§9,Fronted AS 12 stk (solgt oktober 2023)
+oslo culture awards,Oslo Culture Awards,1,0,1,§2,Styreleder i Oslo Culture Awards - ikke lønnet
 herøy kommune,Herøy Kommune,1,1,1,§2,Kommunestyrerepresentant i Herøy Kommune - Lønnet verv.
 mmc first process,MMC First Process,1,1,1,§4,Salgssjef for ettermarkedsavdelingen til MMC First Process.
 bunker oil as,Bunker Oil AS,1,1,1,§2,Styremedlem Bunker Oil AS – honorar
@@ -1301,11 +1611,18 @@ hareid fastlandssamband as,Hareid Fastlandssamband AS,1,0,1,§2,Hareid Fastlands
 sunnmøre regionråd ipr,Sunnmøre Regionråd IPR,1,0,1,§2,Sunnmøre Regionråd IPR - styremedlem - ulønnet (venter på nyvalg etter meg)
 sørsida utvikling as inkl datterselskap,Sørsida Utvikling AS (inkl. datterselskap),1,0,1,§2,Sørsida Utvikling AS (inkl. datterselskap) - styremedlem - heleid av Ålesund kommune - lønnet
 klassekampen a s,Klassekampen A/S,1,1,1,§9,Klassekampen A/S. Eier 1 aksje
+ndla,NDLA,1,0,1,§2,"Representantskapet i NDLA, lønnet."
+ungdommens fylkesting innlandet,Ungdommens fylkesting Innlandet,1,0,1,§2,"Observatør Ungdommens fylkesting Innlandet, lønnet."
+vigo iks,VIGO IKS,1,0,1,§2,"Varamedlem Representantskapet i VIGO IKS, lønnet."
+østlandssamarbeidet,Østlandssamarbeidet,1,0,1,§2,"Fagpolitisk utvalg for næring og kompetanse i Østlandssamarbeidet, lønnet."
+lo innlandet,LO Innlandet,1,0,1,§4,Faglig ungdomssekretær LO Innlandet
 coop norge sa,Coop Norge SA,1,0,1,§5,Permisjon uten lønn og rettigheter fra Coop Norge SA
 nortura sa,Nortura SA,1,0,1,§2,"Ordfører i årsmøtet, Nortura SA, lønnet"
 rta as,RTA AS,1,0,1,§2,"Styremedlem RTA AS, godtgjørelse"
 sunde regnskap as,Sunde Regnskap AS,1,0,1,§4,Regnskapsmedarbeider Sunde Regnskap AS
-den norsk tyske willy brandt stiftelsen,Den norsk-tyske Willy Brandt-stiftelsen,1,1,1,§2,Styreleder i Den norsk-tyske Willy Brandt-stiftelsen (ingen godtgjørelse).
+pensjonskassen for fylkene akershus buskerud og østfold,"Pensjonskassen for fylkene Akershus, Buskerud og Østfold",1,0,1,§2,"Styremedlem i Pensjonskassen for fylkene Akershus, Buskerud og Østfold (fast årlig godtgjørelse og godtgjørelse pr møte samt ett gratis avisabonnement)."
+viken pensjonskasse,Viken pensjonskasse,1,0,1,§2,Styremedlem i Viken pensjonskasse (fast årlig godtgjørelse og godtgjørelse pr møte samt ett gratis avisabonnement).
+folgefonnsenteret,Folgefonnsenteret,1,0,1,§2,Styreleder Folgefonnsenteret (ulønnet)
 supplèr as,Supplèr AS,1,0,1,§9,"Supplèr AS, 10% av aksjer - avhendet i 2023."
 fellesforbundet avdeling 53 nordre nordland og sør troms,"Fellesforbundet, avdeling 53 Nordre Nordland og Sør Troms",1,0,1,§2,"Styremedlem i Fellesforbundet, avdeling 53 Nordre Nordland og Sør Troms (ulønnet)"
 militære verksteders samorg mvs,Militære verksteders samorg MVS,1,0,1,§2,Styremedlem i Militære verksteders samorg MVS (ulønnet)
@@ -1338,29 +1655,44 @@ vend marketplaces as,Vend Marketplaces AS,1,0,1,§9,10.11.2025   Kjøp          
 hubso group as,Hubso Group AS,1,0,1,§9,10.04.2025   Kjøp          Hubso Group                  AS                              9629         1430
 nordic unmanned as,Nordic unmanned AS,1,0,1,§9,29.12.2023   Salg          Nordic unmanned              AS                              3361         1535
 nordic unmanned,Nordic unmanned,1,0,1,§9,29.12.2023   Salg          Nordic unmanned              AS                            3361         1535
+hexagon purus,Hexagon Purus,1,0,1,§9,Hexagon Purus
+pgs,PGS,1,0,1,§9,PGS
+aker clean hydrogen,Aker Clean Hydrogen,1,0,1,§9,Aker Clean Hydrogen
+bergenbio as,BergenBio AS,1,0,1,§9,BergenBio AS
+carbon transition,Carbon Transition,1,0,1,§9,Carbon Transition
+ensurge micropower,Ensurge Micropower,1,0,1,§9,Ensurge Micropower
+everfuel,Everfuel,1,0,1,§9,Everfuel
+ocean sun,Ocean Sun,1,0,1,§9,Ocean Sun
+pci biotech holding,PCI Biotech Holding,1,0,1,§9,PCI Biotech Holding
+polight,Polight,1,0,1,§9,Polight
+quantafuel,Quantafuel,1,0,1,§9,Quantafuel
+teco 2030,Teco 2030,1,0,1,§9,Teco 2030
+volue,Volue,1,0,1,§9,Volue
 nordland arbeiderparti,Nordland Arbeiderparti,1,1,1,§2,"Leder Nordland Arbeiderparti, godtgjørelse."
 petter dass og fredrikke tønder olsens stipendiefond,Petter Dass' og Fredrikke Tønder-Olsens Stipendiefond,1,1,1,§2,"Styremedlem Petter Dass' og Fredrikke Tønder-Olsens Stipendiefond, ikke godtgjørelse."
-axactor,Axactor,1,1,1,§9,Aksjer i Axactor. Eierandel: 1807 aksjer
 endur,Endur,1,1,1,§9,Aksjer i Endur. Eierandel: 8 aksjer
 grieg seafood,Grieg Seafood,1,1,1,§9,Aksjer i Grieg Seafood. Eierandel: 500 aksjer
 noise control systems as,Noise Control Systems AS,1,1,1,§9,Aksjer i Noise Control Systems AS. Eierandel: 2000 aksjer
-norwegian air shuttle asa,Norwegian Air Shuttle ASA,1,1,1,§9,Aksjer i Norwegian Air Shuttle ASA. Eierandel: 20 aksjer
 panoro energy,Panoro Energy,1,1,1,§9,Aksjer i Panoro Energy. Eierandel: 300 aksjer
 petronor e p asa,Petronor E&P ASA,1,1,1,§9,Aksjer i Petronor E&P ASA. Eierandel: 26 aksjer
 questerre energy corporation,Questerre Energy Corporation,1,1,1,§9,Aksjer i Questerre Energy Corporation. Eierandel: 100 aksjer
-sas,SAS,1,1,1,§9,Askjer i SAS. Eierandel: 400 aksjer
 sparebanken vest,Sparebanken Vest,1,1,1,§9,Aksjer i Sparebanken Vest: Eierandel: 366 aksjer
 tietoevry,TietoEvry,1,1,1,§9,Aksjer i TietoEvry. Eierandel:7 aksjer
-sørlandet sykehus arendal,Sørlandet sykehus Arendal,1,1,1,§4,Sykepleier i fast 100% stilling hos avdeling 2C på Sørlandet sykehus Arendal
+austevoll seafood as,Austevoll Seafood AS,1,0,1,§9,Aksjer i Austevoll Seafood AS. Eierandel: mindre enn 1%
+daal,DAAL,1,0,1,§9,Aksjer i DAAL. Eierandel: mindre enn 1%
+norwegian,Norwegian,1,0,1,§9,Aksjer i Norwegian. Eierandel: mindre enn 1%
+petro nor,Petro nor,1,0,1,§9,Aksjer i Petro nor. Eierandel: mindre enn 1 %.
+ous sse post 2,"OUS, SSE post 2",1,0,1,§4,"Pleieassistent ved OUS, SSE post 2"
 blokken grunneierlag sa,Blokken Grunneierlag SA,1,0,1,§2,"Styremedlem Blokken Jakt og Fiskeutvalg, eget styre under Blokken Grunneierlag SA (ulønnet)"
 nordiska centerungdomens förbund,Nordiska Centerungdomens Förbund,1,0,1,§2,Verksomhetsgranskar (revisor) i Nordiska Centerungdomens Förbund (ulønnet) - reiser dekkes dersom behov
 sortland sp,Sortland Sp,1,0,1,§2,Nestleder Sortland Sp (ulønnet)
-sortland kommunestyre,Sortland kommunestyre,1,0,1,§2,Vara Sortland kommunestyre - godtgjørelse etter møte og reglement.
 stortingets arktisk parlamentariske delegasjon,Stortingets arktisk parlamentariske delegasjon,1,0,1,§2,Nestleder i Stortingets arktisk parlamentariske delegasjon (ulønnet)
 wenche kristiansen,Wenche Kristiansen,1,0,1,§4,Etter avtale avløser hos Wenche Kristiansen
+wenche irene kristiansen,Wenche Irene Kristiansen,1,0,1,§4,Avløser/diverse hos Wenche Irene Kristiansen
 sarpsborg kommune,Sarpsborg kommune,1,1,1,§2,Bystyremedlem i Sarpsborg kommune (møtegodtgjørelse).
 østfold avfallssortering iks,Østfold avfallssortering IKS,1,1,1,§2,"Østfold avfallssortering IKS, 2. varamedlem til representantskapet (ulønnet)."
-ship to gaza,Ship to Gaza,1,1,1,§2,Styremedlem Ship to Gaza (Ubetalt).
+fredrikstad,Fredrikstad,1,0,1,§2,Medlem av bystyret Fredrikstad. Permisjon. Godtgjørelse pr. møte.
+fo trøndelag,FO Trøndelag,1,0,1,§2,Møtende vara i Fylkesstyret til FO Trøndelag. Vervet er ubetalt.
 nordreisa arbeiderparti,Nordreisa Arbeiderparti,1,1,1,§2,"Nordreisa Arbeiderparti, styreleder"
 nordreisa idrettslag,Nordreisa idrettslag,1,1,1,§2,"Nordreisa idrettslag, aldersbestemt styre, styremedlem"
 nordreisa kommune,Nordreisa kommune,1,1,1,§2,"Nordreisa kommune, formannskap, medlem (møtegodtgjørelse)"
@@ -1375,6 +1707,8 @@ siø råd og helse studentsamskipnaden i østfold,SiØ Råd og Helse (Studentsam
 Kun avtalt permisjon uten lønn for aktuelle dager jeg er innkalt som
 møtende vararepresentant på Stortinget. Alle pensjonsrettigheter etc.
 beholdes."
+hammerfest industrifiske,Hammerfest Industrifiske,1,0,1,§2,"Nestleder i styret. Hammerfest Industrifiske
+Styrehonorar kr. 30 000,- pr år"
 haukelivegen as,Haukelivegen as,1,1,1,§2,Haukelivegen as - vararepresentant til styret. Honorar pr møte man deltar i
 landssammenslutningen for vannkraftkommuner lvk,Landssammenslutningen for vannkraftkommuner (LVK),1,1,1,§2,Landsstyret Landssammenslutningen for vannkraftkommuner (LVK) - vararepresentant til styret - Honorar pr. møte man deltar i
 legat til utdanning hjartdal kommune,Legat til utdanning - Hjartdal kommune,1,1,1,§2,"Legat til utdanning - Hjartdal kommune. Styreleder, ulønnet"
@@ -1387,37 +1721,50 @@ universitetet i sørøst norge,Universitetet i Sørøst-Norge,1,0,1,§4,Jobber t
 pasientfokus,Pasientfokus,1,0,1,§2,Leder: Pasientfokus
 stiftelsen alta sykehus med pasientfokus,Stiftelsen Alta sykehus med Pasientfokus,1,0,1,§2,Leder: Stiftelsen Alta sykehus med Pasientfokus
 lødingen havn kf,Lødingen Havn KF,1,1,1,§2,Vararepresentant i Lødingen Havn KF(godtgjørelse)
+kystverket,Kystverket,1,0,1,§4,"Statslos, Kystverket (100 pst. stilling)"
 nhh norges handelshøyskole institutt for foretaksøkonomi,"NHH Norges Handelshøyskole, Institutt for Foretaksøkonomi",1,1,1,§4,"Ansatt som postdoktor for NHH Norges Handelshøyskole, Institutt for Foretaksøkonomi. Midlertidig ansettelse med fire års varighet (2025-2029), med mulighet for forlengelse."
 bygg kompetanse as,Bygg Kompetanse AS,1,0,1,§2,"Styreleder 991 069 402 Bygg Kompetanse AS (honorar 20 000,-)"
 bygg kompetanse holding as,Bygg Kompetanse Holding AS,1,0,1,§2,"Styreleder 919 005 521 Bygg Kompetanse Holding AS, (ikke honorar)"
 kystrederiene,Kystrederiene,1,0,1,§2,"Styreleder Kystrederiene (tiltrer 1. oktober, honorar fra samme
 tidspunkt)"
 oshaug as,Oshaug AS,1,0,1,§2,"Styremedlem 989 134 361 Oshaug AS (honorar 130 000,-)"
+oshaug metall as,Oshaug Metall AS,1,0,1,§2,"styremedlem 982 392 098 Oshaug Metall AS (honorar, 110.000 pr år)"
+krabbevik as,Krabbevik AS,1,0,1,§2,"998 599 865 Krabbevik AS styreleder (ikke honorar, tidligere eiet 50% av Orten Invest AS, men solgt i september 2022)"
 effee as,Effee AS,1,0,1,§9,"Effee AS 72 aksjer, 0,212 % eierandel"
 recuro as,Recuro AS,1,0,1,§9,"Recuro AS 97 aksjer, 0.215 % eierandel"
+effee induction as,Effee Induction AS,1,0,1,§9,"Effee Induction AS 72 aksjer, 0,212 % eierandel"
 akershus fylkeskommune,Akershus fylkeskommune,1,1,1,§2,"Fylkeråd for finans og organisasjon, Akershus fylkeskommune, lønnet."
 elitehockey as,Elitehockey AS,1,1,1,§2,Styremedlem i Elitehockey AS (ingen godtgjørelse).
 galleri f15 as,Galleri F15 AS,1,1,1,§2,Styremedlem i Galleri F15 AS (godtgjøres).
 stiftelsen smilende kunst 2020,stiftelsen Smilende kunst 2020,1,1,1,§2,Styremedlem i stiftelsen Smilende kunst 2020 (ingen godtgjørelse).
 norges ishockeyforbund,Norges ishockeyforbund,1,0,1,§2,President i Norges ishockeyforbund (ingen godtgjørelse).
+forum for kontroll og tilsyn,Forum for kontroll og tilsyn,1,0,1,§2,"Leder av styret i Forum for kontroll og tilsyn, godtgjøres ikke."
+else stangers legat,Else Stangers legat,1,0,1,§2,"Else Stangers legat (uten godtgjøring) i kraft av å ha vært ordfører i Moss - dette skal over til ny ordfører, men er ikke registrert pt."
+t pettersens maritime konsulenttjenester,T. Pettersens maritime konsulenttjenester,1,0,1,§3,T. Pettersens maritime konsulenttjenester (sovende personforetak).
 bryne fotballklubb,Bryne fotballklubb,1,1,1,§5,Tilgang til eget «fellesområde» inkludert matbufeet på alle hjemmekamper i Bryne fotballklubb. Ordning for tidligere styreledere. Har sesongkort som jeg har betalt selv.
 kanalselskapet for arendals bymiljø,Kanalselskapet for Arendals bymiljø,1,1,1,§2,Styreleder - Kanalselskapet for Arendals bymiljø (Verv avvikles innen kort tid) - ikke betalt.
 haagen poppe,Haagen Poppe,1,1,1,§3,Haagen Poppe - enkeltpersonforetak med virksomhet som musiker.
 østre agder interkommunale helsebygg iks,Østre Agder interkommunale helsebygg IKS,1,0,1,§4,Daglig leder - Østre Agder interkommunale helsebygg IKS
 astafjord utvikling as,Astafjord Utvikling AS,1,0,1,§2,"- styreleder, Astafjord Utvikling AS, godtgjøring"
-salangen kommune,Salangen kommune,1,0,1,§2,"- Kommunestyrerepresentant Salangen kommune, møtegodtgjøring"
-troms og finnmark fylkeskommune,Troms og Finnmark fylkeskommune,1,0,1,§2,"- Fylkestingsrepresentant Troms og Finnmark fylkeskommune 2019-2023), permisjon uten godtgjøring."
 tromsø havn kf,Tromsø Havn KF,1,0,1,§2,"- styremedlem Tromsø Havn KF, godtgjøring. Permisjon uten godtgjøring fra 25 oktober 2021. Gjelder og underliggende selskaper"
+småvatnan velforening,Småvatnan Velforening,1,0,1,§2,"- Småvatnan Velforening, ingen godtgjøring"
 politidirektoratet,Politidirektoratet,1,0,1,§5,Ulønnet permisjon fra stilling som seniorrådgiver i Politidirektoratet.
 fau bjørndal skole,FAU Bjørndal skole,1,1,1,§2,Leder FAU Bjørndal skole (orgnr: 915 999 522)
 fengselsimamene,Fengselsimamene,1,1,1,§2,Styremedlem Fengselsimamene (orgnr: 933966275)
 oslo politidistrikt,Oslo politidistrikt,1,1,1,§5,Permisjon fra stilling som politibetjent fra Oslo politidistrikt
 finnmark havfiske as,Finnmark Havfiske AS,1,1,1,§2,Styremedlem i Finnmark Havfiske AS.
 ungt entreprenørskap troms og finnmark,ungt entreprenørskap Troms og Finnmark,1,1,1,§2,Styremedlem i ungt entreprenørskap Troms og Finnmark (ulønnet).
+fiskeribygg as,Fiskeribygg AS,1,0,1,§2,Styremedlem i Fiskeribygg AS. Ulønnet
+lnvk landsammenslutningen for vindkraftkommuner,LNVK(Landsammenslutningen for vindkraftkommuner),1,0,1,§2,Styremedlem i LNVK(Landsammenslutningen for vindkraftkommuner). Ulønnet
+landssammenslutningen for vannkraftkommuner,Landssammenslutningen for vannkraftkommuner,1,0,1,§2,Varamedlem til styret i Landssammenslutningen for vannkraftkommuner. Honorar ved oppmøte.
 aktiv mot kreft,Aktiv mot kreft,1,1,1,§2,"Ambassadør for Aktiv mot kreft (ulønnet, se punkt 11 Gaver)."
 dsd explore,DSD Explore,1,1,1,§2,"Styremedlem DSD Explore fra januar 2024 - juni 2025, (honorert styreverv hvor hele styrehonoraret for hele perioden - mer enn 50.000 - gis direkte fra DSD uavkortet til Redd Barna)"
-ippforb com,IPPFORB.com,1,1,1,§2,"Styreleder IPPFORB.com (fra høsten 2022, ulønnet)"
 redd barna,Redd Barna,1,1,1,§2,Redd Barna Næringslivsråd (fra høsten 23 - høsten 25 ulønnet)
+redd barna næringslivsråd,Redd Barna Næringslivsråd,1,0,1,§2,"Redd Barna Næringslivsråd (fra høsten 23, ulønnet)"
+friluftsforeningen,Friluftsforeningen,1,0,1,§2,"Ambassadør for Friluftsforeningen i forbindelse med Friluftslivets år 2015 (ulønnet, se punkt 11 Gaver)."
+norges cykleforbund,Norges Cykleforbund,1,0,1,§2,Styremedlem Norges Cykleforbund (godtgjørelse)
+sykle til jobben aksjonen,Sykle til jobben-aksjonen,1,0,1,§2,"Ambassadør for """"""""""""""""""""""""""""""""Sykle til jobben""""""""""""""""""""""""""""""""-aksjonen (ulønnet)."
+www minotenk no,www.minotenk.no,1,0,1,§2,"Med i www.minotenk.no som bindeledd mellom styre og rådgivende organ, ulønnet (frem til 2012/2013)"
 atv oslo,ATV Oslo,1,1,1,§3,Honorert foredrag ATV Oslo under 50.000
 athenas,Athenas,1,1,1,§3,Diverse ulike bokforedrag for Athenas samlet mer enn 50.000 kr
 atikko,Atikko,1,1,1,§3,Honorerte foredrag 2 x for Atikko tilsammen mer enn 50.000
@@ -1425,14 +1772,13 @@ choice,Choice,1,1,1,§3,Honorert foredrag for Choice under 50.000
 confex,Confex,1,1,1,§3,Honorert foredrag for Confex under 50.000
 festiviteten haugesund bærum og rekke andre kulturhus,"Festiviteten Haugesund, Bærum, og rekke andre kulturhus",1,1,1,§3,"Billettert/honorert foredrag Festiviteten Haugesund, Bærum, og rekke andre kulturhus tilsammen mer enn 50.000, hver for seg ingen over 50.000"
 komonstageway,KomonStageway,1,1,1,§3,Honorerte foredrag for KomonStageway tilsammen mer enn 50.000
-maskorama,Maskorama,1,1,1,§3,Honorar mer enn 50.000 fra Maskorama gitt direkte fra arrangør til Redd Barna
 molde seilet motivasjon,Molde Seilet motivasjon,1,1,1,§3,Honorert bokforedrag Molde Seilet motivasjon under 50.000
-nff,NFF,1,1,1,§3,Honorert under 50.000 oppdrag som stipendkomitemedlem NFF
 nordic choice,Nordic Choice,1,1,1,§3,Honorert foredrag for Nordic Choice under 50.000
 skedsmo kommune,Skedsmo kommune,1,1,1,§3,Honorert foredrag Skedsmo kommune under 50.000
-verdens beste venner,Verdens beste venner,1,1,1,§3,"Honorar under 50.000 fra """"""""""""""""""""""""""""""""Verdens beste venner"""""""""""""""""""""""""""""""" gitt direkte fra arrangør til Redd Barna"
-viaplay global,Viaplay/Global,1,1,1,§3,"Salg av bokrettigheter Min Skyld til Viaplay/Global - mer enn kr. 50.000, og fornyelse"
 z event,Z-event,1,1,1,§3,Honorerte bokforedrag for Z-event tilsammen over 50.000
+athenas og cappelendamm,Athenas og CappelenDamm,1,0,1,§3,Honorert foredrag via Athenas og CappelenDamm
+plan b med apotek 1,Plan-B med Apotek 1,1,0,1,§3,Honorert sponset podkast Plan-B med Apotek 1 samlet mer enn 50.000
+festiviteten haugesund,Festiviteten Haugesund,1,0,1,§3,Billettert/honorert foredrag Festiviteten Haugesund
 utlendingsnemnda,Utlendingsnemnda,1,1,1,§5,nemndleder Utlendingsnemnda
 enkeltmannsforetak bok forfatter,Enkeltmannsforetak bok/forfatter,1,1,1,§9,Enkeltmannsforetak bok/forfatter.
 forbundet styrke,Forbundet Styrke,1,1,1,§5,"Permisjon fra arbeidsgiver Forbundet Styrke innvilget uten lønn i perioden 01.10.2025 til 30.09.2029, Det opptjenes ikke lønn, feriepenger eller pensjonsrettigheter i permisjonstiden."
@@ -1461,26 +1807,37 @@ noktid,NokTid,1,1,1,§3,"Enkeltmannsforetaket """"""""""""""""""""""""""""""""No
 ravneberghaugen rehabiliteringssenter,Ravneberghaugen rehabiliteringssenter,1,1,1,§5,Permisjon uten lønn fra stilling som HR- leder ved Ravneberghaugen rehabiliteringssenter
 innlandet fylke,Innlandet fylke,1,1,1,§2,Fylkestingsrepresentant Innlandet fylke (godtgjørelse).
 antislaveriselskapet,Antislaveriselskapet,1,0,1,§2,Styremedlem i Antislaveriselskapet (ulønnet)
+stiftinga sankta sunniva selja og stad,"Stiftinga Sankta Sunniva, Selja og Stad",1,0,1,§2,"Styremedlem i Stiftinga Sankta Sunniva, Selja og Stad (ikkje løna)."
 ll det norske teatret,LL Det norske teatret,1,0,1,§9,Luteigar (1 lut) i LL Det norske teatret.
 stiftelsen modum bad,stiftelsen Modum Bad,1,0,1,§2,Styremedlem i stiftelsen Modum Bad. Godtgjørelse.
 folkets hus drammen sa,Folkets Hus Drammen SA,1,0,1,§2,"Varamedlem, Folkets Hus Drammen SA, ulønnet"
+asvo kongsberg as,Asvo-Kongsberg AS,1,0,1,§2,"Varamedlem, styret, Asvo-Kongsberg AS, godtgjøring pr. møte."
+buskerudbyen,Buskerudbyen,1,0,1,§2,"ATM-Rådet, Buskerudbyen, ingen godtgjøring"
+skolenes landsforbund viken,Skolenes Landsforbund Viken,1,0,1,§2,"Styremedlem, Skolenes Landsforbund Viken, ingen godtgjøring."
 veggli vertshus,Veggli Vertshus,1,0,1,§4,"Tilkallingsvikar, Veggli Vertshus"
 kongsberg videregående skole,Kongsberg Videregående skole,1,1,1,§5,"Permisjon, Kongsberg Videregående skole"
 foreningen les,Foreningen !les,1,0,1,§2,Lesekiosk-fadder i Foreningen !les (ulønnet).
 norsk ukrainsk venneforening,Norsk-Ukrainsk venneforening,1,0,1,§2,Styremedlem i Norsk-Ukrainsk venneforening (ulønnet).
 oslofjordens friluftsråd,Oslofjordens friluftsråd,1,0,1,§2,Rådsmedlem i Oslofjordens friluftsråd (ulønnet).
 sørenga 2 sameie,Sørenga 2 Sameie,1,0,1,§2,Varamedlem Sørenga 2 Sameie (ulønnet).
-construction city cluster,Construction City Cluster,1,0,1,§4,Daglig leder /CEO i Construction City Cluster
+oslo venstre,Oslo Venstre,1,0,1,§2,Nestleder i Oslo Venstre (ulønnet).
+human rights house foundation,Human Rights House Foundation,1,0,1,§2,Valgkomiteleder for Human Rights House Foundation (ulønnet).
+syklistenes landsforening oslo,Syklistenes landsforening Oslo,1,0,1,§2,Nestleder i Syklistenes landsforening Oslo (ulønnet).
+tankesmia pan,Tankesmia Pan,1,0,1,§2,Styremedlem i Tankesmia Pan (ulønnet).
 obos eiendom,OBOS Eiendom,1,0,1,§4,formelt ansatt i OBOS Eiendom og utleid til CCC
+norsk eiendom,Norsk Eiendom,1,0,1,§4,Fagsjef næringspolitikk og kommunikasjon i Norsk Eiendom (ulønnet permisjon i tiden som møtende vararepresentant).
+gc rieber shipping asa,GC Rieber Shipping ASA,1,0,1,§9,GC Rieber Shipping ASA (under 1 pst.)
 grue sparebank,Grue Sparebank,1,0,1,§2,Leder generalforsamling Grue Sparebank (lønnet)
 hrb eiendom,HRB Eiendom,1,0,1,§2,Styreleder HRB Eiendom (ulønnet)
 solør renovasjon iks,Solør Renovasjon IKS,1,0,1,§2,Varamedlem Solør Renovasjon IKS (ulønnet)
+grue bygdeservice sa,Grue bygdeservice SA,1,0,1,§2,Styreleder Grue bygdeservice SA (lønnet)
 bpa prima assistanse din assistanse as,BPA Prima Assistanse/Din assistanse AS,1,0,1,§4,BPA Prima Assistanse/Din assistanse AS
+hedmark og oppland sp,Hedmark og Oppland Sp,1,0,1,§4,"Fylkessekretær Hedmark og Oppland Sp, 15.11.21 - 01.04.22"
 grue bygdeservice as,Grue Bygdeservice AS,1,0,1,§9,Grue Bygdeservice AS 15 aksjer
 hrb eiendom as,HRB Eiendom AS,1,0,1,§9,HRB Eiendom AS 75 aksjer
 pci biotech holding asa,PCI Biotech Holding ASA,1,0,1,§9,PCI Biotech Holding ASA 20 000 aksjer
-photocure asa,Photocure ASA,1,0,1,§9,Photocure ASA 4 200 aksjer
 ultimovacs asa,Ultimovacs ASA,1,0,1,§9,Ultimovacs ASA 4 900 aksjer
+nordic nanovector asa,Nordic Nanovector ASA,1,0,1,§9,Nordic Nanovector ASA 2100 aksjer
 neptune energy a s,Neptune Energy A/S,1,0,1,§4,Mechanical Technician - Neptune Energy A/S
 grenland brann og redning iks,Grenland Brann og Redning IKS,1,1,1,§2,"- Grenland Brann og Redning IKS, leder av representantskapet, godtgjøring"
 grenlandssamarbeidet ipr,Grenlandssamarbeidet IPR,1,1,1,§2,"- Grenlandssamarbeidet IPR, medlem, godtgjøring via gruppelederfunksjon"
@@ -1502,8 +1859,12 @@ lo stat nordland,LO Stat Nordland,1,1,1,§2,"Leder LO Stat Nordland, ulønnet."
 vestvågøy asvo,Vestvågøy ASVO,1,1,1,§2,"Nestleder i styret Vestvågøy ASVO, honorar."
 vestvågøy kommune,Vestvågøy kommune,1,1,1,§4,Omsorgslønn fra Vestvågøy kommune.
 nordlandssykehuset,Nordlandssykehuset,1,1,1,§5,Permisjon uten lønn fra Nordlandssykehuset
+innlandet fylkesting,Innlandet fylkesting,1,0,1,§2,Representant i Innlandet fylkesting (permisjon).
+hedmark fylkesting,Hedmark fylkesting,1,0,1,§2,Representant i Hedmark fylkesting
+tynset kommunestyre,Tynset kommunestyre,1,0,1,§2,Permisjon fra vervet som representant i Tynset kommunestyre
+per sandtrøen skikurs enk ingen aktivitet,Per Sandtrøen Skikurs (ENK) (Ingen aktivitet),1,0,1,§3,Per Sandtrøen Skikurs (ENK) (Ingen aktivitet)
+senterpartiets stortingsgruppe,Senterpartiets stortingsgruppe,1,0,1,§4,Politisk rådgiver for Senterpartiets stortingsgruppe
 awilco lng asa,Awilco LNG ASA,1,1,1,§9,"Awilco LNG ASA, 150 av 132 mill aksjer, mindre enn 1 pst"
-odfjell drilling ltd,Odfjell Drilling Ltd,1,1,1,§9,"Odfjell Drilling Ltd, 145 av 239 mill aksjer, mindre enn 1 pst"
 odfjell technology ltd,Odfjell Technology Ltd,1,1,1,§9,"Odfjell Technology Ltd, 24 av 39,5 mill aksjer, mindre enn 1 pst"
 arkivet freds og menneskerettighetssenter,Arkivet freds- og menneskerettighetssenter,1,0,1,§2,Leder av rådet for Arkivet freds- og menneskerettighetssenter (ikke godtgjørelse)
 statsforvalter i østfold buskerud oslo og akershus,"Statsforvalter i Østfold, Buskerud, Oslo og Akershus",1,0,1,§4,"Starter opp som Statsforvalter i Østfold, Buskerud, Oslo og Akershus 15. august 2025"
@@ -1512,18 +1873,17 @@ utredning nou om ungdom begynnerlønninger og arbeidsledighet,"utredning (NOU) o
 gmy,GMY,1,0,1,§9,"Eier 100% av GMY, 964 495 769"
 den norske atlanterhavskomité,Den norske Atlanterhavskomité,1,1,1,§2,Styremedlem Den norske Atlanterhavskomité. Ulønnet.
 ulla førrefondet,Ulla-Førrefondet,1,1,1,§2,Styreleder Ulla-Førrefondet. Godtgjørelse per møte. Vanligvis 2 møter i året.
-lovisenberg diakonale høgskole,Lovisenberg Diakonale Høgskole,1,0,1,§2,Styremedlem Lovisenberg Diakonale Høgskole fra juni 2013 (godtgjørelse)
-helse sør øst,Helse Sør Øst,1,0,1,§5,"Permisjon ulønnet, til oktober 2025, fra Helse Sør Øst"
 biogass oslofjord,Biogass Oslofjord,1,0,1,§2,"Biogass Oslofjord, styremedlem"
-follo krets av norges speiderforbund,Follo krets av Norges speiderforbund,1,0,1,§2,-Nestleder i Follo krets av Norges speiderforbund (ingen godtgjørelse).
 ks fylkesmøte akershus,KS fylkesmøte Akershus,1,0,1,§2,"KS fylkesmøte Akershus, medlem"
-ks landsting,KS landsting,1,0,1,§2,"KS landsting, medlem"
 norges venstrekvinnelag,Norges venstrekvinnelag,1,0,1,§2,-Styreleder Norges venstrekvinnelag (ingen godtgjørelse).
 norsk friluftsliv,Norsk Friluftsliv,1,0,1,§2,-Styreleder i Norsk Friluftsliv (ingen godtgjørelse).
 oslo og omland friluftsråd,Oslo og omland friluftsråd,1,0,1,§2,"Oslo og omland friluftsråd, representant til årsmøtet"
 samarbeidsrådet for oslo og akershus regional plan areal og transport,Samarbeidsrådet for Oslo og Akershus Regional plan Areal og transport,1,0,1,§2,"Samarbeidsrådet for Oslo og Akershus Regional plan Areal og transport, leder"
 vannområdee morsa,Vannområdee Morsa,1,0,1,§2,"Vannområdee Morsa, representant i vannområdeutvalget"
+ks viken fylkesstyre,KS Viken fylkesstyre,1,0,1,§2,"KS Viken fylkesstyre, vararepresentant"
+ks hovedstyre,KS hovedstyre,1,0,1,§2,"KS hovedstyre, vararepresentant"
 dnb asa,DNB ASA,1,0,1,§9,DNB ASA 1364 aksjer
+olav sandvik invest as,Olav Sandvik Invest AS,1,0,1,§9,"Olav Sandvik Invest AS, 252 aksjer"
 city bygg,City Bygg,1,0,1,§2,"City Bygg, styreleder, lønnet"
 grenland familiekontor,Grenland Familiekontor,1,0,1,§2,"Grenland Familiekontor, styreleder, lønnet"
 skien næringsfond,Skien Næringsfond,1,0,1,§2,"Skien Næringsfond, styremedlem, lønnet"
@@ -1535,6 +1895,9 @@ noregs musikkorps forbund hordaland,Noregs Musikkorps Forbund Hordaland,1,0,1,§
 stiftinga kystkultur no,Stiftinga Kystkultur.no!,1,0,1,§2,Styreleiar i Stiftinga Kystkultur.no! (løna)
 brannkassa gjensidige nord odal,"Brannkassa, Gjensidige Nord-Odal",1,1,1,§2,"Nestleder i Brannkassa, Gjensidige Nord-Odal. Godtgjørelse. Fram til 11.10.23."
 indre østfold andebu og nord odal gjensidig brannkasse,"Indre Østfold, Andebu og Nord-Odal Gjensidig Brannkasse",1,1,1,§2,"Vararepresentant til styret i Indre Østfold, Andebu og Nord-Odal Gjensidig Brannkasse."
+gir glåmdal interkommunale renovasjon,GIR (Glåmdal interkommunale renovasjon),1,0,1,§2,"Medlem representantskap GIR (Glåmdal interkommunale renovasjon) fram til 04.10.21, møtegodtgjørelse."
+nord odal,Nord-Odal,1,0,1,§2,"Ordfører i Nord-Odal fram til 04.10.21, folkevalgtgodtgjøring fram til da."
+revisjon øst iks,"Revisjon øst, IKS",1,0,1,§2,"Medlem representantskap Revisjon øst, IKS, fast godtgjøring fram til ny blir valgt."
 gavlasjåstulens venner,Gavlasjåstulens venner,1,0,1,§2,-Styremedlem i Gavlasjåstulens venner (ingen godtgjørelse).
 godviljån,Godviljån,1,0,1,§3,samt er med i sameiget i fjelleiendommen Godviljån i Hjartdal kommune med 3 andre
 roe,Roe,1,0,1,§3,Jeg eier en gård som heter Roe i Notodden kommune hvor vi leier ut jorda men drifter skog selv
@@ -1548,6 +1911,7 @@ tekna holding asa,Tekna Holding ASA,1,1,1,§9,Tekna Holding ASA. 3 aksjer.
 grønn ungdom,Grønn Ungdom,1,1,1,§2,Politisk nestleder i Grønn Ungdom. Godtgjort per måned mellom 25.01.23 - dd. Avslutter i vervet 29. november 2025.
 norsk arbeidsmandsforbund,Norsk Arbeidsmandsforbund,1,0,1,§5,"Permisjon fra Norsk Arbeidsmandsforbund, ulønnet"
 trøndelag ap,Trøndelag Ap,1,0,1,§4,Fylkestingsrepresentant Trøndelag Ap - lønnet 20%
+hege skjæran as,Hege Skjæran AS,1,0,1,§2,Styremedlem i Hege Skjæran AS. Ingen godtgjørelse.
 enkeltmannsforetaket bjørnar skjæran,enkeltmannsforetaket Bjørnar Skjæran,1,1,1,§3,"Gårdbruker og selvstendig næringsdrivende, enkeltmannsforetaket Bjørnar Skjæran"
 olso høyre,Olso Høyre,1,0,1,§2,Nestleder Olso Høyre. Ulønnet.
 deloitte norge,Deloitte Norge,1,0,1,§4,Ansatt i Deloitte Norge. Heltid.
@@ -1555,11 +1919,12 @@ microsoft corporation,Microsoft Corporation,1,0,1,§9,Aksjer i Microsoft Corpora
 fns høynivåpanel for flerdimensjonal sårbarhetsindeks for sids land,FNs høynivåpanel for flerdimensjonal sårbarhetsindeks for SIDS-land,1,1,1,§2,"Leder av FNs høynivåpanel for flerdimensjonal sårbarhetsindeks for SIDS-land, 2022 - (ubetalt)2024"
 global citizen,Global Citizen,1,1,1,§2,"Styremedlem i Global Citizen, 2022 - (ubetalt) -2025"
 the global fund til bekjempelse av malaria tuberkulose og aids,"The Global Fund (til bekjempelse av Malaria, tuberkulose og AIDS)",1,1,1,§2,"Fra 29. oktober 2026 styreleder The Global Fund (til bekjempelse av Malaria, tuberkulose og AIDS) - lønnet."
+rogaland arbeiderparti,Rogaland Arbeiderparti,1,0,1,§2,Leder Rogaland Arbeiderparti
 intermedium as,Intermedium AS,1,0,1,§4,Medieanalytiker Intermedium AS (avsluttet)
 øya festivalen,Øya Festivalen,1,0,1,§4,Øya Festivalen 2014 (engasjement)
+ulli holding as,Ulli Holding AS,1,0,1,§2,"Styremedlem Ulli Holding AS (Org. nummer 923 073 825), ikke godtgjørelse."
 bdo advokater as,BDO Advokater AS,1,0,1,§4,"Advokatfullmektig, BDO Advokater AS"
 vestsmøla eiendom as,Vestsmøla Eiendom AS,1,0,1,§9,"Vestsmøla Eiendom AS (Org. nummer 915 263 011), aksjeselskap, 2 aksjer"
-nordland,Nordland,1,1,1,§2,Er fylkestingrepresentant i Nordland (møtegodtgjørelse). Jeg har meldt forfall til det fylkestinget som er i denne perioden (desember 2026).
 rana kommune,Rana kommune,1,1,1,§2,Varaordfører i Rana kommune på 7.ende året. 100% stilling (godtgjørelse). Har søkt om permisjon for perioden jeg skal være vara på Stortinget og skal ikke ha godtgjørelse fra kommunen i denne perioden (3.11-18.12.26).
 lea bank ab,Lea Bank AB,1,1,1,§9,"Lea Bank AB, 1135 aksjer"
 thor medical asa,Thor Medical ASA,1,1,1,§9,"Thor Medical ASA, 465 aksjer"
@@ -1576,17 +1941,18 @@ valgstyret i bergen kommune,Valgstyret i Bergen kommune,1,0,1,§2,"Valgstyret i 
 vestnorsk jazzsenter,Vestnorsk Jazzsenter,1,0,1,§2,"Vestnorsk Jazzsenter, styret for stiftelsen, varamedlem, lønnet"
 dr wiesener as,Dr. Wiesener AS,1,0,1,§9,Dr. Wiesener AS - 20 aksjer
 staahle consulting,Staahle Consulting,1,1,1,§3,Eier av et ENK Staahle Consulting registrert i Brønnøysund.
+gjesdal,Gjesdal,1,0,1,§2,Kommunestyret i Gjesdal. (Ble fast representant høst 2021 etter at et medlem meldte flytting). Godtgjørelse per møte.
 bataroyes invest as,BataRoyes Invest AS,1,0,1,§9,100 % av aksjene i BataRoyes Invest AS
 tiurlia hytteforening,Tiurlia hytteforening,1,1,1,§2,Styreleder Tiurlia hytteforening (ulønnet)
 stiftelsen haugesjøen,stiftelsen Haugesjøen,1,0,1,§2,Styremedlem i stiftelsen Haugesjøen
 stiftelsen kortanes,stiftelsen Kortanes,1,0,1,§2,og stiftelsen Kortanes
-apotek1 norge as,Apotek1 Norge AS,1,0,1,§5,"Jeg er ansatt som, men har permisjon fra stilling som regionsjef i Apotek1 Norge AS."
 eli lilly norge as,Eli Lilly Norge AS,1,0,1,§6,"Jeg er ansatt som Nordic Public Affairs Associate Director i Eli Lilly Norge AS, jeg tiltrer i stillingen 1/10 2025"
 domkirkens barnehage as,Domkirkens barnehage AS,1,1,1,§2,Styremedlem i Domkirkens barnehage AS. Ulønnet.
 domkirkens menighetspleie,Domkirkens menighetspleie,1,1,1,§2,Styremedlem i Domkirkens menighetspleie. Ulønnet.
 st hanshaugen velforening,St.Hanshaugen velforening,1,1,1,§2,Nestleder i St.Hanshaugen velforening. Ulønnet
 støttegruppa i tromsø,Støttegruppa i Tromsø,1,1,1,§2,Styrets leder i Støttegruppa i Tromsø. Ulønnet.
 støttesenteret mot incest og seksuelle overgrep,Støttesenteret mot incest og seksuelle overgrep,1,1,1,§2,"Varamedlem i styret for Støttesenteret mot incest og seksuelle overgrep. Har trådt ut av vervet i 2025, men det er ikke registrert ennå. Har vært lønnet med møtegodtgjørelse."
+eam solar energeia,EAM Solar/Energeia,1,0,1,§9,EAM Solar/Energeia (258)
 statistisk sentralbyrås forskningsavdeling,Statistisk Sentralbyrås forskningsavdeling,1,1,1,§5,"Permisjon siden 1990 fra stilling som førstekonsulent i Statistisk
 Sentralbyrås forskningsavdeling."
 sikkerhetskonferansen i münchen,Sikkerhetskonferansen i München,1,0,1,§6,Avtale om utsatt tiltredelse som leder for Sikkerhetskonferansen i München.
@@ -1594,18 +1960,22 @@ tinkern as,Tinkern AS,1,1,1,§9,Tinkern AS (Org. nr. 933 589 811). Eier 100 %. S
 andøya space education,Andøya Space Education,1,0,1,§2,"Rådet til Andøya Space Education, vara (ingen godtgjørelse)"
 norsk hestesenter,Norsk Hestesenter,1,0,1,§2,"Styreleder Norsk Hestesenter, oppnevnt av LMD 2025-2029 (78 000 kr godtgjørelse/år)"
 valdres sommersymfoni norsk ressurssenter for klassisk musikk,Valdres Sommersymfoni/Norsk Ressurssenter for Klassisk Musikk,1,0,1,§2,Styremedlem Valdres Sommersymfoni/Norsk Ressurssenter for Klassisk Musikk (godtgjørelse ved møter)
+grimåsskogen barnehage,Grimåsskogen barnehage,1,0,1,§2,Styreleder Grimåsskogen barnehage (ingen godtgjørelse)
+likestillingssenteretet stiftelsen kvinneuniversitetet,Likestillingssenteretet/Stiftelsen Kvinneuniversitetet,1,0,1,§2,"Rådet Likestillingssenteretet/Stiftelsen Kvinneuniversitetet, medlem (godtgjørelse ved møter)"
+senterpartiets studieforbund,Senterpartiets Studieforbund,1,0,1,§2,Styreleder for Senterpartiets Studieforbund 2020-2022 (godtgjørelse ved møter)
+voksenopplæringsforbundet,Voksenopplæringsforbundet,1,0,1,§2,Medlem av Styret i Voksenopplæringsforbundet 2021-2023 (godtgjørelse ved møter)
 valdres avløsertjenester as,Valdres Avløsertjenester AS,1,0,1,§4,"Timebasert Landbruksavløser, Valdres Avløsertjenester AS"
 beito nærings og grendahus sa,Beito nærings- og grendahus SA,1,0,1,§9,1 aksje i Beito nærings- og grendahus SA
+borettslaget alta vest,borettslaget Alta Vest,1,0,1,§2,"Styremedlem i borettslaget Alta Vest som jeg bor i.
+Honoreres etter deltakelse i møter."
 sør øst politidistrikt,Sør-Øst politidistrikt,1,1,1,§5,"Avtale om permisjon med arbeidsgiver Sør-Øst politidistrikt ut stortingsperioden (2025-2029), men ingen avtale om økonomisk karakter."
 lo ap,LO-AP,1,1,1,§2,Medlem av Samarbeidskomiteen LO-AP (ulønnet)
 samak,SAMAK,1,1,1,§2,Leder SAMAK (ulønnet)
 sauda folkets hus as,Sauda Folkets Hus AS,1,1,1,§9,Aksje i Sauda Folkets Hus AS (1 aksje)
-norsk vann,Norsk Vann,1,1,1,§2,Valgt medlem i samfunnskomiteen i Norsk Vann (ikke lønna).
 internasjonalt forum i oslo arbeiderparti,Internasjonalt Forum i Oslo Arbeiderparti,1,1,1,§2,"Leder i Internasjonalt Forum i Oslo Arbeiderparti, org. nr. 884060362 - ulønnet"
 schultzehaugen vel,Schultzehaugen Vel,1,0,1,§2,"Styremedlem i Schultzehaugen Vel, org nr. 887399492 - lønnet."
 sparebankstiftelsen sparebanken norge,Sparebankstiftelsen Sparebanken Norge,1,1,1,§2,Styremedlem i Sparebankstiftelsen Sparebanken Norge. Vervet er honorert.
-stranda kommune,Stranda kommune,1,1,1,§2,Kommunestyret i Stranda kommune -betalt verv
-torggården butikkdrift as,Torggården Butikkdrift AS,1,1,1,§2,Styremedlem Torggården Butikkdrift AS (ikke lønnet)
+svorka holding as,Svorka Holding AS,1,0,1,§2,Styremedlem i Svorka Holding AS - betalt verv
 hommelvik musikkorps,Hommelvik Musikkorps,1,1,1,§2,Revisor Hommelvik Musikkorps (ikke godtgjørelse).
 malvik senterparti,Malvik Senterparti,1,1,1,§2,Revisor Malvik Senterparti (ikke godtgjørelse).
 stiftelsen rørosmuseet,Stiftelsen Rørosmuseet,1,1,1,§2,Styremedlem Stiftelsen Rørosmuseet (møtegodtgjørelse).
@@ -1623,9 +1993,8 @@ Godtgjørelse, men ikke i perioden som stortingsrepresentant."
 hunt ntnu,HUNT/NTNU,1,1,1,§4,100 % HUNT 5 koordinator ved HUNT/NTNU. Permisjon uten lønn fra denne jobben i de tilfeller jeg er innkalt som vara.
 sør østerdal interkommunale politiske råd søipr,Sør-Østerdal Interkommunale Politiske Råd (SØIPR),1,1,1,§2,"Representantskapsmedlem, Sør-Østerdal Interkommunale Politiske
 Råd (SØIPR). Lønnet."
+sør østerdal interkommunale renovasjonsselskap søir iks,Sør-Østerdal Interkommunale Renovasjonsselskap (SØIR IKS),1,0,1,§2,"Representantskapsmedlem, Sør-Østerdal Interkommunale Renovasjonsselskap (SØIR IKS). Lønnet."
 sør østerdal næringshage,Sør-Østerdal Næringshage,1,1,1,§4,"Bedriftsrådgiver, Sør-Østerdal Næringshage. Lønnet."
-mensa oslo,Mensa Oslo,1,0,1,§2,Styreleder i Mensa Oslo - ikke lønnet
-inin analytics,Inin Analytics,1,0,1,§4,100 % stilling i Inin Analytics - en del av Inin Group
 ks fylkesmøtet østfold,KS fylkesmøtet Østfold,1,1,1,§2,Medlem i KS fylkesmøtet Østfold (ikke honorar).
 movar iks,Movar IKS,1,1,1,§2,Andre vara i styret Movar IKS (ingen godtgjørelse)
 sameiet skoggata 10,Sameiet Skoggata 10,1,1,1,§2,Styreleder Sameiet Skoggata 10 (godtgjørelse).
@@ -1641,14 +2010,10 @@ digdir,Digdir,1,1,1,§5,Permisjon uten lønn fra Digdir i de periodene jeg møte
 nærøysund,Nærøysund,1,0,1,§2,"Representant Nærøysund kommunestyre, møtegodtgjørelse."
 sbanken,SBanken,1,0,1,§9,SBanken 15 stk
 stiftelsen fritt ord,stiftelsen Fritt Ord,1,0,1,§2,"**2025, høst: Styremedlem i stiftelsen Fritt Ord. Godtgjørelse mottas."
-aftenposten,Aftenposten,1,0,1,§3,"**Fra juni 2015 til mars 2019: Honorar for gjestekommentarer i Aftenposten, kr 6000,- per artikkel. Deler av honoraret er gitt til Care."
 litteraturhuset,Litteraturhuset,1,0,1,§3,"**29. januar 2025: Honorar for å intervjue forfatter Neige Sinno om bokutgivelsen """"""""""""""""""""""""""""""""Trist Tiger"""""""""""""""""""""""""""""""" foran et publikum på Litteraturhuset."
-monkberry,Monkberry,1,0,1,§3,**Kontrakt inngått 19. juni 2014 med tv-produksjonsselskapet Monkberry om å utvikle og spille inn 3 episoder av nytt programkonsept som ble sendt på NRK. Honorar oversteg 50.000 kr.
-nordisk banijay,Nordisk Banijay,1,0,1,§3,"**Deltaker på """"""""""""""""""""""""""""""""Skal vi danse"""""""""""""""""""""""""""""""", produsert av Nordisk Banijay og sendt på TV 2 høsten 2023. Honorar utbetalt i sin helhet direkte til Stiftelsen Ingrid Aunes Minnefond."
-sr bank,SR-Bank,1,0,1,§3,**19. november 2015: Honorar for tale ved SR-Bank sin Årsmiddag. Honoraret er utbetalt direkte til Flyktninghjelpen.
-seefood tv,Seefood TV,1,0,1,§3,"**Deltaker på """"""""""""""""""""""""""""""""Huskestue"""""""""""""""""""""""""""""""", produsert av Seefood TV, sendes på TV2 høsten 2024. Honorar utbetalt i sin helhet direkte til Stiftelsen Ingrid Aunes Minnefond."
 tvnorge discovery,TVNorge/Discovery,1,0,1,§3,"**Deltaker på """"""""""""""""""""""""""""""""Alle mot Alle"""""""""""""""""""""""""""""""" høsten 2024, sendes på TVNorge/Discovery 2025. Honorar utbetalt i sin helhet direkte til organisasjonen Leger uten grenser."
-tajik media,Tajik Media,1,0,1,§3,**Enkeltmannsforetak Tajik Media. Foredrag/ tekster. Siste utbetaling i 2015. Tajik Media ble lagt ned i 2019.
+enkeltmannsforetaket tajik media,Enkeltmannsforetaket Tajik Media,1,0,1,§3,"**Enkeltmannsforetaket Tajik Media. Holder diverse foredrag/skriver
+tekster. """"""""""""""""""""""""""""""""(Siste utbetaling i 2015)"""""""""""""""""""""""""""""""" **Tajik Media ble lagt ned i 2019."
 advokatselskapet haavind,advokatselskapet Haavind,1,0,1,§6,06.02.2025: Inngått arbeidsavtale med advokatselskapet Haavind som advokatfullmektig og senior counsel. Oppstart 11. august 2025.
 øre vil sa,Øre Vil SA,1,1,1,§2,1. vara i styret til Øre Vil SA - ulønna
 hoegh autoliners as,Hoegh Autoliners AS,1,1,1,§9,"13.01.2026    Salg      Hoegh Autoliners              AS                               230        102,5"
@@ -1663,24 +2028,27 @@ norsk sykepleierforbund,Norsk Sykepleierforbund,1,1,1,§4,Ansatt i 100 % som sen
 ekebergveien 1 as,Ekebergveien 1 AS,1,0,1,§2,Styremedlem Ekebergveien 1 AS (godtgjørelse).
 kong olav vs minnefond danmark,"Kong Olav Vs Minnefond, Danmark",1,0,1,§2,"Styremedlem Kong Olav Vs Minnefond, Danmark (ikke honorert)."
 oslo kommunes,Oslo kommunes,1,0,1,§2,Leder av Oslo kommunes karanteneutvalg (godtgjørelse).
-stiftelsen oslo hospital,Stiftelsen Oslo Hospital,1,0,1,§2,Leder av styret i Stiftelsen Oslo Hospital (godtgjørelse).
 tiger eiendomskompetanse,Tiger Eiendomskompetanse,1,0,1,§2,Styremedlem Tiger Eiendomskompetanse (ikke honorert).
+kong olav vs fond danmark,"Kong Olav Vs fond, Danmark",1,0,1,§2,"Medlem av Kong Olav Vs fond, Danmark (ingen godtgjørelse)"
+nordisk investeringsbank,Nordisk Investeringsbank,1,0,1,§2,Kontrollkomiteen Nordisk Investeringsbank (godtgjørelse)
+tiger næringsmegling,Tiger næringsmegling,1,0,1,§2,Styremedlem Tiger næringsmegling (godtgjørelse)
 tetzschner enk,Tetzschner ENK,1,0,1,§3,Enkeltpersonforetak Tetzschner ENK
+advokatfellesskapet tetzschner co,Advokatfellesskapet Tetzschner & Co.,1,0,1,§3,Advokatfellesskapet Tetzschner & Co. Passiv advokatbevilling.
+tetco advokatfirma a s,Tetco Advokatfirma A/S,1,0,1,§9,Tetco Advokatfirma A/S
 barney holding as,Barney Holding AS,1,0,1,§2,Barney Holding AS (styremedlem)
 rødts stortingssekretariat,Rødts stortingssekretariat,1,0,1,§4,"Permisjon fra stilling i Rødts stortingssekretariat (ingen lønn under
 permisjon)."
 dose as,Dose AS,1,0,1,§9,"Dose AS 33,3 %"
 krigensborg holding as,Krigensborg Holding AS,1,0,1,§9,"Krigensborg Holding AS 33,3 %"
 stopp en halv as,Stopp en halv AS,1,0,1,§9,"Stopp en halv AS 33,3 %"
-astero as,Astero AS,1,0,1,§2,Astero AS - godtgjøres via fylkeskommunens godtgjøring
-molde,Molde,1,0,1,§2,Molde folkevalgt i kommunestyre og folkevalgt - godgjøres
-molde kino as,Molde Kino AS,1,0,1,§2,Molde Kino AS - godtgjøres via kommunestyrets godtgjøring
-molde kommune,Molde Kommune,1,0,1,§4,Molde Kommune - Lektor og rådgiver på Bergmo ungdomsskole (100% stilling)
 bodø høyre,Bodø Høyre,1,1,1,§2,Medlem av styret i Bodø Høyre. Ulønnet
 enkeltpersonforetaket thor bård ludvig thorheim,Enkeltpersonforetaket Thor Bård Ludvig Thorheim,1,1,1,§3,Enkeltpersonforetaket Thor Bård Ludvig Thorheim. Foretaket er avviklet.
 thor as,Thor AS,1,1,1,§9,Som tidligere rapportert var jeg 100% eier av Thor AS. Det var et tomt AS uten verdier. Sent i 2024 overdro jeg selskapet til en annen eier og er dermed ikke lenger eier av noe AS eller noe annet selskap.
 lindesnespride undergruppe til fri agder,Lindesnespride undergruppe til FRI Agder,1,0,1,§2,Styremedlem i Lindesnespride undergruppe til FRI Agder. Ubetalt.
-dnb teknologi a,DNB Teknologi A,1,0,1,§9,DNB Teknologi A
+south african norwegian association sana,South African Norwegian Association: SANA,1,0,1,§2,"Styremedlem i South African Norwegian Association: SANA.
+Ubetalt."
+sameiet palle rosenkrantzgate 15,sameiet Palle Rosenkrantzgate 15,1,0,1,§2,Styremedlem sameiet Palle Rosenkrantzgate 15. Ubetalt.
+sørlandsadvokatene da,Sørlandsadvokatene DA,1,0,1,§5,Avtale om permisjon fra stilling som advokat hos Sørlandsadvokatene DA. Ingen lønnsutbetaling eller pensjon- og velferdsrettigheter.
 holberg global a,Holberg Global A,1,0,1,§9,Holberg Global A
 holberg norden a,Holberg Norden A,1,0,1,§9,Holberg Norden A
 norne aksje,NORNE Aksje,1,0,1,§9,NORNE Aksje
@@ -1695,14 +2063,17 @@ black box teater,Black Box teater,1,0,1,§2,"Styremedlem i Black Box teater fra 
 norsk publikumsutvikling,Norsk Publikumsutvikling,1,0,1,§2,Styreleder i Norsk Publikumsutvikling fra juli 2024. Mottar møtegodtgjørelse.
 kompani lauritzen,Kompani Lauritzen,1,0,1,§3,"Deltakelse i Kompani Lauritzen vår 2025, honorar mottas."
 trettebergstuen,Trettebergstuen,1,0,1,§3,"Enkeltpersonsforetak Trettebergstuen, DJ- virksomhet."
+trettebergstuen dj virksomhet,"Trettebergstuen, DJ- virksomhet",1,0,1,§3,"Enkeltpersonsforetak Trettebergstuen, DJ- virksomhet."
+nexico as,Nexico As,1,0,1,§3,"Deltakelse på quizprogrammet """"""""""""""""""""""""""""""""Alle Mot Alle"""""""""""""""""""""""""""""""" produsert av Nexico
+As, i juni 2021. Mottok honorar på 80 kroner."
 foreningen norden norge,Foreningen Norden Norge,1,1,1,§2,Styreleder i Foreningen Norden Norge (oktober 2020). Ikke honorar.
 likestillingssenteret,Likestillingssenteret,1,1,1,§2,"Rådsmedlem hos Likestillingssenteret. Ulønnet. (Rådet kommer med innspill til videre arbeid og strategi, velger nye styremedlemmer og fastsetter styrets godtgjørelse)"
 stiftelsen norden,Stiftelsen Norden,1,1,1,§2,Styremedlem i Stiftelsen Norden (oktober 2020). Ikke honorar.
 raumnes as,Raumnes AS,1,1,1,§9,Aksje i Raumnes AS (Eierandel: mindre enn 1 %)
-etrinell,Etrinell,1,0,1,§9,"Etrinell - antall 2000 - verdi 0,00 - utbytte 1500,00 (2022)"
-snowcastle games,SnowCastle Games,1,0,1,§9,"SnowCastle Games - antall 130 - verdi 13 827, Utbytte 0,00"
-vestfjorden vann og avløp,Vestfjorden Vann og Avløp,1,0,1,§9,"Vestfjorden Vann og Avløp - 1 aksje - verdi 11, 075,88"
+viken,Viken,1,0,1,§2,"Fylkestingsrepresentant i Viken, (permisjon)."
+utenriksdepartementet,utenriksdepartementet,1,0,1,§4,Permisjon fra stilling i utenriksdepartementet.
 vestfjorden vann og avløp 10 b aksjer,Vestfjorden Vann og avløp 10 (B-aksjer),1,0,1,§9,"Vestfjorden Vann og avløp 10 (B-aksjer) - verdi 110 758, 76"
+sparebank 1 midt norge,Sparebank 1 Midt-Norge,1,0,1,§2,Nestleder i representantskapet for Sparebank 1 Midt-Norge - møtegodtgjørelse.
 folkets hus sa,Folkets Hus SA,1,1,1,§2,Styreleder i Folkets Hus SA. Honoreres
 havparken as,Havparken AS,1,1,1,§2,Styreleder i Havparken AS. Honoreres
 havparken eiendom,Havparken Eiendom,1,1,1,§2,Styreleder Havparken Eiendom. Honoreres ikke
@@ -1725,6 +2096,8 @@ magda sævik stiftelse,Magda Sævik Stiftelse,1,1,1,§2,- Styremedlem Magda Sæv
 sunnmøre begravelsebyrå as,Sunnmøre Begravelsebyrå AS,1,1,1,§2,- Styreleder Sunnmøre Begravelsebyrå AS (ulønnet).
 giske kommunestyre,Giske kommunestyre,1,1,1,§4,-Giske kommunestyre: Godtgjørelse som varaordfører fram til søknad om fritak fra varaordfører blei vedtatt 23.oktober 2025. Jeg får godtgjørelse pr kommunestyret jeg deltar på etter 23.oktober 2025.
 næringsforeningen i ålesundregionen,Næringsforeningen i Ålesundregionen,1,1,1,§6,Næringsforeningen i Ålesundregionen - Søkt permisjon for inntil 50% prosjektstilling i Næringsforeninga fra oktober 2025 til september 2029.
+lillestrøm kajakklubb,Lillestrøm Kajakklubb,1,0,1,§2,Styremedlem i Lillestrøm Kajakklubb. Ingen godtgjørelse.
+senter borettslag,Senter Borettslag,1,0,1,§2,Styreleder i Senter Borettslag. Årlig godtgjørelse.
 aust agder utviklings og kompetansefond,Aust-Agder utviklings- og kompetansefond,1,0,1,§2,"Styremedlem i Aust-Agder utviklings- og kompetansefond.
 Godtgjørelse."
 samarbeidende kraftfylke,Samarbeidende Kraftfylke,1,0,1,§2,Styremedlem i Samarbeidende Kraftfylke. Godtgjørelse.
@@ -1733,8 +2106,12 @@ dnb bank asa,DNB BANK ASA,1,0,1,§9,04.03.2025   Salg     DNB BANK ASA          
 europris asa,Europris ASA,1,0,1,§9,17.04.2024   Kjøp     Europris ASA                   ASA                0   1000     70579
 høland og setskog sparebank,HØLAND OG SETSKOG SPAREBANK,1,0,1,§9,HØLAND OG SETSKOG SPAREBANK 1 121 Egenkapitalbevis
 orkla asa a aksjer,ORKLA ASA A-AKSJER,1,0,1,§9,ORKLA ASA A-AKSJER 2 000 Aksjer
-otovo asa,OTOVO ASA,1,0,1,§9,OTOVO ASA 25 000 Aksjer
 volue asa,Volue ASA,1,0,1,§9,01.11.2024   Salg     Volue ASA                      ASA                0  4000     168000
+storebrand asa ordinære,STOREBRAND ASA ORDINÆRE,1,0,1,§9,STOREBRAND ASA ORDINÆRE 1 000 Aksjer
+lerøy seafood group asa asa,LERØY SEAFOOD GROUP ASA ASA,1,0,1,§9,10.01.2024   Salg       LERØY SEAFOOD GROUP ASA ASA                           0     500       21 701
+nia,NIA,1,0,1,§2,Styremedlem NIA - ingen godtgjørelse
+telemarksforskning,Telemarksforskning,1,0,1,§2,Styremedlem Telemarksforskning - ingen godtgjørelse
+ungt entreprenørskap vestfold og telemark,Ungt Entreprenørskap Vestfold og Telemark,1,0,1,§2,Styremedlem Ungt Entreprenørskap Vestfold og Telemark - ingen godtgjørelse
 krydder kommunikasjon,Krydder Kommunikasjon,1,1,1,§5,Pensjonsopptjening i Krydder Kommunikasjon
 spenn technology a s,Spenn Technology A/S,1,1,1,§9,350 aksjer i Spenn Technology A/S (notert på Københavnbørsen)
 bjørby gård,Bjørby gård,1,1,1,§3,"Enkeltpersonforetak tilknyttet drift av Bjørby gård, Stange kommune."
@@ -1763,7 +2140,14 @@ solveig vik consulting,Solveig Vik Consulting,1,1,1,§3,Et enkeltpersonforetak v
 toppfotball kvinner,Toppfotball Kvinner,1,1,1,§2,"Styremedlem i Toppfotball Kvinner for perioden 2026-2028. Ikke
 lønnet, men i vervet som styremedlem i Toppfotball Kvinner
 inkluderes et årlig abonnement på TV2 Play."
+klanen vålerengens idrettsforenings uavhengige supporteres klubb,"Klanen, Vålerengens idrettsforenings uavhengige supporteres klubb",1,0,1,§2,"Varamedlem til styret i Klanen, Vålerengens idrettsforenings uavhengige supporteres klubb. Ulønnet."
+arbeidernes ungdomsfylking auf,Arbeidernes Ungdomsfylking (AUF),1,0,1,§2,Sentralstyremedlem - Arbeidernes Ungdomsfylking (AUF)
+barne og ungdomsorganisasjonene i oslo ungorg,Barne- og Ungdomsorganisasjonene i Oslo (UngOrg),1,0,1,§4,Organisasjons- og arrangementsrågiver i Barne- og Ungdomsorganisasjonene i Oslo (UngOrg). 50 %
 halden arbeid og vekst,Halden arbeid og vekst,1,1,1,§2,"Varamedlem Halden arbeid og vekst, ikke godtgjørelse."
+halden,Halden,1,0,1,§2,"Representant i Kommunstyre Halden, møtegodtgjørelse."
+legat til beste for barn og unge i halden,Legat til beste for barn og unge i Halden,1,0,1,§2,"Styreleder Legat til beste for barn og unge i Halden, ikke godtgjørelse, følger hovedutvalgslederrollen."
+sponvika vel,Sponvika Vel,1,0,1,§2,"Styremedlem Sponvika Vel, ikke godtgjørelse."
+stiftelsen legat til beste for eldreboliger i halden,Stiftelsen legat til beste for eldreboliger i Halden,1,0,1,§2,"Styreleder Stiftelsen legat til beste for eldreboliger i Halden, ikke godtgjørelse, følger hovedutvalgslederrollen."
 nord trøndelag radiobjellelag,Nord-Trøndelag Radiobjellelag,1,0,1,§2,Styreleder i Nord-Trøndelag Radiobjellelag - ulønnet.
 nord trøndelag sau og geit,Nord-Trøndelag Sau og Geit,1,0,1,§2,Nestleder i Nord-Trøndelag Sau og Geit - ulønnet.
 snåsa småbrukarlag,Snåsa Småbrukarlag,1,0,1,§2,Leder i Snåsa Småbrukarlag - ulønnet.
@@ -1785,7 +2169,7 @@ fagforbundet helse sosial og velferd oslo,"Fagforbundet Helse, Sosial og Velferd
 velferdsetaten oslo kommune,Velferdsetaten Oslo kommune,1,0,1,§4,Sosialkonsulent Velferdsetaten Oslo kommune.
 flerkulturelt råd moss,"Flerkulturelt Råd, Moss",1,1,1,§2,"Leder, Flerkulturelt Råd, Moss (godtgjøring pr møte)"
 moss havn kf,Moss havn KF,1,1,1,§2,"Styremedlem, Moss havn KF (godtgjøring pr møte)"
-pling eiendom as,Pling Eiendom AS,1,0,1,§9,"20.03.2025    Salg      Pling Eiendom AS                AS                       33,34  1000     5800000"
+moss,Moss,1,0,1,§2,Medlem Moss kommunestyre (godtgjøring pr møte)
 alstahaug idrettsråd,Alstahaug idrettsråd,1,0,1,§2,Vara i Alstahaug idrettsråd. Ulønnet
 folkeaksjonen for sandnessjøen sykehus,Folkeaksjonen for Sandnessjøen sykehus,1,0,1,§2,Leder for Folkeaksjonen for Sandnessjøen sykehus. Ulønnet.
 studiesenter rkk ytre helgeland,Studiesenter RKK Ytre Helgeland,1,0,1,§4,"Daglig leder for Studiesenter RKK Ytre Helgeland. For kommunene Herøy, Leirfjord, Alstahaug, Dønna, Træna, Nesna og Lurøy - interkommunalt oppgavefelleskap."
@@ -1814,6 +2198,6 @@ kunstsentrene i norge kin,Kunstsentrene i Norge (KiN),1,0,1,§2,- Eksternt varas
 kommunikasjonsforeningen i agder,Kommunikasjonsforeningen i Agder,1,0,1,§2,Styremedlem i Kommunikasjonsforeningen i Agder. Ulønnet.
 manifest tankesmie,Manifest tankesmie,1,0,1,§2,"Styremedlem i Manifest tankesmie, ikke honorert."
 scenekunstbruket,Scenekunstbruket,1,0,1,§2,"Styremedlem i Scenekunstbruket, honorert."
-eget borettslag,eget borettslag,1,0,1,§2,"(Ikke møtende) vara i styret i eget borettslag, ikke honorert."
+stiftelsen foreningen norden,Stiftelsen Foreningen Norden,1,0,1,§2,"Styremedlem i Stiftelsen Foreningen Norden, ikke honorert."
 highground øvstegård,Highground Øvstegård,1,0,1,§3,Innhaver av enkeltpersonsforetak Highground Øvstegård
 mitas as,Mitas AS,1,0,1,§9,"971 102 837 Scanvulk AS Daglig leder, eierskap via Mitas AS."

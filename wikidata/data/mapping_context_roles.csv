@@ -1,92 +1,108 @@
 role_key,role,n_disclosures,n_current,sections,example
-styremedlem,Styremedlem,318,138,§2 §4,Styremedlem Telemarkskanalen - Vestfold og Telemark Fylkeskommmue (honorar)
-medlem,Medlem,239,133,§2 §4,"Medlem fagligpolitisk samarbeidskomite, Vestfold Arbeiderparti - ikke honorar."
-styreleder,Styreleder,104,57,§2,Styreleder Gamle Bæreiavegen boligsameie (lønnet)
-leder,leder,91,51,§2 §4 §5 §6,samt møtehonorar og godtgjørelse 5% av ordførers lønn som leder av helse- og omsorgskomiteen
-varamedlem,Varamedlem,85,42,§2,Varamedlem Mandal Lavpris AS
-nestleder,Nestleder,41,20,§2 §4,Nestleder i Arbeiderpartiet (ulønnet).
-eier,Eier,36,19,§3,50% eier av Egeland & Andersen Holding AS sammen med kona Nina Bø Egeland
-forfatter,Forfatter,36,26,§3,"Inntekt fra bokutgivelse """"""""""""""""""""""""""""""""Snakk sant om livet"""""""""""""""""""""""""""""""". Boken min, """"""""""""""""""""""""""""""""Snakk sant om livet"""""""""""""""""""""""""""""""" kom ut i 2021. Fått honorar i 2021, 2022, 2023 og 2024"
-vara,Vara,34,16,§2,"Vara OKOS Telemark, honorar (permisjon uten lønn mens jeg møter på Stortinget)."
-ansatt,Ansatt,30,16,§4 §5 §6,Ansatt i Fremje AS.
-kommunestyrerepresentant,Kommunestyrerepresentant,25,13,§2,Kommunestyrerepresentant i Elverum kommune. Mottar møtehonorar
-vararepresentant,Vararepresentant,24,15,§2 §4,Vararepresentant for SV til bystyret i Trondheim (honorar)
-deltaker,Deltaker,21,8,§3 §4,Monster Entertainment AS 2020 TV-opptak
-fylkestingsrepresentant,Fylkestingsrepresentant,20,9,§2 §4,"Fylkestingsrepresentant Telemark fylkesting, godtgjort (permisjon uten lønn mens jeg møter på stortinget)."
-gruppeleder,Gruppeleder,20,9,§2 §4,Gruppeleder Akershus fylkesting - godtgjørelse.
-representant,Representant,20,11,§2,Representant Fylkesutvalget Møre og Romsdal Fylkeskommune
-daglig leder,Daglig leder,18,7,§2 §3 §4 §6,Daglig leder Hjartland AS (Ikke aktivt)
-foredragsholder,Foredragsholder,18,13,§3,"Holdt foredrag om akademisk skriving for HVL om kvelden, da jeg på kort varsel måtte møte som vararepresentant 30. mars."
-kommunestyremedlem,Kommunestyremedlem,13,4,§2,17.10.2023 - Kommunestyremedlem i Gran kommune. (godtgjørelse). Permisjon fra 1. november 2024.
-ordfører,Ordfører,11,4,§2 §4 §5,Ordfører i Sømna Kommune-Godtgjørelse
-bystyremedlem,Bystyremedlem,10,4,§2,"Bystyremedlem i Haugesund, godtgjøres."
+styremedlem,Styremedlem,408,138,§2 §4,Styremedlem Telemarkskanalen - Vestfold og Telemark Fylkeskommmue (honorar)
+medlem,Medlem,319,133,§2 §4,"Medlem fagligpolitisk samarbeidskomite, Vestfold Arbeiderparti - ikke honorar."
+styreleder,Styreleder,133,57,§2,Styreleder Gamle Bæreiavegen boligsameie (lønnet)
+leder,leder,115,51,§2 §4 §5 §6,samt møtehonorar og godtgjørelse 5% av ordførers lønn som leder av helse- og omsorgskomiteen
+varamedlem,Varamedlem,101,42,§2,Varamedlem Mandal Lavpris AS
+nestleder,Nestleder,63,20,§2 §4,"Nestleder, Vestfold Arbeiderparti"
+vara,Vara,45,16,§2,"Vara, Stiftelsen gamle Åsgårdstrand"
+eier,Eier,42,19,§2 §3,50% eier av Egeland & Andersen Holding AS sammen med kona Nina Bø Egeland
+forfatter,Forfatter,40,26,§3 §4,"Inntekt fra bokutgivelse """"""""""""""""""""""""""""""""Snakk sant om livet"""""""""""""""""""""""""""""""". Boken min, """"""""""""""""""""""""""""""""Snakk sant om livet"""""""""""""""""""""""""""""""" kom ut i 2021. Fått honorar i 2021, 2022, 2023 og 2024"
+ansatt,Ansatt,32,16,§4 §5 §6,Ansatt i Fremje AS.
+vararepresentant,Vararepresentant,30,15,§2 §4 §5,Vararepresentant for SV til bystyret i Trondheim (honorar)
+representant,Representant,30,11,§2,Representant Fylkesutvalget Møre og Romsdal Fylkeskommune
+kommunestyrerepresentant,Kommunestyrerepresentant,28,13,§2,Kommunestyrerepresentant i Elverum kommune. Mottar møtehonorar
+gruppeleder,Gruppeleder,27,9,§2 §4,Gruppeleder Akershus fylkesting - godtgjørelse.
+fylkestingsrepresentant,Fylkestingsrepresentant,25,9,§2 §4,"Fylkestingsrepresentant Telemark fylkesting, godtgjort (permisjon uten lønn mens jeg møter på stortinget)."
+foredragsholder,Foredragsholder,25,13,§3,"Holdt foredrag om akademisk skriving for HVL om kvelden, da jeg på kort varsel måtte møte som vararepresentant 30. mars."
+deltaker,Deltaker,23,8,§3 §4,Monster Entertainment AS 2020 TV-opptak
+daglig leder,Daglig leder,22,7,§2 §3 §4 §6,Daglig leder Hjartland AS (Ikke aktivt)
+kommunestyremedlem,Kommunestyremedlem,20,4,§2,"Kommunestyremedlem, Horten (honorert)"
+ordfører,Ordfører,16,4,§2 §4 §5,Ordfører i 4H Norge - ingen godtgjøring
+bystyremedlem,Bystyremedlem,13,4,§2,"Bystyremedlem i Haugesund, godtgjøres."
+formannskapsmedlem,Formannskapsmedlem,11,2,§2,"Formannskapsmedlem, Horten (honorert)"
+parlamentarisk nestleder,Parlamentarisk nestleder,10,6,§2,"Parlamentarisk nestleder i Arbeiderpartiets stortingsgruppe, lønnet."
 varaordfører,Varaordfører,10,5,§2 §4,Varaordfører i Ringerike kommune- lønnet
-folkevalgt,Folkevalgt,8,2,§2 §4,Folkevalgt Arendal kommune - bijobb.
-parlamentarisk nestleder,Parlamentarisk nestleder,7,6,§2,"Parlamentarisk nestleder i Arbeiderpartiets stortingsgruppe, lønnet."
-styreleiar,Styreleiar,7,2,§2 §3,Styreleiar av Olderveggen AS.
+styreleiar,Styreleiar,10,2,§2 §3,Styreleiar/DL L.K.Eskeland AS.
+folkevalgt,Folkevalgt,10,2,§2 §4,Folkevalgt Arendal kommune - bijobb.
+stilling,stilling,8,5,§4 §5 §6,"Jeg har permisjon fra min stilling i Integrerings- og mangfoldsdirektoratet f.o.m. 01.10.25 og for 4 år, med 3 mnd forvarsel hvis jeg ikke lenger er fast møtende vara og må tilbake til jobben."
+representantskapsmedlem,Representantskapsmedlem,8,1,§2,- Representantskapsmedlem i Glåmdal brannvesen IKS
+oppdragstaker,Oppdragstaker,8,1,§3 §4,"Oppdrag samlet hos Norsk Forfattersentrum overstiger 50.000 kroner i
+2021, 2022, 2023 og 2024."
+eierrepresentant,Eierrepresentant,8,0,§2,Eierrepresentant Filminvest
+parlamentarisk leder,Parlamentarisk leder,7,4,§2,Parlamentarisk leder (godtgjørelse)
+innehaver,Innehaver,7,4,§3,Innehaver av enkeltpersonforetak Vekstpartner Stig Abrahamsen
+advokat,advokat,7,3,§3 §4 §5,Har permisjon fra jobben som advokat i Advokatfirmaet Normann & Bjørnsen AS fra 1.januar 2020.
+fast medlem,Fast medlem,7,4,§2,"Fast medlem i Kommunestyret, Formannskapet og Administrasjonsutvalget i Holmestrand kommune."
+rådsmedlem,Rådsmedlem,7,2,§2,Rådsmedlem i SOS-barnebyer (ulønnet)
+leiar,Leiar,7,3,§2,"Leiar i nasjonal valkomite kulturskulerådet, mottek møtegodtgjerdsle og evt dekka reise"
 fylkeskommunens eierrepresentant,Fylkeskommunens eierrepresentant,7,0,§2,"Trøndelag Teater AS, Midt-Norsk Filmsenter AS, Filminvest AS, Kunsthall Trondheim AS, MiST AS, Museet-Midt IKS, KonSek IKS."
-innehaver,Innehaver,6,4,§3,Innehaver av enkeltpersonforetak Vekstpartner Stig Abrahamsen
-parlamentarisk leder,parlamentarisk leder,6,4,§2,"Senterpartiet, parlamentarisk leder, (godtgjørelse)."
-stilling,stilling,6,5,§4 §5,"Jeg har permisjon fra min stilling i Integrerings- og mangfoldsdirektoratet f.o.m. 01.10.25 og for 4 år, med 3 mnd forvarsel hvis jeg ikke lenger er fast møtende vara og må tilbake til jobben."
-advokat,advokat,6,3,§3 §4 §5,Har permisjon fra jobben som advokat i Advokatfirmaet Normann & Bjørnsen AS fra 1.januar 2020.
-formannskapsmedlem,Formannskapsmedlem,6,2,§2,Formannskapsmedlem og kommunestyremedlem i Gjøvik kommune
-ordførar,Ordførar,5,2,§2 §4 §5,Ordførar i Lindås kommune (lønna)
-gårdbruker,Gårdbruker,5,2,§3,"Gårdbruker, enkeltpersonforetak. Den daglige drift gjennomføres av ansatte."
+fylkestingsmedlem,Fylkestingsmedlem,6,1,§2 §4,Fylkestingsmedlem i Buskerud - lønnet
+nestleiar,Nestleiar,6,1,§2,Nestleiar i Kongshaug Musikkgymnas AS (ulønna)
+ordførar,Ordførar,6,2,§2 §4 §5,Ordførar i Lindås kommune (lønna)
+gårdbruker,Gårdbruker,6,2,§3,"Gårdbruker, enkeltpersonforetak. Den daglige drift gjennomføres av ansatte."
+medeier,Medeier,5,0,§3,Er medeier i Advokatfirmaet Normann & Bjørnsen AS.
+bokutgivelse,Bokutgivelse,5,0,§3,"Bokutgivelse: """"""""""""""""""""""""""""""""22. juli - og alle dagene etterpå"""""""""""""""""""""""""""""""" (2021), bok og lydbok. J.M. Stenersens forlag."
+politisk rådgiver,politisk rådgiver,5,1,§4 §5,Permisjon som politisk rådgiver i Arbeiderpartiets stortingsgruppe
+rådgiver,Rådgiver,5,2,§4 §5,Rådgiver i Norges forskningsråd
+deltakelse,Deltakelse,5,3,§3,"Deltakelse """"""""""""""""""""""""""""""""I lomma på Silje"""""""""""""""""""""""""""""""", TV3 2020 (Honorar)"
 pensjonsavtale,Pensjonsavtale,5,0,§5,"Diverse pensjonsavtaler Trondheim kommune, Stortinget, staten, SIVA og OKEA"
-rådsmedlem,Rådsmedlem,5,2,§2,Rådsmedlem i Oslofjordens friluftsråd (ulønnet).
+sentralstyremedlem,Sentralstyremedlem,4,1,§2,"Sentralstyremedlem, Arbeiderpartiet"
+sekretær,sekretær,4,2,§2,"Styremedlem og sekretær i reinbeitedistrikt 9, lønnet sekretærdel."
 1 vara,1.vara,4,1,§2 §5,"1.vara i styret i Bærum Montesorriskole, ulønnet"
 2 nestleder,2. nestleder,4,1,§2,2. nestleder i Høyres stortingsgruppe (godtgjørelse)
-fylkestingsmedlem,Fylkestingsmedlem,4,1,§2 §4,Fylkestingsmedlem i Buskerud - lønnet
-medeier,Medeier,4,0,§3,Er medeier i Advokatfirmaet Normann & Bjørnsen AS.
-nestleiar,Nestleiar,4,1,§2,Nestleiar i Kongshaug Musikkgymnas AS (ulønna)
-politisk rådgiver,politisk rådgiver,4,1,§4 §5,Permisjon som politisk rådgiver i Arbeiderpartiets stortingsgruppe
-leiar,Leiar,4,3,§2,"Leiar i nasjonal valkomite kulturskulerådet, mottek møtegodtgjerdsle og evt dekka reise"
+utvalgsmedlem,Utvalgsmedlem,4,1,§2,"Utvalgsmedlem i hovedutvalg for kultur, folkehelse, tannhelse og idrett (fritak)"
+selvstendig næringsdrivende,Selvstendig næringsdrivende,4,0,§3,Selvstendig næringsdrivende - oppdrag på vegne av SV ifm valgkampen 2013 fra april til september.
 forfatteroppdrag,Forfatteroppdrag,4,4,§3,Forfatteroppdrag for Deichman Lambertseter (September 2021)
-rådgiver,Rådgiver,4,2,§4 §5,Rådgiver i Norges forskningsråd
-fast medlem,Fast medlem,4,4,§2,- Fast medlem av Kongsbergregionen IPR (møtegodtgjørelse).
-deltakelse,Deltakelse,4,3,§3,"Deltakelse """"""""""""""""""""""""""""""""I lomma på Silje"""""""""""""""""""""""""""""""", TV3 2020 (Honorar)"
 lærer,lærer,4,1,§4 §5,Har permisjon fra stilling som lærer ved Hasvik skole.
-representantskapsmedlem,Representantskapsmedlem,4,1,§2,Representantskapsmedlem i Fellesforbundet (ulønnet)
+bokanmelder,Bokanmelder,4,0,§3,Et tilsvarende oppdrag for Bergens Tidende.
 statsforvalter,Statsforvalter,4,0,§4 §6,"Starter opp som Statsforvalter i Østfold, Buskerud, Oslo og Akershus 15. august 2025"
-sekretær,sekretær,3,2,§2,"Styremedlem og sekretær i reinbeitedistrikt 9, lønnet sekretærdel."
 avdelingsleder,Avdelingsleder,3,2,§4,Avdelingsleder Fellesforbundet avd. 16 Midtnorsk Transportarbeiderforening.
-bokutgivelse,Bokutgivelse,3,0,§3,"Bokutgivelse: """"""""""""""""""""""""""""""""22. juli - og alle dagene etterpå"""""""""""""""""""""""""""""""" (2021), bok og lydbok. J.M. Stenersens forlag."
 kommunal repr,Kommunal repr.,3,3,§2,Kommunal repr. årsmøte Revisjon Midt-Norge (utgående. Mottar ikke godtgjørelse).
 fast ansatt,Fast ansatt,3,2,§4,Fast ansatt i Hyr Nordland AS - permisjon uten lønn ved oppmøte på Stortinget
+spesialrådgiver,Spesialrådgiver,3,0,§4 §6,"Spesialrådgiver, Statistisk sentralbyrå"
 seniorrådgiver,Seniorrådgiver,3,1,§4 §5,Seniorrådgiver i utviklingsdirektoratet Norad
-utvalgsmedlem,Utvalgsmedlem,3,1,§2,Utvalgsmedlem Rakkestad kommune. Får møtegodtgjørelse.
 president,President,3,1,§2,President i Norges e-sportforbund (ikke-lønnet verv).
 2 varamedlem,2. varamedlem,3,2,§2,2. varamedlem til Formannskapet i Kongsvinger kommune
+observatør,Observatør,3,0,§2,o Observatør i styret i Visit Kongsvingerregionen
 hr leder,HR-leder,3,2,§5 §6,Har permisjon fra min stilling som HR-leder ved ASKO Rogaland
 lege,Lege,3,2,§4,Lege Forsvaret f.o.m. 1.03.2022.
+konsulent,Konsulent,3,1,§3 §5,Oppdrag for Thon Hotels av internasjonal karakter
 bystyrerepresentant,Bystyrerepresentant,3,2,§2,"Bystyrerepresentant i Oslo, innvalgt i 2023. Søkt og innvilget fritak ut perioden (dvs til september 2027) fra og med oktober 2023."
 veileder,veileder,3,3,§3 §5 §6,Har ulønnet permisjon fra stillingen som veileder i NAV.
 programleder,Programleder,3,0,§3,"Fra høsten 2023 mottar jeg noe lønn for podcasten fra Bauer Media, basert på lyttertall."
-oppdragstaker,Oppdragstaker,3,1,§3,"Oppdrag samlet hos Norsk Forfattersentrum overstiger 50.000 kroner i
-2021, 2022, 2023 og 2024."
 royaltiesmottaker,Royaltiesmottaker,3,0,§3,Royalties fra tidligere bokutgivelser (2011-2021) utbetales løpende hver sommer.
 permisjon,Permisjon,3,2,§5,56 pst. permisjon Ørsta kommune.
+ambassadør,Ambassadør,3,1,§2,"Ambassadør for Aktiv mot kreft (ulønnet, se punkt 11 Gaver)."
+programdeltaker,Programdeltaker,3,1,§3,Honorert for TV-program TVNorge over 50.000 (2009)
+sjeføkonom,Sjeføkonom,3,0,§4,Sjeføkonom i Econa. Lønnet.
+tiltredende,Tiltredende,2,1,§2,Tiltredende styret i Horten Arbeiderparti - ikke honorar.
 driftssjef,Driftssjef,2,0,§4,Driftssjef i CoopSørVest
 fylkesutvalgsmedlem,Fylkesutvalgsmedlem,2,0,§2,Fylkesutvalgsmedlem Agder Fylke.
 fagforeningsleder,Fagforeningsleder,2,0,§4,"Fagforbundet Bergen , avd. 056. Fagforeningsleder. Frikjøpt 100 %."
+utvalgsleder,Utvalgsleder,2,0,§2,"Bystyremedlem, formannskapsmedlem, utvalgsleder og gruppeleder
+Haugesund kommune, alle verv gir rett til godtgjørelse"
 politi,politi,2,2,§4 §5,Permisjon som politi ved Øst pd. Får ingen lønn eller godtgjørelse under permisjon.
 styreverv,styreverv,2,0,§2,"Den norske Atlanterhavskomite, ulønnet styreverv"
+styreleiar dl,Styreleiar/DL,2,1,§2,"Styreleiar/DL L.K.Eskeland AS, ikkje honorar."
 fylkesvaraordfører,Fylkesvaraordfører,2,1,§2 §4,Fylkesvaraordfører Møre og Romsdal Fylkeskommune
 første vara,Første vara,2,1,§2,Første vara til kommunestyret i Time kommune. Mottek ikkje godtgjering.
 prosjektleder,Prosjektleder,2,0,§4 §5,Prosjektleder Stryn Næringshage AS
 politisk representant,Politisk representant,2,0,§2,Politisk representant i samarbeidsutvalg for barnehage og skole. Rakkestad kommune. Får møtegodtgjørelse.
 lærer uten godkjent utdannelse,Lærer uten godkjent utdannelse,2,0,§4 §6,- Lærer uten godkjent utdannelse. Rakkestad kommune. Stillingsprosent: 69
-selvstendig næringsdrivende,Selvstendig næringsdrivende,2,0,§3,Selvstendig næringsdrivende - oppdrag på vegne av SV ifm valgkampen 2013 fra april til september.
 frikjøpt politiker,Frikjøpt politiker,2,2,§2 §4,Frikjøpt politiker i Buskerud fylkeskommune
 pensjonsrettigheter,Pensjonsrettigheter,2,1,§5,"Det er ikkje aktivitet i selskapet, men eg har pensjonsrettar knytt til selskapet."
 ulønnet permisjon,ulønnet permisjon,2,2,§5,Avtale om ulønnet permisjon med Klagenemndssekretariatet så lenge jeg er innkalt som stortingsrepresentant.
 avløser,Avløser,2,1,§4,Avløser ved Gullis Gartneri
 tjenestepensjon,Tjenestepensjon,2,1,§5,Tjenestepensjon fra Stortinget er stoppet når jeg møter
 rådgjevar,rådgjevar,2,2,§4 §6,Har permisjon fra stilling som rådgjevar i Fremskrittspartiets hovedorganisasjon. Mottar ikkje løn.
-konsulent,Konsulent,2,1,§3 §5,Oppdrag for Thon Hotels av internasjonal karakter
 engasjement,Engasjement,2,0,§4 §6,Engasjement for Thon Hotels
+hovedutvalgsleder,Hovedutvalgsleder,2,1,§2,Hovedutvalgsleder HKMK Horten Kommune- Får godtgjørelse
 sommer hjelper,sommer hjelper,2,1,§4,Vært sommer hjelper på Trosby Underbar (Trosby superen AS Bamble) hjulpet til i sommer og har mottatt 13 930 kr i lønn (selvangivelsen 2025).
+deltakelse 4 stjerners middag,Deltakelse 4-stjerners middag,2,0,§4,Deltakelse 4-stjerners middag (Honorar) (2016)
 selvstendig næringsdrivende gårdbruker,Selvstendig næringsdrivende Gårdbruker,2,0,§3,Selvstendig næringsdrivende Gårdbruker
+moderator,Moderator,2,0,§3,"Var i et lønnet oppdrag som moderator for Bærekraftskonferansen til UiB i februar 2022, men det fant sted før jeg tok sete og fikk lønn som vararepresentant 15. februar 2022."
+gjestekommentator,Gjestekommentator,2,0,§3,Fra februar 2022 er jeg lønnet gjestekommentator i Bergens Tidende.
 politisk nestleder,Politisk nestleder,2,1,§2,Politisk nestleder Askøy Arbeiderparti.
 lederstilling,lederstilling,2,0,§5 §6,"Avtale om gjeninntreden i Høgskolen i Sørøst-Norge i lederstilling på nivå en eller to, ikke spesifisert dette ytteligere."
 organisasjonsarbeider,Organisasjonsarbeider,2,2,§4 §6,Ulønnet permisjon fra Stilling som Organisasjonsarbeider - 100 % stilling - Fellesforbundet Nordre Nordland og Sør-Troms
@@ -95,27 +111,49 @@ legevirksomhet,Legevirksomhet,2,2,§3,"Legevirksomhet, Gjerstad kommune."
 litteraturformidler,Litteraturformidler,2,2,§3,"En rekke mindre oppdrag innenfor litteraturformidling, deltakelse i
 ulike programmer, podkast og skribentvirksomhet, samtlige honorert
 under 50.000 kroner."
+delegat,Delegat,2,0,§2,Delegat KS Landsting
+leder medlem,Leder/medlem,2,0,§2,Leder/medlem valgkomite MIST
+eneeier,eneeier,2,1,§3,"E-forlag - forlag, eneeier"
+forlag,forlag,2,0,§3 §4,"E-forlag - forlag, eneeier"
 regnskapsmedarbeider,regnskapsmedarbeider,2,0,§4,"Stilling som regnskapsmedarbeider, Zimmermann Økonomi og Regnskap AS"
-bokanmelder,Bokanmelder,2,0,§3,Et tilsvarende oppdrag for Bergens Tidende.
+møtende vara,Møtende vara,2,0,§2,"Møtende vara i Viken Fylkesting, lønnet"
 tidligere ansatt,Tidligere ansatt,2,0,§5,Pensjonsrettigheter fra tidligere arbeidsforhold hos Klassekampen og Sosialistisk Venstreparti.
 styreleder medlem,styreleder/-medlem,2,0,§2,"OscarsborgOperaen, styreleder/-medlem, godtgjørelse."
 advokatfullmektig,advokatfullmektig,2,1,§4 §5,Permisjon fra stilling som advokatfullmektig i SANDS Advokatfirma
 helsefagarbeider,helsefagarbeider,2,0,§5 §6,"Har permisjon fra stilling som helsefagarbeider, Vindafjord kommune t.o.m 30/9.25. Jeg mottar selvsagt ikke lønn i permisjonstiden."
+styremedlem og daglig leder,Styremedlem og daglig leder,2,0,§2,Styremedlem og daglig leder Minilager Trondheim. Ulønnet
 styreleder og daglig leder,Styreleder og daglig leder,2,0,§2,Styreleder og daglig leder Skjefstad Vestre AS. Ulønnet.
 salgssjef,Salgssjef,2,2,§4 §5,Salgssjef for ettermarkedsavdelingen til MMC First Process.
-sentralstyremedlem,Sentralstyremedlem,2,1,§2,Sentralstyremedlem i Senterpartiet - ikke lønnet verv.
+fast representant,fast representant,2,0,§2,Kvinnherad kommunestyre som fast representant fram til oktober 2023.
 organisasjonstillitsvalgt,organisasjonstillitsvalgt,2,2,§4,"Ved representasjon på Stortinget, så ber jeg om ulønnet permisjon fra vervet som organisasjonstillitsvalgt."
+statslos,Statslos,2,1,§4 §5,"Statslos, Kystverket (100 pst. stilling)"
+stipendkomitemedlem,Stipendkomitemedlem,2,1,§3,Honorert under 50.000 oppdrag som stipendkomitemedlem NFF
+podkastvert,Podkastvert,2,1,§3,Honorert sponset podkast Plan-B med Apotek 1 samlet mer enn 50.000
+tv deltaker,TV-deltaker,2,0,§3,Honorert for TV-serie for NRK
+tv medvirkende,TV-medvirkende,2,0,§3,Honorert for TV-serie for NRK
+daglig leder ceo,Daglig leder /CEO,2,0,§4 §6,Daglig leder /CEO i Construction City Cluster
+eier av enkeltmannsforetak,Eier av enkeltmannsforetak,2,0,§3,Registrert enkeltmannsforetak høsten 2010
 representant til årsmøtet,Representant til årsmøtet,2,0,§2,"Oslo og omland friluftsråd, representant til årsmøtet"
 stille deltaker,stille deltaker,2,2,§3 §5,og er stille deltaker i advokatfirmaets indre selskap.
 revisor,Revisor,2,2,§2,Revisor Hommelvik Musikkorps (ikke godtgjørelse).
+100 stilling,100 % stilling,2,0,§4,100 % stilling i Inin Analytics - en del av Inin Group
+bidragsyter,Bidragsyter,2,0,§3,"Honorar 2012 for oppdrag i forbindelse med programposten """"""""Jul i P2"""""""" på NRK P2, utbetalt direkte til menneskerettighetsorganisasjonen Norsk PEN."
+honorar for tale,Honorar for tale,2,0,§3,"**Honorar 2012 for trykking av tale ifm åpningen av Språkåret i boken """"""""Nye vegar til nynorsk"""""""", Cappelen Damm. Utbetalt direkte til Amnesty International."
+lydbokutgivelse,Lydbokutgivelse,2,0,§3,"**Bokutgivelse oktober 2023, Tiden Norsk Forlag, samt lydbok av samme utgivelse hos Gyldendal Norsk Forlag. Honorar iht standardkontrakt."
+deltaker på tv program,Deltaker på TV-program,2,0,§3,"**Deltaker på """"""""Skal vi danse"""""""", produsert av Nordisk Banijay og sendt på TV 2 høsten 2023. Honorar utbetalt i sin helhet direkte til Stiftelsen Ingrid Aunes Minnefond."
+talsperson,Talsperson,2,0,§3,"Honorar 2012 for trykking av tale ifm åpningen av Språkåret i boken """"""""Nye vegar til nynorsk"""""""", Cappelen Damm. Utbetalt direkte til Amnesty International."
+kontrakt,Kontrakt,2,0,§4,"** Kontrakt inngått 19. juni 2014 med tv-produksjonsselskapet
+Monkberry om å utvikle og spille inn 3 episoder av nytt
+programkonsept som skal sendes på NRK. Honorar overstiger 50.000
+kr."
 byråd for miljø og samferdsel,Byråd for miljø og samferdsel,2,2,§2 §4,Byråd for miljø og samferdsel i Oslo kommune (i permisjon for å møte på Stortinget 7. januar 2026 - 23. januar 2026). Rollen er lønnet.
 elektriker,Elektriker,2,2,§4 §6,Elektriker 100% - Reis Elektro AS. Vært i permisjon siden mai 2025.
 eksternt styremedlem,Eksternt styremedlem,2,1,§2,"- Eksternt styremedlem i styret ved Fakultet for humaniora og pedagogikk, UiA (1.1.2024-31.7.2027). Godtgjøres per møte."
 varastyremedlem,Varastyremedlem,2,2,§2,- Varastyremedlem i Sørlandet krets av Kristne Arbeidere. Ulønnet
 pensjonist,pensjonist,1,1,§4,Jeg er pensjonist og mottar pensjon fra KLP
 tingrettsdommer,tingrettsdommer,1,1,§5,Ulønnet permisjon fra stilling som tingrettsdommer i Oslo tingrett (innvilget av Domstoladministrasjonen).
-tiltredende,Tiltredende,1,1,§2,Tiltredende styret i Horten Arbeiderparti - ikke honorar.
 tiltredene,Tiltredene,1,1,§2,Tiltredene styret Vestfold Arbeiderparti - ikke honorar.
+havnestyremedlem,Havnestyremedlem,1,0,§2,"Havnestyremedlem, Horten (honorert)"
 by styremedlem,by styremedlem,1,1,§2,Folkevalgt verv i Fredrikstad kommune som bystyremedlem (godtgjørelse).
 4 vararepresentant,4. vararepresentant,1,1,§2,"Godtgjørelse/lønn ved møte, 4. vararepresentant formannskapet i Stord kommune."
 voldskoordinator,Voldskoordinator,1,1,§4,"Voldskoordinator, enhet for psykisk helse og rus, Trondheim kommune"
@@ -132,6 +170,7 @@ sjukepleier,sjukepleier,1,1,§5,Har permisjon uten løn frå mi tidligare stilli
 gruppeinstruktør i aerobic,Gruppeinstruktør i aerobic,1,0,§3,"Gruppeinstruktør i aerobic (Krønsj), ingen inntekt."
 lærer lektor,lærer/lektor,1,0,§4,Stilling som lærer/lektor ved Nøtterøy videregående skole (Vestfold Fylkeskommune).
 fylkesleiar,Fylkesleiar,1,0,§2,Fylkesleiar Hordaland senterparti
+direktevald medlem,Direktevald medlem,1,0,§2,Direktevald medlem i Landsstyret i Venstre (ikkje lønna)
 avtale om pensjonsrettigheter,Avtale om pensjonsrettigheter,1,1,§5,Opprettholder avtale om pensjonsrettigheter i Statens Pensjonskasse fra tidligere arbeidsgiver Politidistrikt Sør-Øst
 rettighetshaver,Rettighetshaver,1,0,§3,Kopinor 2024 det er etter folk hørt lydboken min med samme tittel.
 kommuneoverlege,Kommuneoverlege,1,0,§4,"Kommuneoverlege for fire kommuner: Øyer, Sør-Fron, Nord-Fron og Gausdal"
@@ -148,20 +187,24 @@ styremedlem nestleder,Styremedlem/nestleder,1,1,§2,"Styremedlem/nestleder stift
 møtegodtgjørelse"
 speiderleder,speiderleder,1,0,§2,"speiderleder, styremedlem 1.Vennesla Speidergruppe og foreldreforeningen- ikke godtgjørelser."
 fagarbeider,Fagarbeider,1,0,§4,"Fagarbeider, Kristiansand Kommune, Parkvesenet"
-spesialrådgiver,Spesialrådgiver,1,0,§4,"Spesialrådgiver, Statistisk sentralbyrå"
+fast møtende vararepresentant,Fast møtende vararepresentant,1,0,§2,"Fast møtende vararepresentant fra 4.8.2023, dersom gjenvalg til bystyre vil jeg søke permisjon fra kommunale verv."
 fast jobb 100 stilling,fast jobb 100% stilling,1,1,§5,Har permisjon uten lønn fra fast jobb 100% stilling hos Statkraft AS.
 leder for politikk analyse og kommunikasjon,"leder for politikk, analyse og kommunikasjon",1,1,§5,"Har permisjon fra stillingen som leder for politikk, analyse og kommunikasjon i interesseorganisasjonen SMB Norge fra og med 1. januar 2024 og fire år frem i tid. Har ikke avtale om fortsatt lønnsutbetaling, lån eller andre velferdsgoder i tiden jeg har permisjon."
 norges representant,Norges representant,1,0,§2,Styremedlem og Norges representant i den globale organisasjonen Unitaid. (ulønnet).
 universitetslektor,Universitetslektor,1,1,§4,"Universitetslektor NTNU, institutt for psykisk helse, Nasjonalt kompetansemiljø om utviklingshemming (ulønnet permisjon i tiden jeg er innkalt som vararepresentant på stortinget)"
+fagsjef,Fagsjef,1,0,§4,Fagsjef i Stiftelsen SOR (ulønnet permisjon i tiden jeg er innkalt som vararepresentant på stortinget)
 employee,Employee,1,0,§5,lønn utbetalt til og med oktober 2017.
 borrower,Borrower,1,0,§5,"Skal i tillegg gjøres opp et lån fra Accept Servicepartner AS til meg på 50 000,-"
+jurist innkjøpsrådgiver,jurist/innkjøpsrådgiver,1,0,§5,Har permisjon fra stilling som jurist/innkjøpsrådgiver i Abakus AS i den tid jeg fungerer som stortingsrepresentant. Mottar ingen økonomiske ytelser i denne perioden.
 pedagogisk leder,Pedagogisk leder,1,0,§4,"Pedagogisk leder Jernhagen Barnehage, 100 pst. stilling, Eigersund kommune."
-styreleiar dl,Styreleiar/DL,1,1,§2,"Styreleiar/DL L.K.Eskeland AS, ikkje honorar."
+dl,DL,1,0,§2,Styreleiar/DL L.K.Eskeland AS.
 vara for fylkesordfører,Vara for Fylkesordfører,1,1,§2,"Vara for Fylkesordfører i interkommunale selskap, IKS og AS"
 lærar,lærar,1,1,§5,"Ulønna permisjon frå stillinga som lærar ved Sandnes vidaregåande skule, Rogaland fylkeskommune."
 studentvakt,Studentvakt,1,0,§4,- Studentvakt. Høgskolen i Østfold. Stillingsprosent: 39
+grunnlegger,Grunnlegger,1,0,§3,"Grunnlegger og medeier i techselskapet Fronted AS (om lag 35 pst. av aksjene, samt mindre konvertibelt lån)."
 eier og driver,Eier og driver,1,0,§3,Jeg eier og driver gårdsbruket Gimsan Gård med org. nr. 979911041
 regiondirektør,regiondirektør,1,0,§4,Jeg er regiondirektør i NHO Trøndelag - men har 100% permisjon ifm varaoppdraget fra Stortinget.
+avløser omstilling,avløser/omstilling,1,0,§4,Norske Landbrukstenester Sunnfjord - oppdrag som avløser/omstilling av gårsdrifta ifm min fars dødsfall. Inntekt i 2018 (timebasis): 40.355 (i tillegg utbetalt feriepenger i 2019 - ingen forventede inntekter i 2019 utover dette).
 avtale om lønn,Avtale om lønn,1,0,§5,Avtale om lønn på 600 000 kroner i året fra Gadus AS under permisjon.
 permisjon uten lønn,Permisjon uten lønn,1,0,§5,Permisjon uten lønn fra Coop Oppdal
 eigar,Eigar,1,0,§3,eigar av Olderveggen AS.
@@ -191,17 +234,21 @@ flyarbeider,Flyarbeider,1,0,§4,"Flyarbeider Widerøe Grand Handling AS, Harstad
 avdelingsdirektør,Avdelingsdirektør,1,0,§4,Avdelingsdirektør NAV Vestfold og Telemark
 frivillig sluttavtale med etterlønn,Frivillig sluttavtale med etterlønn,1,1,§5,Frivillig sluttavtale med etterlønn i Høyres stortingsgruppe som varer ut april 2026.
 frivillig,Frivillig,1,0,§2,"Ulønnet verv, som frivillig, i interesseorganisasjonen for tvillingforeldre"
+lokalpolitiker,lokalpolitiker,1,0,§2,Permisjon fra verv som lokalpolitiker i Asker kommune den tid jeg møter fast på Stortinget.
 miljøveileder,Miljøveileder,1,0,§4,Miljøveileder på Finnøy skule
 byggmester,Byggmester,1,1,§3,Eget foretak innen bygg: Byggmester Aleksander Heen. Org. nr. 995 639 777. Pt. inaktivt (nov 2023).
 rådgiver arkivar,Rådgiver/arkivar,1,0,§4,Ansatt som Rådgiver/arkivar hos Follo Brannvesen IKS.
+visepresident,Visepresident,1,0,§2,Visepresident i WADA (ulønnet)
 frittstående konsulent,Frittstående konsulent,1,0,§3,"Bellatrix Norway AS, frittstående konsulentoppdrag."
-hovedutvalgsleder,Hovedutvalgsleder,1,1,§2,Hovedutvalgsleder HKMK Horten Kommune- Får godtgjørelse
 kontaktperson,kontaktperson,1,1,§5,Ulønnet permisjon fra stilling som kontaktperson i barnevernstjenesten i Levanger kommune.
 avtale om videreutdanning,Avtale om videreutdanning,1,1,§5,"Har avtale om videreutdanning med Levanger kommune, som jeg planlegger å fullføre mens jeg sitter på Stortinget. Avtalen innebærer at kommunen dekker utgifter jeg har ved studiene. Da studiet er digitalt, er de eneste utgiftene innkjøp av pensum, semesteravgift og lignende."
 skribent og foredragsholder,Skribent og foredragsholder,1,0,§3,Enkeltpersonforetak - skribent og foredragsvirksomhet.
+professor i historie,professor i historie,1,0,§6,§ 6: Permisjon frå fast stilling (100 %) som professor i historie ved Høgskulen på Vestlandet (campus Sogndal)
 jurist,jurist,1,0,§4,Permisjon fra stilling som jurist hos Statsforvalteren i Troms og Finnmark
 parlamentarisk 2 nestleder,Parlamentarisk 2. nestleder,1,1,§2,Parlamentarisk 2. nestleder Fremskrittspartiets stortingsgruppe (lønn) fra 12.05.21-
 siste vara,Siste vara,1,0,§2,Siste vara til utvalg for Velferd 2023-2027 (møtegodtgjørelse)
+parlamentarisk 1 nestleder,Parlamentarisk 1. nestleder,1,0,§2,Parlamentarisk 1. nestleder Fremskrittspartiets stortingsgruppe (lønn) frem til februar 2020
+deltakelse i lomma på silje,Deltakelse i lomma på Silje,1,0,§4,Deltakelse i lomma på Silje (Honorar)
 funksjonsassistent på tilkalling,Funksjonsassistent på tilkalling,1,1,§4,"Funksjonsassistent på tilkalling, Ecura"
 direktør reiseliv,Direktør reiseliv,1,0,§4,Direktør reiseliv i Innovasjon Norge.
 lån,Lån,1,0,§5,Har eit lån i statens pensjonskasse.
@@ -211,13 +258,15 @@ NorgesGruppen. I permisjonstiden har jeg følgelig ikke noe
 lønnsbetaling fra NorgesGruppen. Heller ikke noen velferdsgoder."
 samarbeidspartner,Samarbeidspartner,1,0,§3,"En del av disse oppdragene får jeg gjennom et samarbeid jeg har inngått med """"""""""""""""""""""""""""""""Brandpeople AS"""""""""""""""""""""""""""""""" (Org. nr. 913 664 191)."
 konferanseleder,Konferanseleder,1,0,§3,Ledet en konferanse for unge ledere i Forsvaret 16. november. Men sa fra meg varalønnen min fra Stortinget den dagen.
-moderator,Moderator,1,0,§3,"Var i et lønnet oppdrag som moderator for Bærekraftskonferansen til UiB i februar 2022, men det fant sted før jeg tok sete og fikk lønn som vararepresentant 15. februar 2022."
+kommentator,Kommentator,1,0,§3,"Skrev 1 kommentar i mars 2022 mens jeg møtte som vararepresentant på Stortinget i februar/mars 2022, men mottok ikke godtgjørelse for denne kommentaren."
 valgobservatør beredskapsliste,valgobservatør (beredskapsliste),1,0,§4,"I tillegg står jeg på en beredskapsliste over norske valgobservatører, som kan sendes på internasjonale observatøroppdrag for Norge. Denne listen administreres av Flyktninghjelpen. Så langt i 2021-2024 har jeg ikke vært en del av noen valgobservasjonsoppdrag og har således ikke mottatt lønn."
 førsteamanuensis,førsteamanuensis,1,0,§4,"Har fast stilling som førsteamanuensis ved Det juridisk fakultet, Universitetet i Oslo. Tar ulønnet permisjon i de periodene hvor jeg møter på Stortinget."
+medlem av beredskapsliste,medlem av beredskapsliste,1,0,§4,"I tillegg står jeg på en beredskapsliste over norske valgobservatører, som kan sendes på internasjonale observatøroppdrag for Norge. Denne listen administreres av Flyktninghjelpen. Så langt i 2021-2023 har jeg ikke vært en del av noe valgobservasjonsoppdrag og har således ikke mottatt lønn."
 etterlønn,Etterlønn,1,0,§4,Mottar etterlønn fra Viken fylkeskommune senest frem til midten av januar 2024.
 spaltist,Spaltist,1,0,§3,"Spaltist, tidsskriftet Fett."
 fraksjonsleder for kultur og utdanning,Fraksjonsleder for kultur- og utdanning,1,0,§4,"Fraksjonsleder for kultur- og utdanning i Oslo Miljøpartiet De
 Grønnes bystyregruppe i 80% stilling."
+styrelder,Styrelder,1,0,§2,"4. Styrelder Bergen Kjøtt, utnevnt av byrådet i Bergen. Honorert"
 studentsekretær,Studentsekretær,1,0,§4,Studentsekretær NTL ung (30 % stilling)
 rektor,Rektor,1,0,§4,"Rektor på Norheimsund skule, Kvam herad"
 plasstillitsvalgt,Plasstillitsvalgt,1,1,§2,"Plasstillitsvalgt for Fagforbundet, Kirkens bymisjon, Virksomhet Familieforum Øst, ikke godtgjørelse."
@@ -226,10 +275,14 @@ koordinator,Koordinator,1,1,§4,"Koordinator i Home-Start, Stiftelsen Kirkens By
 styrenestleder,Styrenestleder,1,0,§2,Styrenestleder i Stiftelsen Amathea (godtgjørelse)
 relief manager,Relief Manager,1,0,§3,Relief Manager i City Self-Storage Norge
 styremedlem kasserer,Styremedlem/kasserer,1,0,§2,Styremedlem/kasserer i Stopp raseringa av kysten (organisasjon under avvikling)
+sjølvstendig næringsdrivande,Sjølvstendig næringsdrivande,1,0,§3,"Sjølvstendig næringsdrivande, landbruk, har leigeinntekter på kvote og bygningar men ikkje drift i eigen regi."
 forvaltningsrevisor,Forvaltningsrevisor,1,1,§4,Forvaltningsrevisor i SK-revisjon.
+kundevalgt representant,Kundevalgt representant,1,0,§2,Kundevalgt representant i Gjensidigestiftelsen - lønnet.
 seniorrådgiver rammevilkår,seniorrådgiver rammevilkår,1,0,§6,Starter i stilling som seniorrådgiver rammevilkår i Eviny etter endt stortingsperiode.
 engasjement deltid,Engasjement (deltid),1,1,§4,Engasjement (deltid) Kraftmuseet i Tyssedal.
 program og ph d konsulent,program- og ph.d.-konsulent,1,0,§5,"Ulønnet permisjon fra stilling som program- og ph.d.-konsulent ved Institutt for musikkvitenskap, Universitetet i Oslo, i perioden 01.10.21-30.09.25"
+royalties,Royalties,1,0,§3,"Royalties fra tidligere bokutgivelser utbetales løpende hver sommer,
+overstiger som regel ikke 50.000 kroner per utgivelse."
 fast gjest i podkasten mørch og vm,Fast gjest i podkasten Mørch og VM,1,1,§4,"Fast gjest i podkasten """"""""""""""""""""""""""""""""Mørch og VM"""""""""""""""""""""""""""""""" under verdensmesterskapet i fotball. Honorar: 30.000 kroner, som blir donert videre til organisasjonen Blå Kors."
 deltakelse i sommer i p2,Deltakelse i Sommer i P2,1,1,§4,"Deltakelse i Sommer i P2, utbetalt som lønn fra NRK. 12.000 kroner brutto, pengene etter skatt betales videre som partiskatt til Rødt."
 kommunestyrerpresentant,Kommunestyrerpresentant,1,1,§2,Kommunestyrerpresentant i Stad kommune godtgjerdsle
@@ -238,58 +291,66 @@ assistent,assistent,1,1,§4,Deltidsstilling som assistent i Fjordly barnehage
 enhetsleder areal og samfunnsutvikling,Enhetsleder areal- og samfunnsutvikling,1,0,§4,Enhetsleder areal- og samfunnsutvikling Narvik kommune
 hms kvalitetssjef,HMS-Kvalitetssjef,1,0,§4,HMS-Kvalitetssjef 914 801 958 Huntonit AS
 ansvarlig selskap,Ansvarlig selskap,1,1,§3,"Ansvarlig selskap: Hanssen & Larsen Import ANS, 965 086 102"
-eneeier,eneeier,1,1,§3,"E-forlag - forlag, eneeier"
-observatør,Observatør,1,0,§2,Observatør til Rødt Vestfold og Telemark sitt Distriktsstyre 2021-2025. Ingen lønn eller godtgjøring.
+director,director,1,0,§3,"CGNORUK - director, eier 33% av firmaet"
+rådgivning,rådgivning,1,0,§3,"AS Raadhuset - rådgivning, eneeier"
+styreleder daglig leder,styreleder / daglig leder,1,0,§3,"Møsstrond Turist AS - styreleder / daglig leder, eneeier"
+team assistant,Team assistant,1,0,§4,"Team assistant, Deloitte Advokatfirma AS, 100% stilling"
 gardbruker,Gardbruker,1,0,§3,Gardbruker
 resepsjonist,resepsjonist,1,1,§4,"Fast ansatt som resepsjonist ved Scandic Alta
 Arbeidsgiver er Scandic Alta"
 birolle,Birolle,1,0,§4,"Liten birolle i en episode av NRK-serien """"""""""""""""""""""""""""""""Rykter"""""""""""""""""""""""""""""""". Lønn for en dag og reise t/r Bergen fra produsentselskapet Mothership."
 president styremedlem,president/styremedlem,1,0,§2,"Norges Musikkorps Forbund, president/styremedlem, godtgjørelse."
 adm direktør,adm. direktør,1,0,§4,"Studentsamskipnaden i Østfold, adm. direktør."
+varaordførar,varaordførar,1,0,§2,"Var varaordførar frem til 1/10.21, bedt om fritak fra samme dato."
 prøvenemndsmedlem,Prøvenemndsmedlem,1,1,§2,Prøvenemndsmedlem for Utdanningsetaten Oslo / Lønnet
-delegat,Delegat,1,0,§2,Delegat til Velferdstinget Vest (ikkje lønna)
 fundraiser,Fundraiser,1,0,§4,Fundraiser for LEGER UTEN GRENSER NORGE MEDECINS SANS FRONTIERES NORWAY (deltidsstilling).
 eier av enkeltpersonsforetak,Eier av enkeltpersonsforetak,1,1,§3,Har et enkeltpersonsforetak som ikke lengre er aktivt.
 mottaker av vederlag for avspilling av musikk,Mottaker av vederlag for avspilling av musikk,1,1,§3,"Mottar ved ujevne mellomrom mindre beløp som vederlag for avspilling av musikk jeg har deltatt i innspilling av, utbetalingene skjer via TONO."
+deltaker i programmet kompani lauritzen,Deltaker i programmet «Kompani Lauritzen»,1,0,§4,"Deltaker i programmet «Kompani Lauritzen» produsert av Seefood for TV2 (mars 2022). Honorar donert direkte til Kvinnherad Sogelag, Kvinnherad Mållag og Åsnes Finnskog Idrettslag."
 styreformann,Styreformann,1,0,§3,"Styreformann i enkeltmannsforetaket Micaelsen Musikk, Teater og Tekniske produksjoner"
 fylkestingsvara,Fylkestingsvara,1,1,§2,"1.fylkestingsvara og sekretær for fylkesgruppa til Rødt 2023-2027,
 Troms fylkesting - 2% stillingsbrøk - lønnet."
-styremedlem og daglig leder,Styremedlem og daglig leder,1,0,§2,Styremedlem og daglig leder Minilager Trondheim. Ulønnet
+klubbrådgiver,Klubbrådgiver,1,0,§2,Klubbrådgiver Spoven 4H.
 sommelier og servitør,sommelier og servitør,1,1,§4,"Timebasert hos Vino Bar AS med arbeid som sommelier, med vinkurs og arbeid som servitør."
 sommelier,Sommelier,1,0,§4,"Sommelier hos Vino Bar AS - timesbasert, hovedsaklig for å holde vinkurs"
-fast representant,fast representant,1,0,§2,Kvinnherad kommunestyre som fast representant fram til oktober 2023.
+fylkestingspolitiker,Fylkestingspolitiker,1,0,§2,"Fylkestingspolitiker Innlandet Fylkeskommune, lønnet."
+faglig ungdomssekretær,Faglig ungdomssekretær,1,0,§4,Faglig ungdomssekretær LO Innlandet
 fast ansatt tillitsvalgt,Fast ansatt tillitsvalgt,1,0,§4,Fast ansatt tillitsvalgt Fellesforbundet Forsvaret.
 fastlege,fastlege,1,1,§3,Jeg jobber som fastlege ved Capio fastleger i Sarpsborg som selvstendig næringsdrivende.
 fylkesrepresentant,fylkesrepresentant,1,1,§2,valgt fylkesrepresentant til KLP generalforsamling
 representantskapsleder,Representantskapsleder,1,1,§2,Representantskapsleder Vefas IKS avfallsselskap ulønnet
 sykepleier,Sykepleier,1,1,§4,Sykepleier i fast 100% stilling hos avdeling 2C på Sørlandet sykehus Arendal
+pleieassistent,Pleieassistent,1,0,§4,"Pleieassistent ved OUS, SSE post 2"
+ekstravakter,Ekstravakter,1,0,§4,Ekstravakter ved Sørlandet sykehus Arendal
 verksomhetsgranskar revisor,Verksomhetsgranskar (revisor),1,0,§2,Verksomhetsgranskar (revisor) i Nordiska Centerungdomens Förbund (ulønnet) - reiser dekkes dersom behov
+avløser diverse,Avløser/diverse,1,0,§4,Avløser/diverse hos Wenche Irene Kristiansen
 prosjektmedarbeider,Prosjektmedarbeider,1,1,§4,Prosjektmedarbeider i Halti Næringshage as
 daglig leder eier,Daglig leder/eier,1,1,§2,Daglig leder/eier Næss Frisør AS
 styreleder på vegne av skien kommune,Styreleder på vegne av Skien kommune,1,1,§2,Skien næringsfond AS - Skien kommune sitt næringsfond - styreleder på vegne av Skien kommune (honorar).
-utvalgsleder,Utvalgsleder,1,0,§2,Utvalgsleder for samfunn Fredrikstad kommune (40 % frikjøp)
 studentrådgiver,Studentrådgiver,1,0,§4,"Studentrådgiver i SiØ Råd og Helse (Studentsamskipnaden i Østfold)
 100 % stilling (pt. frikjøpt 40 %, fungerer derfor 60 %).
 Kun avtalt permisjon uten lønn for aktuelle dager jeg er innkalt som
 møtende vararepresentant på Stortinget. Alle pensjonsrettigheter etc.
 beholdes."
 full stilling,Full stilling,1,0,§6,Er i full stilling ved USN i dag.
-statslos,statslos,1,1,§5,Jobber som statslos i noen dager av året(sommer) for å opprettholde sertifikater.
 postdoktor,postdoktor,1,1,§4,"Ansatt som postdoktor for NHH Norges Handelshøyskole, Institutt for Foretaksøkonomi. Midlertidig ansettelse med fire års varighet (2025-2029), med mulighet for forlengelse."
 rådgiver sosiallærer,Rådgiver/sosiallærer,1,0,§4,"Rådgiver/sosiallærer, Granstangen skole, Oslo kommune"
 fylkeråd for finans og organisasjon,Fylkeråd for finans og organisasjon,1,1,§2,"Fylkeråd for finans og organisasjon, Akershus fylkeskommune, lønnet."
 ordning for tidligere styreledere,Ordning for tidligere styreledere,1,1,§5,Tilgang til eget «fellesområde» inkludert matbufeet på alle hjemmekamper i Bryne fotballklubb. Ordning for tidligere styreledere. Har sesongkort som jeg har betalt selv.
+fylkesordfører,Fylkesordfører,1,0,§2,"- Fylkesordfører Troms og Finnmark fylkeskommune, søkt om permisjon uten godtgjøring 17 oktober 2021"
 utleier,Utleier,1,0,§3,Utleie av jord på eget småbruk.
 politibetjent,politibetjent,1,1,§5,Permisjon fra stilling som politibetjent fra Oslo politidistrikt
-ambassadør,Ambassadør,1,1,§2,"Ambassadør for Aktiv mot kreft (ulønnet, se punkt 11 Gaver)."
+bindeledd,bindeledd,1,0,§2,"Med i www.minotenk.no som bindeledd mellom styre og rådgivende organ, ulønnet (frem til 2012/2013)"
 forfatter foredragsholder,Forfatter/foredragsholder,1,1,§3,Registrert forfatter/foredragsvirksomhet (org.nr.) (to anledninger)
 podkastdeltaker,Podkastdeltaker,1,1,§3,"Honorar under 50.000 for deltagelse podcast, gitt direkte videre til Redd Barna"
 debattdeltaker,Debattdeltaker,1,1,§3,Honorar under 50.000 fra Fritt-Ord for debatt
 stipendiat,Stipendiat,1,1,§3,"Stipend fra Fritt-Ord for boken Vår Ære og Vår frykt, mer enn 50.000"
-stipendkomitemedlem,Stipendkomitemedlem,1,1,§3,Honorert under 50.000 oppdrag som stipendkomitemedlem NFF
 skuespiller,Skuespiller,1,1,§3,Honorert under 50.000 for TV-serie for NRK
-podkastvert,Podkastvert,1,1,§3,Honorert sponset podkast Plan-B med Apotek 1 samlet mer enn 50.000
-programdeltaker,Programdeltaker,1,1,§3,Honorert for TV-program TVNorge over 50.000 (2009)
+podcast deltakelse,Podcast deltakelse,1,0,§3,"Honorar for deltagelse podcast, gitt direkte videre til Redd Barna"
+debattdeltakelse,Debattdeltakelse,1,0,§3,Honorar fra Fritt-Ord for debatt
+tv serie deltakelse,TV-serie deltakelse,1,0,§3,Honorert for TV-serie for NRK
+tv program deltakelse,TV-program deltakelse,1,0,§3,Honorert for TV-program TVNorge over 50.000 (2009)
+bokrettighetsselger,Bokrettighetsselger,1,0,§3,Salg av bokrettigheter Min Skyld til Viaplay/Global - mer enn kr. 50.000
 politiadvokat,politiadvokat,1,1,§5,politiadvokat
 ambassadesekretær,ambassadesekretær,1,1,§5,ambassadesekretær
 nemndleder,nemndleder,1,1,§5,nemndleder Utlendingsnemnda
@@ -297,8 +358,11 @@ organisasjonsrådgiver,organisasjonsrådgiver,1,0,§5,Permisjon fra stilling som
 parlamentarisk nestleiar,Parlamentarisk nestleiar,1,0,§2,Parlamentarisk nestleiar Venstres stortingsgruppe (godtgjersle).
 tilkallingsvikar,Tilkallingsvikar,1,0,§4,"Tilkallingsvikar, Veggli Vertshus"
 lesekiosk fadder,Lesekiosk-fadder,1,0,§2,Lesekiosk-fadder i Foreningen !les (ulønnet).
-daglig leder ceo,Daglig leder /CEO,1,0,§4,Daglig leder /CEO i Construction City Cluster
+valgkomiteleder,Valgkomiteleder,1,0,§2,Valgkomiteleder for Human Rights House Foundation (ulønnet).
+kontrollkomitemedlem,Kontrollkomitemedlem,1,0,§2,Kontrollkomitemedlem i Mizuchi karateklubb (ulønnet).
 formelt ansatt,Formelt ansatt,1,0,§4,formelt ansatt i OBOS Eiendom og utleid til CCC
+fagsjef næringspolitikk og kommunikasjon,Fagsjef næringspolitikk og kommunikasjon,1,0,§4,Fagsjef næringspolitikk og kommunikasjon i Norsk Eiendom (ulønnet permisjon i tiden som møtende vararepresentant).
+fylkessekretær,Fylkessekretær,1,0,§4,"Fylkessekretær Hedmark og Oppland Sp, 15.11.21 - 01.04.22"
 mechanical technician,Mechanical Technician,1,0,§4,Mechanical Technician - Neptune Energy A/S
 undervisningspersonell,undervisningspersonell,1,1,§4,"Telemark Fylkeskommune, Skien Videregående Skole, samfunnsfag og økonomi avdeling, undervisningspersonell"
 underviser,Underviser,1,0,§4,Utøya AS - lønnede undervisningsoppdrag (deltid og med ujevne mellomrom).
@@ -308,7 +372,9 @@ konserntillitsvalgt for lo stat,Konserntillitsvalgt for LO Stat,1,1,§2,Permisjo
 omsorgslønn,Omsorgslønn,1,1,§4,Omsorgslønn fra Vestvågøy kommune.
 første nestleder,Første nestleder,1,0,§2,Første nestleder i Høyre (godtgjørelse) frem til april 2022
 fylkesråd for plan kulturminner klima og miljø,"Fylkesråd for plan, kulturminner, klima og miljø",1,0,§2,"-Fylkesråd for plan, kulturminner, klima og miljø i Akershus (fast godtgjørelse)."
+rådsmedlem representant til årsmøtet,rådsmedlem/ representant til årsmøtet,1,0,§2,"Oslofjorden friluftsråd, rådsmedlem/ representant til årsmøtet"
 sosialkurator,sosialkurator,1,0,§4,"NAV Porsgrunn, sosialkurator, 100% stilling"
+hovedstyremedlem,Hovedstyremedlem,1,0,§2,"Hovedstyremedlem KS, fast godtgjøring fram til ny blir valgt."
 gårdsbruk jord og skogeiendom,"Gårdsbruk, jord og skogeiendom",1,0,§3,"Gårdsbruk, jord og skogeiendom"
 gårdbruker og selvstendig næringsdrivende,Gårdbruker og selvstendig næringsdrivende,1,1,§3,"Gårdbruker og selvstendig næringsdrivende, enkeltmannsforetaket Bjørnar Skjæran"
 salgsleder,Salgsleder,1,0,§4,Capgemini Norge AS - Salgsleder
@@ -339,19 +405,33 @@ bonusordning og feriepenger,Bonusordning og feriepenger,1,1,§5,Bonusordning hos
 controller,Controller,1,0,§4,Controller i Mowi (deltidsstilling)
 hunt 5 koordinator,HUNT 5 koordinator,1,1,§4,100 % HUNT 5 koordinator ved HUNT/NTNU. Permisjon uten lønn fra denne jobben i de tilfeller jeg er innkalt som vara.
 bedriftsrådgiver,Bedriftsrådgiver,1,1,§4,"Bedriftsrådgiver, Sør-Østerdal Næringshage. Lønnet."
-100 stilling,100 % stilling,1,0,§4,100 % stilling i Inin Analytics - en del av Inin Group
 andre vara,Andre vara,1,1,§2,Andre vara i styret Movar IKS (ingen godtgjørelse)
 fast spaltist,Fast spaltist,1,1,§3,* Fast spaltist i E24 fra høsten 2022. Mottar ikke honorar.
 fungerende seksjonssjef for hr,Fungerende seksjonssjef for HR,1,1,§4,Fungerende seksjonssjef for HR i Digitaliseringsdirektoratet (Digdir)
-gjestekommentator,Gjestekommentator,1,0,§3,"**Fra juni 2015 til mars 2019: Honorar for gjestekommentarer i Aftenposten, kr 6000,- per artikkel. Deler av honoraret er gitt til Care."
 intervjuer,Intervjuer,1,0,§3,"**29. januar 2025: Honorar for å intervjue forfatter Neige Sinno om bokutgivelsen """"""""""""""""""""""""""""""""Trist Tiger"""""""""""""""""""""""""""""""" foran et publikum på Litteraturhuset."
 programutvikler og programleder,Programutvikler og programleder,1,0,§3,**Kontrakt inngått 19. juni 2014 med tv-produksjonsselskapet Monkberry om å utvikle og spille inn 3 episoder av nytt programkonsept som ble sendt på NRK. Honorar oversteg 50.000 kr.
 programbidragsyter,Programbidragsyter,1,0,§3,"**Honorar 2012 for oppdrag i forbindelse med programposten """"""""""""""""""""""""""""""""Jul i P2"""""""""""""""""""""""""""""""" på NRK P2, utbetalt direkte til menneskerettighetsorganisasjonen Norsk PEN."
+kolumnist,Kolumnist,1,0,§3,"Fra juni 2015 til mars 2019: Honorar for gjestekommentarer i Aftenposten, kr 6000,- per artikkel. Deler av honoraret er gitt til Care."
+programutvikler spiller,Programutvikler/Spiller,1,0,§3,Kontrakt inngått 19. juni 2014 med tv-produksjonsselskapet Monkberry om å utvikle og spille inn 3 episoder av nytt programkonsept som ble sendt på NRK. Honorar oversteg 50.000 kr.
+taleperson,Taleperson,1,0,§3,19. november 2015: Honorar for tale ved SR-Bank sin Årsmiddag. Honoraret er utbetalt direkte til Flyktninghjelpen.
+programutvikler,Programutvikler,1,0,§3,**Kontrakt inngått 19. juni 2014 med tv-produksjonsselskapet Monkberry om å utvikle og spille inn 3 episoder av nytt programkonsept som ble sendt på NRK. Honorar oversteg 50.000 kr.
+honorar for gjestekommentarer,Honorar for gjestekommentarer,1,0,§3,"**Fra juni 2015 til mars 2019: Honorar for gjestekommentarer i Aftenposten, kr 6000,- per artikkel. Deler av honoraret er gitt til Care."
+honorar for tekster,Honorar for tekster,1,0,§3,"**Honorar 2012 for tekster til digitalt læremiddelverk om politikk og menneskerettigheter, Aschehoug forlag. Honoraret er utbetalt direkte til organisasjonen Leger uten grenser."
+kontrakt for tv produksjon,Kontrakt for TV-produksjon,1,0,§3,**Kontrakt inngått 19. juni 2014 med tv-produksjonsselskapet Monkberry om å utvikle og spille inn 3 episoder av nytt programkonsept som ble sendt på NRK. Honorar oversteg 50.000 kr.
+honorar for oppdrag,Honorar for oppdrag,1,0,§3,"**Honorar 2012 for oppdrag i forbindelse med programposten """"""""Jul i P2"""""""" på NRK P2, utbetalt direkte til menneskerettighetsorganisasjonen Norsk PEN."
+gjesteskribent,Gjesteskribent,1,0,§3,"Fra juni 2015 til mars 2019: Honorar for gjestekommentarer i Aftenposten, kr 6000,- per artikkel. Deler av honoraret er gitt til Care."
+skribent,Skribent,1,0,§3,"**Honorar 2012 for tekster til digitalt læremiddelverk om politikk og
+menneskerettigheter, Aschehoug forlag. Honoraret er utbetalt direkte
+til organisasjonen Leger uten grenser."
+fremedragsholder,Fremedragsholder,1,0,§3,"**19. november 2015: Honorar for tale ved SR-Bank sin Årsmiddag.
+Honoraret er donert til Flyktninghjelpen."
 advokatfullmektig og senior counsel,advokatfullmektig og senior counsel,1,0,§6,06.02.2025: Inngått arbeidsavtale med advokatselskapet Haavind som advokatfullmektig og senior counsel. Oppstart 11. august 2025.
+advokat passiv,Advokat (passiv),1,0,§3,Advokatfellesskapet Tetzschner & Co. Passiv advokatbevilling.
 lektor og rådgiver på bergmo ungdomsskole,Lektor og rådgiver på Bergmo ungdomsskole,1,0,§4,Molde Kommune - Lektor og rådgiver på Bergmo ungdomsskole (100% stilling)
+lektor og rådgiver,Lektor og rådgiver,1,0,§4,"Molde Kommune - Lektor og rådgiver på Bergmo ungdomsskole
+(100% stilling)"
 deltidsjobb i dagligvarehandel,Deltidsjobb i dagligvarehandel,1,0,§4,Deltidsjobb i dagligvarehandel i tillegg til studier.
 prosjektstilling,Prosjektstilling,1,1,§6,Næringsforeningen i Ålesundregionen - Søkt permisjon for inntil 50% prosjektstilling i Næringsforeninga fra oktober 2025 til september 2029.
-sjeføkonom,Sjeføkonom,1,0,§4,Sjeføkonom i Sparebanken Norge.
 forefallende kontorarbeid,Forefallende kontorarbeid,1,1,§3,Forefallende kontorarbeid i Krydder Kommunikasjon AS
 pensjonsopptjening,Pensjonsopptjening,1,1,§5,Pensjonsopptjening i Krydder Kommunikasjon
 folkevald,folkevald,1,1,§2,"Har fram til 1. oktober 2021 vore folkevald i Vestland Fylkeskommune, med dei verv som har fulgt med i den rolla. Desse er no avslutta."
@@ -360,6 +440,7 @@ delpost i småkraftverk,Delpost i småkraftverk,1,1,§3,"I tilknytning til småb
 adjunkt med tilleggsutdanning,adjunkt med tilleggsutdanning,1,1,§5,"Har hatt fast tilsetjing som adjunkt med tilleggsutdanning i høvesvis Øygarden, Bergen og Ål kommunar frå 1998."
 fast tilsett lærar,fast tilsett lærar,1,1,§6,Er i permisjon frå stilling som fast tilsett lærar i Ål kommune.
 valgkamprådgiver,Valgkamprådgiver,1,0,§4,Valgkamprådgiver for Oslo Arbeiderparti i 100 % stilling frem til oktober 2025.
+organisasjons og arrangementsrågiver,Organisasjons- og arrangementsrågiver,1,0,§4,Organisasjons- og arrangementsrågiver i Barne- og Ungdomsorganisasjonene i Oslo (UngOrg). 50 %
 avtale om ulønnet permisjon,Avtale om ulønnet permisjon,1,1,§5,Avtale om ulønnet permisjon fra Høgskolen i Østfold.
 fagpolitisk ungdomssekretær,Fagpolitisk ungdomssekretær,1,1,§4,Fagpolitisk ungdomssekretær LO/Østfold (permisjon fra vervet ut valgperioden)
 medieovervåkningsspesialist,Medieovervåkningsspesialist,1,0,§4,Medieovervåkningsspesialist for Infomedia. Fast stilling i 100%.
@@ -369,4 +450,5 @@ sosialkonsulent,Sosialkonsulent,1,0,§4,Sosialkonsulent Velferdsetaten Oslo komm
 skogsarbeider,Skogsarbeider,1,1,§4,Skogsarbeider – Nortømmer Skogservice AS
 eksternt varastyremedlem,Eksternt varastyremedlem,1,0,§2,- Eksternt varastyremedlem i Kunstsentrene i Norge (KiN). Godtgjøres per møte.
 100 fast stilling,100% fast stilling,1,1,§5,Permisjon uten lønn fra 100% fast stilling i Nasjonal kommunikasjonsmyndighet (Nkom).
+ikke møtende vara,Ikke møtende vara,1,0,§2,"Ikke møtende vara i styret i eget borettslag, ikke honorert."
 innhaver,Innhaver,1,0,§3,Innhaver av enkeltpersonsforetak Highground Øvstegård

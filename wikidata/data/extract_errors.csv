@@ -4,3 +4,14 @@ time,block_id,status,error
 2026-12-01 16:53:44,3fff7c0bad53b1c4,200,"{""message"":""A Timeout Occurred"",""code"":504,""metadata"":{""error_type"":""timeout""}}"
 2026-12-01 17:09:04,388ea5a575f2eac4,200,"{""message"":""A Timeout Occurred"",""code"":504,""metadata"":{""error_type"":""timeout""}}"
 2026-12-01 17:24:24,103569ba68f406a8,200,"{""message"":""A Timeout Occurred"",""code"":504,""metadata"":{""error_type"":""timeout""}}"
+2026-12-02 04:25:22,e0360d4f4471224c,503,"{""error"":{""message"":""Provider returned error"",""code"":503,""metadata"":{""raw"":""{\""message\"":\""Service temporarily overloaded\"",\""type\"":\""Overloaded\"",\""code\"":503}"",""provider_name"":""Nvidia"",""is_byok"":false}},""user_id"":""user_2xZAe5aEG93aApls59nqwERQywJ""}"
+2026-12-02 04:41:30,d3a83b9f80aa0cb9,503,"{""error"":{""message"":""Provider returned error"",""code"":503,""metadata"":{""raw"":""{\""message\"":\""Service temporarily overloaded\"",\""type\"":\""Overloaded\"",\""code\"":503}"",""provider_name"":""Nvidia"",""is_byok"":false}},""user_id"":""user_2xZAe5aEG93aApls59nqwERQywJ""}"
+2026-12-02 04:57:36,de0abe94cc3c4f5c,0,"Failed to perform HTTP request.
+[1mCaused by error in `curl::curl_fetch_memory()`:[22m
+[33m![39m Timeout was reached [openrouter.ai]: Operation timed out after 900004 milliseconds with 2414 bytes received"
+2026-12-02 05:13:42,3327f0f1546f1401,0,"Failed to perform HTTP request.
+[1mCaused by error in `curl::curl_fetch_memory()`:[22m
+[33m![39m Timeout was reached [openrouter.ai]: Operation timed out after 900005 milliseconds with 2414 bytes received"
+2026-12-02 06:08:27,2257b189cf156c8b,503,"{""error"":{""message"":""Provider returned error"",""code"":503,""metadata"":{""raw"":""{\""message\"":\""Service temporarily overloaded\"",\""type\"":\""Overloaded\"",\""code\"":503}"",""provider_name"":""Nvidia"",""is_byok"":false}},""user_id"":""user_2xZAe5aEG93aApls59nqwERQywJ""}"
+2026-12-02 06:30:19,73173d594cf0e3f6,503,"{""error"":{""message"":""Provider returned error"",""code"":503,""metadata"":{""raw"":""{\""message\"":\""Service temporarily overloaded\"",\""type\"":\""Overloaded\"",\""code\"":503}"",""provider_name"":""Nvidia"",""is_byok"":false}},""user_id"":""user_2xZAe5aEG93aApls59nqwERQywJ""}"
+2026-12-02 06:42:21,90579cff1d3fdeb7,503,"{""error"":{""message"":""Provider returned error"",""code"":503,""metadata"":{""raw"":""{\""message\"":\""Service temporarily overloaded\"",\""type\"":\""Overloaded\"",\""code\"":503}"",""provider_name"":""Nvidia"",""is_byok"":false}},""user_id"":""user_2xZAe5aEG93aApls59nqwERQywJ""}"
