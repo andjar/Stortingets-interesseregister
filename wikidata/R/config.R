@@ -26,12 +26,15 @@ WD <- list(
   # Wikidata. register_qid: the item for "Stortingets register over verv og økonomiske
   # interesser", used in references ("stated in", P248). Fill in once the item exists.
   register_qid = Sys.getenv("WD_REGISTER_QID", ""),
-  # Reference URLs that count as citing the register (in addition to stated in = register_qid)
-  register_url_patterns = c("stortinget.no", "Stortingets-interesseregister"),
+  # Reference URLs that count as citing the register (in addition to stated in = register_qid).
+  # Narrowed to register paths so Stortinget biography/news pages do not falsely count as register citations.
+  register_url_patterns = c("verv-og-okonomiske-interesser", "okonomiske-interesser", "Stortingets-interesseregister"),
   # Qualifiers that tie a statement to an organisation, e.g. position held "board member" +
   # organization directed by the office or position (P2389) X. P642 ("of") is deprecated for
   # this but still common on existing statements, so it is recognised when comparing.
   wd_link_qualifiers = c("P2389", "P642", "P108"),
+  # Qualifiers indicating a statement has ended (P582 end time, P1326 latest date written by step 8).
+  wd_end_qualifiers  = c("P582", "P1326"),
   # Which Wikidata properties can express a disclosure from each section
   section_props = list(
     "\u00a72" = c("P39", "P463", "P3320", "P488", "P1037", "P2828", "P169"),
@@ -50,6 +53,11 @@ WD <- list(
   qs_sections   = c("\u00a72", "\u00a74", "\u00a75", "\u00a79"),
   qs_batch_size = 100,
   wdqs_endpoint = Sys.getenv("WD_WDQS", "https://query.wikidata.org/sparql"),
+  wd_api        = Sys.getenv("WD_API", "https://www.wikidata.org/w/api.php"),
+  brreg_api     = Sys.getenv("WD_BRREG_API", "https://data.brreg.no/enhetsregisteret/api"),
+  stortinget_api = Sys.getenv("WD_STORTINGET_API", "https://data.stortinget.no/eksport"),
+  stortinget_periods = c("2021-2025", "2025-2029"),
+  reconcile_cache_dir = file.path("wikidata", "cache", "reconcile"),
   user_agent   = "Stortingets-interesseregister/0.1 (https://github.com/andjar/Stortingets-interesseregister)",
 
   # OpenRouter free models: 20 requests/minute
@@ -77,6 +85,21 @@ norm_text <- function(x) {
   x[is.na(x)] <- ""
   x <- gsub("[^\\p{L}\\p{N}\\s]", " ", x, perl = TRUE)
   trimws(gsub("\\s+", " ", x, perl = TRUE))
+}
+
+# Core organisation name: norm_text() with common Nordic/international legal-form affixes stripped.
+# Used to group spelling variants (e.g. "Equinor" and "Equinor ASA") during reconciliation.
+norm_org_core <- function(x) {
+  s <- norm_text(x)
+  s <- gsub("^(stiftelsen|stiftinga|foreningen|foreininga|sameiet|borettslaget)\\s+", "", s, perl = TRUE)
+  s <- gsub("\\s+(a\\s+s|as|asa|ans|da|ba|sa|ks|nuf|enk|iks|kf|fkf|ab|aps|plc|ltd|limited|inc|gmbh|ag|nv|se|llc|corp|oy|oyj|kg|bv|holding)(\\s+(as|asa|ab|ltd|inc))?$", "", s, perl = TRUE)
+  trimws(gsub("\\s+", " ", s, perl = TRUE))
+}
+
+# Detect clearly foreign legal-form suffixes so Brønnøysundregistrene can be skipped.
+is_foreign_org <- function(x) {
+  s <- norm_text(x)
+  grepl("\\b(plc|ltd|limited|inc|corp|llc|gmbh|ag|nv|se|ab|aps|oy|oyj|kg|bv|bhd|pty|srl|spa|sarl)$", s, perl = TRUE)
 }
 
 # Mapping status as used downstream: a valid Q-id means matched, unless the row says skip.
