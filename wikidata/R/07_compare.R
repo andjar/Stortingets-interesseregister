@@ -82,9 +82,9 @@ links <- rbind(st[!is.na(item) & nzchar(item), .(statement_id, target = item)],
                ql[qualifier %in% WD$wd_link_qualifiers & grepl("^Q[0-9]+$", value),
                   .(statement_id, target = value)])
 cites <- rf[(ref_property == "P248" & nzchar(WD$register_qid) & value == WD$register_qid) |
-            (ref_property == "P854" & grepl(paste(WD$register_url_patterns, collapse = "|"), value)),
+            (ref_property == "P854" & grepl(paste(WD$register_url_patterns, collapse = "|"), value, ignore.case = TRUE)),
             unique(statement_id)]
-ended <- ql[qualifier == "P582", unique(statement_id)]
+ended <- ql[qualifier %in% WD$wd_end_qualifiers, unique(statement_id)]
 st[, `:=`(cites_register = statement_id %in% cites, has_end = statement_id %in% ended)]
 person_links <- merge(links, st[, .(statement_id, person_qid, property, cites_register, has_end)],
                       by = "statement_id")
@@ -121,7 +121,7 @@ rec[, status := fcase(
   org_eff == "no_item",                                       "org_no_item",
   org_eff != "matched",                                       "org_not_matched",
   is.na(wd_statements),                                       "not_on_wikidata",
-  register_status != "current" & all_open %in% TRUE,          "ended_still_open",
+  register_status == "removed" & all_open %in% TRUE,          "ended_still_open",
   any_cites %in% TRUE,                                        "on_wikidata_register_ref",
   default =                                                   "on_wikidata_other_source")]
 rec <- merge(rec, LABELS, by = "status", all.x = TRUE)
@@ -134,19 +134,28 @@ fwrite(out, WD$recon_csv)
 
 # ---- statements on Wikidata that match no disclosure ---------------------------------------
 used <- unique(unlist(strsplit(na.omit(out$wd_statements), ";")))
-link_stmt <- unique(links$statement_id)
 # P39 positions without a linking qualifier (e.g. member of the Storting) are not register material.
 only <- st[!statement_id %in% used & (property != "P39" | statement_id %in%
              ql[qualifier %in% WD$wd_link_qualifiers, statement_id])]
-starts <- ql[qualifier == "P580", .(start = value[1]), by = statement_id]
-ends   <- ql[qualifier == "P582", .(end = value[1]), by = statement_id]
-only <- merge(merge(only, starts, by = "statement_id", all.x = TRUE), ends, by = "statement_id", all.x = TRUE)
+iso_date <- function(x) ifelse(grepl("^[+-]?[0-9]{4}", x), x, NA_character_)
+starts <- ql[qualifier == "P580", .(start = iso_date(value)[1]), by = statement_id]
+ends   <- ql[qualifier %in% WD$wd_end_qualifiers,
+             .(end = iso_date(value[order(match(qualifier, WD$wd_end_qualifiers))])[1]),
+             by = statement_id]
+link_q <- ql[qualifier %in% WD$wd_link_qualifiers & grepl("^Q[0-9]+$", value),
+             .(org_qid = value[order(match(qualifier, WD$wd_link_qualifiers))][1],
+               org_label = value_label[order(match(qualifier, WD$wd_link_qualifiers))][1]),
+             by = statement_id]
+only <- merge(merge(merge(only, starts, by = "statement_id", all.x = TRUE),
+                    ends, by = "statement_id", all.x = TRUE),
+              link_q, by = "statement_id", all.x = TRUE)
 pmap <- persons[!is.na(qid), .(person = paste(person, collapse = " | ")), by = .(person_qid = qid)]
 only <- merge(only, pmap, by = "person_qid", all.x = TRUE)
 only[, `:=`(status = "wikidata_only",
             status_label_nb = LABELS[status == "wikidata_only", status_label_nb],
             status_label_en = LABELS[status == "wikidata_only", status_label_en])]
-only <- only[, .(person, person_qid, statement_id, direction, property, item, item_label, value,
+only <- only[, .(person, person_qid, statement_id, direction, property, item, item_label,
+                 org_qid, org_label, value,
                  start, end = get("end"), cites_register, status, status_label_nb, status_label_en)]
 setorder(only, person_qid, property)
 fwrite(only, WD$wd_only_csv)
