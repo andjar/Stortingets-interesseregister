@@ -12,7 +12,8 @@ the representatives. Run every command from the project root. Settings are in `R
 | 2. Extract | `R/02_extract.R` | `cache/extractions/<prompt>/<block_id>.json` (one model answer per block) |
 | 3. Check | `R/03_validate.R` | `data/disclosures.csv`, `data/review.csv` |
 | 4. History | `R/04_history.R` | `data/history.csv` (one row per disclosure across all snapshots) |
-| 5. Mapping | `R/05_mapping.R` | adds new names to `mapping/*.csv` (you fill in the Q-ids) |
+| 5. Mapping | `R/05_mapping.R` | adds new names to `mapping/*.csv` and writes `data/mapping_context_*.csv` |
+| 5b. Reconcile | `R/05b_reconcile.R` | suggests / applies Q-ids via Brønnøysundregistrene (`data.brreg.no`) and Wikidata `P2333`/search |
 | 6. Wikidata | `R/06_fetch_wikidata.R` | `data/wikidata/` (what Wikidata says about the matched persons) |
 | 7. Compare | `R/07_compare.R` | `data/reconciliation.csv`, `data/wikidata_only.csv`, `data/reconciliation_persons.csv` |
 | 8. QuickStatements | `R/08_quickstatements.R` | `output/quickstatements/<date>/batch_*.qs`, `plan.csv`, `skipped.csv` |
@@ -62,7 +63,31 @@ body + role; for §9 organisation + holding company) and follows it across snaps
 Fill in `qid` (and optionally `status`: `unreviewed`, `matched`, `no_item`, `skip`,
 `needs_review`). A valid Q-id counts as matched; `skip` excludes a row whatever its Q-id. The
 script only adds rows for new names and never changes yours, so run it after every snapshot.
-`data/mapping_context_*.csv` shows how often each name occurs, with an example line, to help.
+`data/mapping_context_*.csv` shows how often each name occurs, any extracted `org_number`, and an
+example line, to help.
+
+**5b. Reconcile.** Automates matching for unreviewed / `needs_review` rows in `persons.csv`,
+`orgs.csv`, `bodies.csv` and `roles.csv`, ordered by disclosure count (highest impact first):
+
+- **Persons**: fetches representatives and government members from Stortinget's open API
+  (`data.stortinget.no`) and matches `perid` → Wikidata `P3072` (Stortinget biography ID), while
+  caching dates of birth for Brreg `/roller` disambiguation.
+- **Organisations**: propagates Q-ids across legal-form variants (`Equinor` / `Equinor ASA`),
+  matches extracted 9-digit `org_number`s against Wikidata `P2333`, looks up remaining Norwegian
+  names in Brønnøysundregistrene (`data.brreg.no`, skipping foreign legal forms, falling back to
+  `/underenheter`, and disambiguating ties via `/enheter/{orgnr}/roller` using the representative's
+  DOB + surname) → `P2333`, and falls back to Wikidata `wbsearchentities` (`en` first for foreign
+  organisations) scored via `wbgetentities` (`is_org`, `P17 = Norway`, `P2333`).
+- **Bodies**: searches normalised Norwegian council/body names (`Alta kommunestyre`, etc.),
+  verifying parent links (`P361`/`P749`/`P1001`/`P131`) against `org_qid`.
+- **Roles**: matches against `P39` labels already in the local Wikidata snapshot, then Wikidata
+  search on the Norwegian `role_key` (which also repairs rows stuck in `needs_review`).
+
+Run without `--apply` first to inspect `wikidata/data/reconcile_suggestions_*.csv`, then rerun with
+`--apply` to write high-confidence matches into `mapping/*.csv` (existing `matched`, `no_item` and
+`skip` rows are never overwritten). Options: `--only persons,orgs,bodies,roles`, `--max 200`,
+`--min-disclosures 2`, `--offline`, `--refresh`, `--apply-no-item`. API responses are cached in
+`wikidata/cache/reconcile/` so runs can be interrupted and resumed.
 
 **6. Wikidata.** For every matched person: statements on the person (position held, employer,
 member of, owner of) and on other items pointing to the person (board member, owned by,

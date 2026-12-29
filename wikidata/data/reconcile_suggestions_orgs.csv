@@ -1,0 +1,307 @@
+org_key,organisation,org_core,org_number,n_disclosures,sections,suggested_qid,suggested_label,suggested_desc,confidence,method,is_foreign,brreg_orgnr,brreg_name,brreg_orgform,brreg_kommune,roller_verified,roller_role,alt_candidates
+pactum as,Pactum AS,pactum,"",144,§2 §9,Q122838105,Pactum,family name,low,wd_search,FALSE,929979397,PACTUM AS,AS,OSLO,FALSE,"",Q122838105:Pactum(20) | Q23859448:Pactum(20) | Q154439:Wormskonkordatet(0)
+skjefstad vestre as,Skjefstad Vestre AS,skjefstad vestre,"",16,§2 §9,"","","","","",FALSE,915245579,SKJEFSTAD VESTRE AS,AS,TRONDHEIM,FALSE,"",""
+paladio as,Paladio AS,paladio,"",15,§2 §9,Q62547668,Paladio,etternavn,low,wd_search,FALSE,971001771,PALADIO AS,AS,STORD,FALSE,"",Q62547668:Paladio(20) | Q21405160:Palladio(0) | Q1089:palladium(0)
+anthope as,Anthope AS,anthope,"",13,§9,"","","","","",FALSE,975951448,ANTHOPE AS,AS,BERGEN,FALSE,"",""
+vaara as,Vaara AS,vaara,"",10,§2 §9,Q18691480,"","",low,wd_search,FALSE,913963776,VAARA AS,AS,OSLO,FALSE,"",Q18691480:(0)
+frontline,Frontline,frontline,"",9,§9,Q529157,Frontline,shipping company,medium,wd_search,FALSE,"","","","",FALSE,"",Q529157:Frontline(50) | Q9263993:Frontline(30) | Q2894569:Frontline(30)
+senterpartiet,Senterpartiet,senterpartiet,"",9,§2,Q928652,Det estiske senterpartiet,politisk parti i Estland,medium,wd_search,FALSE,971278404,SENTERPARTIET,FLI,OSLO,FALSE,"",Q928652:Det estiske senterpartiet(50) | Q1934307:Senterpartiet(50) | Q493685:Senterpartiet(45)
+egeland andersen holding as,Egeland & Andersen Holding AS,egeland andersen,"",8,§2 §3 §9,"","","","","",FALSE,989459317,EGELAND & ANDERSEN HOLDING AS,AS,LINDESNES,FALSE,"",""
+nrk,NRK,nrk,"",8,§3 §4,Q190238,NRK,statlig norsk allmennkringkaster,medium,wd_search,FALSE,"","","","",FALSE,"",Q190238:NRK(65) | Q580554:Norrköping lufthavn(30) | Q54931027:NRK(30)
+as nord trøndelag,AS Nord-Trøndelag,as nord trøndelag,"",7,§9,"","","","","",FALSE,931326791,AS NORD-TRØNDELAG,AS,STEINKJER,FALSE,"",""
+hageveien invest as,Hageveien Invest AS,hageveien invest,920135560,7,§2 §9,"","","","","",FALSE,920135560,"","","",FALSE,"",""
+ks,KS,ks,"",7,§2,Q1506510,Krigsskolen,norsk militær høgskole,medium,wd_search,FALSE,"","","","",FALSE,"",Q1506510:Krigsskolen(45) | Q725345:Kaposis sarkom(30) | Q207133:Klinefelters syndrom(30)
+l k eskeland as,L. K. Eskeland AS,l k eskeland,"",7,§2 §3 §9,"","","","","",FALSE,989023888,L. K. ESKELAND AS,AS,STORD,FALSE,"",""
+monkberry,Monkberry,monkberry,"",7,§3 §4,Q6021820,Monkberry Moon Delight,Paul McCartney single,low,wd_search,FALSE,995385783,MONKBERRY AS,AS,OSLO,FALSE,"",Q6021820:Monkberry Moon Delight(0) | Q139985687:(0)
+sparebanken sør,SPAREBANKEN SØR,sparebanken sør,"",7,§4 §5 §9,Q3616467,Sparebanken Sør,norsk sykkellag eid av Thor Hushovd,medium,wd_search,FALSE,"","","","",FALSE,"",Q3616467:Sparebanken Sør(45) | Q4566850:Sparebanken Sør(45) | Q732509:Sparebanken Norge Arena Kristiansand(15)
+moe as,Moe AS,moe,"",6,§2 §9,"","","","","",FALSE,995189097,MOE AS,AS,TRONDHEIM,FALSE,"",""
+trøndelag,Trøndelag,trøndelag,"",6,§2,Q127676,Trøndelag,fylke og landsdel i Norge,medium,wd_search,FALSE,"","","","",FALSE,"",Q127676:Trøndelag(45) | Q50199070:Trøndelag(45) | Q6516903:Sverresborg Trøndelag Folkemuseum(15)
+arbeiderpartiets stortingsgruppe,Arbeiderpartiets stortingsgruppe,arbeiderpartiets stortingsgruppe,"",5,§2 §5,"","","","","",FALSE,971525495,ARBEIDERPARTIETS STORTINGSGRUPPE,ANNA,OSLO,FALSE,"",""
+as raadhuset,AS Raadhuset,as raadhuset,"",5,§2 §3 §4 §9,"","","","","",FALSE,"","","","",FALSE,"",""
+klp,KLP,klp,"",5,§2 §4 §5,Q6428419,KLP,norsk finanskonsern,medium,wd_search,FALSE,"","","","",FALSE,"",Q6428419:KLP(45) | Q18036720:KIF1B(30) | Q18252897:Pax5(30)
+marine nord as,Marine Nord AS,marine nord,985483345,5,§2 §9,"","","","","",FALSE,985483345,"","","",FALSE,"",""
+nielsenkaia as,Nielsenkaia AS,nielsenkaia,982956625,5,§2 §9,"","","","","",FALSE,982956625,"","","",FALSE,"",""
+næss frisør as,Næss Frisør AS,næss frisør,"",5,§2 §3 §4 §9,"","","","","",FALSE,911662396,NÆSS FRISØR AS,AS,SKIEN,FALSE,"",""
+orten invest as,Orten Invest AS,orten invest,999289568,5,§2 §9,"","","","","",FALSE,999289568,"","","",FALSE,"",""
+pactum beta as,Pactum Beta AS,pactum beta,"",5,§2 §9,"","","","","",FALSE,988435422,PACTUM BETA AS,AS,OSLO,FALSE,"",""
+pactum epsilon as,Pactum Epsilon AS,pactum epsilon,"",5,§2 §9,"","","","","",FALSE,928491900,PACTUM EPSILON AS,AS,OSLO,FALSE,"",""
+storehorn as,Storehorn AS,storehorn,"",5,§2 §9,Q4494773,St. Horne,mountain in Norway,medium,wd_search,FALSE,928032337,STOREHORN AS,AS,OSLO,FALSE,"",Q4494773:St. Horne(35) | Q31232159:Storehornet(15) | Q31323574:Storehornet(15)
+advokatfirmaet normann bjørnsen as,Advokatfirmaet Normann & Bjørnsen AS,advokatfirmaet normann bjørnsen,"",4,§2 §3 §9,"","","","","",FALSE,912748723,ADVOKATFIRMAET NORMANN & BJØRNSEN AS,AS,ASKER,FALSE,"",""
+bbt holding as,BBT Holding AS,bbt,914675391,4,§2 §9,Q795486,Truist Financial,"American bank holding company, formerly known as BB&T Corporation",medium,wd_search,FALSE,914675391,"","","",FALSE,"","Q795486:Truist Financial(40) | Q22317486:Barbier, Benard, et Turenne(40) | Q113065476:Big Bear Theatre Project(40)"
+byddy,BYDDY,byddy,"",4,§9,"","","","","",FALSE,"","","","",FALSE,"",""
+cytovation asa,Cytovation ASA,cytovation,"",4,§9,Q30299745,Cytovation (Norway),"company in Bergen, Norway",medium,wd_search,FALSE,983644600,CYTOVATION ASA,ASA,BERGEN,FALSE,"",Q30299745:Cytovation (Norway)(35)
+europris asa a aksjer,EUROPRIS ASA A-AKSJER,europris asa a aksjer,"",4,§9,"","","","","",FALSE,"","","","",FALSE,"",""
+fond for mine to barn,Fond (for mine to barn),fond for mine to barn,"",4,§9,"","","","","",FALSE,"","","","",FALSE,"",""
+fremje as,Fremje AS,fremje,"",4,§2 §3 §4 §9,"","","","","",FALSE,925793965,FREMJE AS,AS,HAUGESUND,FALSE,"",""
+fronted as,Fronted AS,fronted,"",4,§3 §9,Q12530736,fronted processor,"",low,wd_search,FALSE,914944031,FRONTED AS,AS,LINDESNES,FALSE,"","Q12530736:fronted processor(0) | Q40818481:Fronted velars, palatalized velars, and palatals(0)"
+fynboer as,Fynboer AS,fynboer,"",4,§2 §3 §4 §9,Q3373713,Fynmalerne,group of Danish artists,low,wd_search,FALSE,928581748,FYNBOER AS,AS,ARENDAL,FALSE,"",Q3373713:Fynmalerne(0) | Q141807823:(0) | Q141807785:The Funen Painters. Art Above All!(0)
+hedmark senterparti,Hedmark Senterparti,hedmark senterparti,"",4,§2,"","","","","",FALSE,924541571,HEDMARK SENTERPARTI,FLI,GJØVIK,FALSE,"",""
+høyres stortingsgruppe,Høyres stortingsgruppe,høyres stortingsgruppe,"",4,§2 §5,"","","","","",FALSE,985569258,HØYRES STORTINGSGRUPPE,ANNA,OSLO,FALSE,"",""
+ivar iks,Ivar IKS,ivar,"",4,§2,Q56407516,IVAR,"",medium,wd_search,FALSE,871035032,IVAR IKS,IKS,STAVANGER,FALSE,"",Q56407516:IVAR(35) | Q127069:Ivar(20) | Q108367770:Wixo(20)
+limi limi as,Limi & Limi AS,limi limi,"",4,§2 §3 §9,"","","","","",FALSE,"","","","",FALSE,"",""
+mandal lavpris as,Mandal Lavpris AS,mandal lavpris,"",4,§2 §9,"","","","","",FALSE,"","","","",FALSE,"",""
+møre og romsdal,Møre og Romsdal,møre og romsdal,"",4,§2,Q50627,Møre og Romsdal,fylke i Norge,medium,wd_search,FALSE,"","","","",FALSE,"",Q50627:Møre og Romsdal(45) | Q48408247:Møre og Romsdal valgdistrikt(45) | Q6950397:Møre og Romsdal fylkeskommune(15)
+nes kommune akershus,Nes Kommune Akershus,nes kommune akershus,"",4,§2,"","","","","",FALSE,"","","","",FALSE,"",""
+ntl forsvar,NTL Forsvar,ntl forsvar,"",4,§2 §4,"","","","","",FALSE,"","","","",FALSE,"",""
+reis elektro as,Reis Elektro AS,reis elektro,"",4,§4 §5 §6,"","","","","",FALSE,922867224,REIS ELEKTRO AS,AS,LARVIK,FALSE,"",""
+rumasi holding as,Rumasi Holding AS,rumasi,918613323,4,§2 §3 §9,"","","","","",FALSE,918613323,"","","",FALSE,"",""
+sbanken fond,Sbanken fond,sbanken fond,"",4,§9,"","","","","",FALSE,"","","","",FALSE,"",""
+smite as,Smite AS,smite,"",4,§2 §9,Q2357719,Smite,videospill fra 2014,low,wd_search,FALSE,913054210,SMITE AS,AS,GRIMSTAD,FALSE,"",Q2357719:Smite(20) | Q340053:dueling scar(20) | Q114552397:Smite(20)
+tr holding as,Tr.Holding AS,tr,916108254,4,§2 §9,Q43,Tyrkia,land i Sørøst-Europa og Vest-Asia,low,wd_search,FALSE,916108254,"","","",FALSE,"",Q43:Tyrkia(0) | Q256:tyrkisk(0) | Q9174:religion(0)
+unirei as,Unirei AS,unirei,"",4,§2 §9,"","","","","",FALSE,917893586,Unirei A/S,AS,MOSS,FALSE,"",""
+zimmermann økonomi og regnskap as,Zimmermann Økonomi og Regnskap AS,zimmermann økonomi og regnskap,"",4,§2 §3 §4 §9,"","","","","",FALSE,916859465,ZIMMERMANN ØKONOMI OG REGNSKAP AS,AS,SANDNES,FALSE,"",""
+agder næringsselskap as,Agder Næringsselskap AS,agder næringsselskap,929263162,3,§2,"","","","","",FALSE,929263162,"","","",FALSE,"",""
+as bøndernes hus,AS Bøndernes Hus,as bøndernes hus,"",3,§9,"","","","","",FALSE,921061838,AS BØNDERNES HUS,AS,TRONDHEIM,FALSE,"",""
+cb partner group,Cb Partner Group,cb partner group,"",3,§9,"","","","","",FALSE,919424710,CB PARTNER GROUP AS,AS,TROMSØ,FALSE,"",""
+cgnoruk,CGNORUK,cgnoruk,"",3,§3 §9,"","","","","",FALSE,"","","","",FALSE,"",""
+dnb barnefond a,DNB Barnefond A,dnb barnefond a,"",3,§9,"","","","","",FALSE,"","","","",FALSE,"",""
+dof,DOF,dof,"",3,§9,Q215932,dybdeskarphet,Angir avstanden til de nærmeste og fjerneste objektene som ansees skarpe i et fotografi.,low,wd_search,FALSE,"","","","",FALSE,"",Q215932:dybdeskarphet(30) | Q2480745:Frihetsgrader (mekanikk)(30) | Q3253731:Frihetsgrad(30)
+fagforbundet telemark,Fagforbundet Telemark,fagforbundet telemark,"",3,§2 §4,"","","","","",FALSE,932606119,FAGFORBUNDET TELEMARK,FLI,PORSGRUNN,FALSE,"",""
+flekkefjord utstyrshandel,Flekkefjord Utstyrshandel,flekkefjord utstyrshandel,999174396,3,§2 §9,"","","","","",FALSE,999174396,"","","",FALSE,"",""
+freeman as,Freeman AS,freeman,"",3,§2 §9,Q11333869,Freeman Asian Scholarship Program,"",low,wd_search,FALSE,"","","","",FALSE,"",Q11333869:Freeman Asian Scholarship Program(0)
+grønningen eiendom as,Grønningen Eiendom AS,grønningen eiendom,"",3,§3 §9,"","","","","",FALSE,988978078,GRØNNINGEN EIENDOM AS,AS,ORKLAND,FALSE,"",""
+kog,KOG,kog,"",3,§9,Q106259,polder,artificial landform,low,wd_search,FALSE,"","","","",FALSE,"",Q106259:polder(30) | Q19884438:kog(30) | Q2200417:kognisjon(0)
+ks holding as,KS Holding AS,ks,"",3,§2,Q725345,Kaposis sarkom,alvorlig hudsykdom,low,wd_search,FALSE,990794898,KS-HOLDING AS,AS,OSLO,TRUE,VARA,Q725345:Kaposis sarkom(20) | Q207133:Klinefelters syndrom(20) | Q1558:Kansas(0)
+ks landsting,KS landsting,ks landsting,"",3,§2,"","","","","",FALSE,"","","","",FALSE,"",""
+ks trøndelag,KS Trøndelag,ks trøndelag,"",3,§2,"","","","","",FALSE,"","","","",FALSE,"",""
+lo,LO,lo,"",3,§2 §4 §5,Q1725340,Landsorganisasjonen i Norge,norsk hovedsammenslutning av fagforbund,medium,wd_search,FALSE,"","","","",FALSE,"",Q1725340:Landsorganisasjonen i Norge(65) | Q43375:gaupe(30) | Q10815621:lo(30)
+møre forsikring as,Møre Forsikring AS,møre forsikring,"",3,§2 §4 §9,"","","","","",FALSE,976865103,MØRE FORSIKRING AS,AS,ÅLESUND,FALSE,"",""
+møsstrond turist as,Møsstrond Turist AS,møsstrond turist,"",3,§2 §3 §9,"","","","","",FALSE,"","","","",FALSE,"",""
+norgesbeslag as,Norgesbeslag AS,norgesbeslag,"",3,§2 §4 §9,"","","","","",FALSE,932731576,NORGESBESLAG AS,AS,AVERØY,FALSE,"",""
+northern ocean ltd,Northern Ocean LTD,northern ocean,"",3,§9,Q47545,Norskehavet,del av Nordatlanteren,medium,wd_search,TRUE,"","","","",FALSE,"",Q47545:Norskehavet(35) | Q788:Polhavet(20) | Q83582444:«Northern Ocean»(20)
+norzep ans,Norzep ANS,norzep,"",3,§2 §9,"","","","","",FALSE,"","","","",FALSE,"",""
+novo nordisk b,Novo Nordisk B,novo nordisk b,"",3,§9,"","","","","",FALSE,"","","","",FALSE,"",""
+okos telemark,OKOS Telemark,okos telemark,"",3,§2,"","","","","",FALSE,"","","","",FALSE,"",""
+olderveggen as,Olderveggen AS,olderveggen,"",3,§3 §9,"","","","","",FALSE,989980122,ADVOKATFIRMAET GROTLE. OLDERVEGGEN AS,AS,SUNNFJORD,TRUE,DAGL,""
+proximar seafood as,Proximar Seafood AS,proximar seafood,"",3,§9,"","","","","",FALSE,915565697,PROXIMAR SEAFOOD AS,AS,BERGEN,FALSE,"",""
+safetywing,SafetyWing,safetywing,"",3,§9,"","","","","",FALSE,"","","","",FALSE,"",""
+sarpsborg høyre,Sarpsborg Høyre,sarpsborg høyre,"",3,§2,"","","","","",FALSE,917612331,SARPSBORG HØYRE,FLI,SARPSBORG,FALSE,"",""
+scanvest as,Scanvest AS,scanvest,923186379,3,§2 §9,"","","","","",FALSE,923186379,"","","",FALSE,"",""
+scanvulk as,Scanvulk AS,scanvulk,971102837,3,§2 §4 §9,"","","","","",FALSE,971102837,"","","",FALSE,"",""
+seefood,Seefood,seefood,"",3,§4,Q3953544,SeeFood,2011 Malaysian animated movie (in English),low,wd_search,FALSE,983790208,SEEFOOD HOLDING AS,AS,OSLO,FALSE,"",Q3953544:SeeFood(30) | Q7445727:Seefood TV(25) | Q124753806:Seefood Scene(-5)
+sethaugen as,Sethaugen AS,sethaugen,"",3,§2 §9,Q30505232,Sethaugen,"hill in Aure, Møre og Romsdal, Norway",medium,wd_search,FALSE,911696959,SETHAUGEN AS,AS,BØMLO,FALSE,"",Q30505232:Sethaugen(35) | Q32193957:Sethaugen(35) | Q32193947:Sethaugen(35)
+skien næringsfond as,Skien næringsfond AS,skien næringsfond,933141896,3,§2,"","","","","",FALSE,933141896,"","","",FALSE,"",""
+sparebank1 midt norge,Sparebank1 Midt-Norge,sparebank1 midt norge,"",3,§2 §9,"","","","","",FALSE,"","","","",FALSE,"",""
+sparebank1 smn,Sparebank1 SMN,sparebank1 smn,"",3,§9,"","","","","",FALSE,"","","","",FALSE,"",""
+valderhaug holding as,Valderhaug Holding AS,valderhaug,"",3,§2 §9,Q37447264,Valderhaug,etternavn,low,wd_search,FALSE,989265768,VALDERHAUG HOLDING AS,AS,GISKE,FALSE,"",Q37447264:Valderhaug(20) | Q13779560:Valderhaugstrand(15) | Q11191511:Valderhaugfjorden(15)
+verdens beste venner,Verdens beste venner,verdens beste venner,"",3,§3,Q132851356,Verdens beste venner (NRK),"",low,wd_search,FALSE,"","","","",FALSE,"",Q132851356:Verdens beste venner (NRK)(0)
+vestfjorden vann og avløp,Vestfjorden Vann og Avløp,vestfjorden vann og avløp,"",3,§9,"","","","","",FALSE,982179068,VESTFJORDEN VANN OG AVLØP AS,AS,OSLO,FALSE,"",""
+vestfold,Vestfold,vestfold,"",3,§2,Q50619,Vestfold,fylke i Norge,medium,wd_search,FALSE,"","","","",FALSE,"",Q50619:Vestfold(45) | Q48409786:Vestfold valgdistrikt(45) | Q141121265:Vestfold(45)
+vikhammer jern og farve a s,Vikhammer Jern og Farve A/S,vikhammer jern og farve,"",3,§2 §3 §9,"","","","","",FALSE,"","","","",FALSE,"",""
+1 vennesla speidergruppe og foreldreforeningen,1.Vennesla Speidergruppe og foreldreforeningen,1 vennesla speidergruppe og foreldreforeningen,"",2,§2,"","","","","",FALSE,994203568,FORELDREFORENINGEN 1. VENNESLA SPEIDERGRUPPE,FLI,VENNESLA,TRUE,MEDL,""
+advokatfirmaets indre selskap,advokatfirmaets indre selskap,advokatfirmaets indre selskap,"",2,§3 §5,"","","","","",FALSE,"","","","",FALSE,"",""
+agdir drift as,Agdir Drift AS,agdir drift,921893639,2,§9,"","","","","",FALSE,921893639,"","","",FALSE,"",""
+akershus ap,Akershus AP,akershus ap,"",2,§2,"","","","","",FALSE,"","","","",FALSE,"",""
+akershus fylkestingsgruppe,Akershus Fylkestingsgruppe,akershus fylkestingsgruppe,"",2,§2,"","","","","",FALSE,"","","","",FALSE,"",""
+aldersund allaktivitetshus as,Aldersund Allaktivitetshus AS,aldersund allaktivitetshus,"",2,§9,"","","","","",FALSE,995128721,ALDERSUND ALLAKTIVITETSHUS AS,AS,LURØY,FALSE,"",""
+alimak group ab,Alimak Group AB,alimak group,"",2,§9,Q3385738,Alimak Hek,Swedish company,low,wd_search,TRUE,"","","","",FALSE,"",Q3385738:Alimak Hek(20)
+alna big box as,Alna Big Box AS,alna big box,"",2,§9,"","","","","",FALSE,932738252,ALNA BIG BOX AS,AS,OSLO,FALSE,"",""
+anchorman as,Anchorman AS,anchorman,"",2,§9,Q270389,nyhetsanker,person who presents news during a news program,low,wd_search,FALSE,926051741,ANCHORMAN AS,AS,OSLO,FALSE,"",Q270389:nyhetsanker(20) | Q18914853:Anchorman(20) | Q467076:Anchorman: The Legend of Ron Burgundy(20)
+anders brabrand as,Anders Brabrand AS,anders brabrand,"",2,§3 §9,"","","","","",FALSE,920397115,ANDERS BRABRAND AS,AS,SØR-FRON,FALSE,"",""
+apotek1 norge as,Apotek1 Norge AS,apotek1 norge,"",2,§5 §6,"","","","","",FALSE,"","","","",FALSE,"",""
+arbeidergata eiendom as,Arbeidergata Eiendom AS,arbeidergata eiendom,984653913,2,§2 §9,"","","","","",FALSE,984653913,"","","",FALSE,"",""
+arctic fish holding as,Arctic Fish Holding AS,arctic fish,"",2,§9,Q122794401,«Arctic Fisher»,skip bygget i 1945,low,wd_search,FALSE,825904042,ARCTIC FISH HOLDING AS,AS,BERGEN,FALSE,"","Q122794401:«Arctic Fisher»(0) | Q62927020:Arctic fisheries catches in Russia, USA, and Canada: baselines for neglected ecosystems(0) | Q89573585:Arctic fishing, robot explorers and Chinese medicines(0)"
+as fasaden,AS Fasaden,as fasaden,"",2,§2,"","","","","",FALSE,930210838,AS FASADEN,AS,NORDRE FOLLO,FALSE,"",""
+asko rogaland,ASKO Rogaland,asko rogaland,"",2,§5 §6,"","","","","",FALSE,923622845,ASKO ROGALAND AS,AS,GJESDAL,FALSE,"",""
+astero as,Astero AS,astero,"",2,§2,Q48948475,Astero,Russian musical group,low,wd_search,FALSE,919635657,ASTERO AS,AS,MOLDE,FALSE,"",Q48948475:Astero(20) | Q3863:asteroide(0) | Q2179:asteroidebeltet(0)
+atrium ljungberg b,Atrium Ljungberg B,atrium ljungberg b,"",2,§9,"","","","","",FALSE,"","","","",FALSE,"",""
+attvin as,Attvin AS,attvin,"",2,§2,"","","","","",FALSE,922025096,ATTVIN AS,AS,ÅLESUND,FALSE,"",""
+aurora eiendom as,Aurora Eiendom AS,aurora eiendom,"",2,§9,"","","","","",FALSE,926446347,AURORA EIENDOM AS,AS,SURNADAL,FALSE,"",""
+aust agder museum og arkiv iks,Aust-Agder museum og arkiv IKS,aust agder museum og arkiv,"",2,§2,Q23042416,Aust-Agder museum og arkiv,"",medium,wd_search,FALSE,986088695,AUST-AGDER MUSEUM OG ARKIV IKS,IKS,ARENDAL,FALSE,"",Q23042416:Aust-Agder museum og arkiv(35)
+brekkeveien 43 as,Brekkeveien 43 AS,brekkeveien 43,"",2,§2,"","","","","",FALSE,833716972,BREKKEVEIEN 43 AS,AS,ÅS,FALSE,"",""
+brewdog public limited company,"BrewDog, Public Limited Company",brewdog public limited company,"",2,§9,"","","","","",FALSE,"","","","",FALSE,"",""
+british norwegian chamber of commerce bncc,British-Norwegian Chamber of Commerce (BNCC),british norwegian chamber of commerce bncc,"",2,§2,"","","","","",FALSE,"","","","",FALSE,"",""
+buskerud,Buskerud,buskerud,"",2,§2 §4,Q50618,Buskerud,fylke i Norge,medium,wd_search,FALSE,"","","","",FALSE,"",Q50618:Buskerud(45) | Q48407377:Buskerud valgdistrikt(45) | Q65945255:Buskerud(45)
+byddy as,BYDDY AS,byddy,"",2,§9,"","","","","",FALSE,"","","","",FALSE,"",""
+bydel nordre aker oslo,"Bydel Nordre Aker, Oslo",bydel nordre aker oslo,"",2,§2,"","","","","",FALSE,"","","","",FALSE,"",""
+carleli as,CARLELI AS,carleli,"",2,§2 §9,"","","","","",FALSE,"","","","",FALSE,"",""
+castellum ab,Castellum AB,castellum,"",2,§9,Q136893,Turku Castle,"castle in Turku, Finland",low,wd_search,TRUE,"","","","",FALSE,"",Q136893:Turku Castle(0)
+cb parner kirkenes,Cb Parner Kirkenes,cb parner kirkenes,920682731,2,§2 §9,"","","","","",FALSE,920682731,"","","",FALSE,"",""
+cb partner group as,Cb Partner Group AS,cb partner group,919424710,2,§2 §9,"","","","","",FALSE,919424710,"","","",FALSE,"",""
+cb partner harstad,Cb Partner Harstad,cb partner harstad,920961703,2,§2 §9,"","","","","",FALSE,920961703,"","","",FALSE,"",""
+cb partner tromsø,Cb Partner Tromsø,cb partner tromsø,916161581,2,§2 §9,"","","","","",FALSE,916161581,"","","",FALSE,"",""
+cmb tech nv,CMB.TECH NV,cmb tech,"",2,§9,"","","","","",TRUE,"","","","",FALSE,"",""
+coopsørvest,CoopSørVest,coopsørvest,"",2,§4,"","","","","",FALSE,"","","","",FALSE,"",""
+di norge ii aksjefond,DI Norge II (aksjefond),di norge ii aksjefond,"",2,§9,"","","","","",FALSE,"","","","",FALSE,"",""
+dnb teknologi a,DNB Teknologi A,dnb teknologi a,"",2,§9,"","","","","",FALSE,"","","","",FALSE,"",""
+domizil as,Domizil AS,domizil,"",2,§2 §9,Q83602,Hjemmeundervisning,form of education in the home,low,wd_search,FALSE,"","","","",FALSE,"",Q83602:Hjemmeundervisning(0) | Q111853311:Domizil Tübingen(0) | Q1238455:(0)
+drammen frp,Drammen FrP,drammen frp,"",2,§2,"","","","","",FALSE,984098499,DRAMMEN FRP,FLI,DRAMMEN,FALSE,"",""
+driva aquaculture as,Driva Aquaculture AS,driva aquaculture,"",2,§9,"","","","","",FALSE,937297920,DRIVA AQUACULTURE HOLDING AS,AS,OPPDAL,FALSE,"",""
+eden research plc,Eden Research PLC,eden research,"",2,§9,"","","","","",TRUE,"","","","",FALSE,"",""
+eget borettslag,eget borettslag,eget borettslag,"",2,§2,"","","","","",FALSE,"","","","",FALSE,"",""
+empo as,EMPO AS,empo,"",2,§2,Q6703,Empoli FC,"Italian professional football club in Empoli,",low,wd_search,FALSE,961686601,EMPO AS,AS,NORDRE FOLLO,FALSE,"",Q6703:Empoli FC(0) | Q6697:Empoli(0) | Q1583523:Emporia(0)
+energirådet energihovedstaden stavanger,Energirådet/Energihovedstaden Stavanger,energirådet energihovedstaden stavanger,"",2,§2,"","","","","",FALSE,"","","","",FALSE,"",""
+envipco holding n v,Envipco Holding N.V,envipco holding n v,"",2,§9,"","","","","",FALSE,"","","","",FALSE,"",""
+epiroc ab b aksjer,"Epiroc AB, B-aksjer",epiroc ab b aksjer,"",2,§9,"","","","","",FALSE,"","","","",FALSE,"",""
+eqnr,eqnr,eqnr,"",2,§9,"","","","","",FALSE,"","","","",FALSE,"",""
+essity ab b aksjer,"Essity AB, B-aksjer",essity ab b aksjer,"",2,§9,"","","","","",FALSE,"","","","",FALSE,"",""
+etrinell,Etrinell,etrinell,"",2,§9,"","","","","",FALSE,"","","","",FALSE,"",""
+euromedica norge as,Euromedica Norge AS,euromedica norge,"",2,§9,"","","","","",FALSE,873194502,EUROMEDICA NORGE AS,AS,OSLO,FALSE,"",""
+eventrix,Eventrix,eventrix,"",2,§2,"","","","","",FALSE,"","","","",FALSE,"",""
+ewib holding as,Ewib holding AS,ewib,"",2,§2 §9,"","","","","",FALSE,925247391,EWIB HOLDING AS,AS,MOSS,FALSE,"",""
+fagforbundet bergen avd 056,"Fagforbundet Bergen, avd. 056",fagforbundet bergen avd 056,"",2,§2 §4,"","","","","",FALSE,"","","","",FALSE,"",""
+fagforbundet kristiansand,Fagforbundet Kristiansand,fagforbundet kristiansand,"",2,§2 §4,"","","","","",FALSE,887511152,FAGFORBUNDET KRISTIANSAND AVD 034,FLI,KRISTIANSAND,TRUE,DAGL,""
+fagforbundet oslo,Fagforbundet Oslo,fagforbundet oslo,"",2,§2,"","","","","",FALSE,874235032,FAGFORBUNDET OSLO,FLI,OSLO,FALSE,"",""
+fakultet for humaniora og pedagogikk uia,"Fakultet for humaniora og pedagogikk, UiA",fakultet for humaniora og pedagogikk uia,"",2,§2,"","","","","",FALSE,"","","","",FALSE,"",""
+feddie ocean distillery as,Feddie Ocean Distillery AS,feddie ocean distillery,"",2,§9,"","","","","",FALSE,817719562,FEDDIE OCEAN DISTILLERY AS,AS,FEDJE,FALSE,"",""
+fellesforbundet avd 16 midtnorsk transportarbeiderforening,Fellesforbundet avd. 16 Midtnorsk Transportarbeiderforening,fellesforbundet avd 16 midtnorsk transportarbeiderforening,"",2,§2 §4,"","","","","",FALSE,871432082,FELLESFORBUNDET AVD.16 MIDTNORSK TRANSPORTARBEIDERFORENING,FLI,TRONDHEIM,FALSE,"",""
+fellesforbundet avd 647 glåmdal fagforening,Fellesforbundet Avd 647 Glåmdal Fagforening,fellesforbundet avd 647 glåmdal fagforening,"",2,§2 §4,"","","","","",FALSE,971102993,FELLESFORBUNDET AVD 647 GLÅMDAL FAGFORENING,FLI,KONGSVINGER,FALSE,"",""
+fellesforbundet nordre nordland og sør troms,Fellesforbundet Nordre Nordland og Sør-Troms,fellesforbundet nordre nordland og sør troms,"",2,§4 §6,"","","","","",FALSE,987705647,FELLESFORBUNDET NORDRE NORDLAND OG SØR-TROMS,FLI,SALTDAL,FALSE,"",""
+felleslegatet for kråkstad sokn,Felleslegatet for Kråkstad Sokn,felleslegatet for kråkstad sokn,"",2,§2,"","","","","",FALSE,945261218,FELLESLEGATET FOR KRÅKSTAD SOKN STI,STI,NORDRE FOLLO,TRUE,MEDL,""
+femstø as,Femstø AS,femstø,"",2,§2 §9,Q145634,five-card stud,the earliest form of the card game stud poker,low,wd_search,FALSE,980702073,FEMSTØ AS,AS,OSLO,FALSE,"",Q145634:five-card stud(0)
+finnmark,Finnmark,finnmark,"",2,§2,Q50632,Finnmark,fylke i Norge,medium,wd_search,FALSE,"","","","",FALSE,"",Q50632:Finnmark(45) | Q48407787:Finnmark valgdistrikt(45) | Q72703222:Finnmark(30)
+finotech as,Finotech AS,finotech,920541097,2,§2 §9,"","","","","",FALSE,920541097,"","","",FALSE,"",""
+follo futura as,Follo Futura AS,follo futura,"",2,§2,"","","","","",FALSE,919701501,FOLLO FUTURA AS,AS,ÅS,FALSE,"",""
+foreininga for fjordvegen riksveg 13,Foreininga for Fjordvegen Riksveg 13,for fjordvegen riksveg 13,987550341,2,§2,"","","","","",FALSE,987550341,"","","",FALSE,"",""
+forsvarets personellservice,Forsvarets personellservice,forsvarets personellservice,"",2,§2,"","","","","",FALSE,939333037,FORSVARETS PERSONELLSERVICE,FLI,OSLO,FALSE,"",""
+fremje holding as,Fremje Holding AS,fremje,"",2,§2 §9,"","","","","",FALSE,928526135,FREMJE HOLDING AS,AS,HAUGESUND,FALSE,"",""
+fremskrittspartiets hovedorganisasjon,Fremskrittspartiets hovedorganisasjon,fremskrittspartiets hovedorganisasjon,"",2,§5 §6,"","","","","",FALSE,"","","","",FALSE,"",""
+fremskrittspartiets stortingsgruppe,Fremskrittspartiets stortingsgruppe,fremskrittspartiets stortingsgruppe,"",2,§2,"","","","","",FALSE,974190427,FREMSKRITTSPARTIETS STORTINGSGRUPPE,ANNA,OSLO,FALSE,"",""
+fukuoka stainless 3 as,Fukuoka Stainless 3 AS,fukuoka stainless 3,"",2,§9,"","","","","",FALSE,929315243,FUKUOKA STAINLESS 3 AS,AS,OSLO,FALSE,"",""
+fukuoka stainless as,Fukuoka Stainless AS,fukuoka stainless,"",2,§9,"","","","","",FALSE,929179633,FUKUOKA STAINLESS AS,AS,OSLO,FALSE,"",""
+futuragruppen as,Futuragruppen AS,futuragruppen,"",2,§2,"","","","","",FALSE,919702052,FUTURAGRUPPEN AS,AS,ÅS,FALSE,"",""
+gadus as,Gadus AS,gadus,"",2,§4 §5,Q248924,Gadus,fiskeslekt,low,wd_search,FALSE,881139812,GADUS AS,AS,VESTNES,FALSE,"",Q248924:Gadus(20) | Q37573501:Gadus(20) | Q199788:torsk(0)
+gaia salmon holding as,Gaia Salmon Holding AS,gaia salmon,"",2,§9,"","","","","",FALSE,929511859,GAIA SALMON HOLDING AS,AS,TRÆNA,FALSE,"",""
+geopark sunnhordland as,Geopark Sunnhordland AS,geopark sunnhordland,"",2,§2,Q118792998,Geopark Sunnhordland,Geopark i Sunnhordland,medium,wd_search,FALSE,928137864,GEOPARK SUNNHORDLAND AS,AS,BØMLO,FALSE,"",Q118792998:Geopark Sunnhordland(35)
+gjerpen utvikling as,Gjerpen Utvikling AS,gjerpen utvikling,"",2,§2 §9,"","","","","",FALSE,919015950,GJERPEN UTVIKLING AS,AS,SKIEN,FALSE,"",""
+greenbit energy as,Greenbit Energy AS,greenbit energy,"",2,§9,"","","","","",FALSE,922735778,GREENBIT ENERGY AS,AS,OSLO,FALSE,"",""
+hafnia limited,Hafnia Limited,hafnia limited,"",2,§9,"","","","","",TRUE,"","","","",FALSE,"",""
+halleraker as,Halleraker AS,halleraker,"",2,§9,Q30828227,Halleraker,etternavn,low,wd_search,FALSE,988785261,HALLERAKER AS,AS,STORD,FALSE,"",Q30828227:Halleraker(20)
+haslevangen bolig as,Haslevangen Bolig AS,haslevangen bolig,"",2,§9,"","","","","",FALSE,934409728,HASLEVANGEN BOLIG AS,AS,OSLO,FALSE,"",""
+havkraft as,Havkraft AS,havkraft,994795864,2,§9,Q1887075,havenergi,energy carried by oceans,low,wd_search,FALSE,994795864,"","","",FALSE,"",Q1887075:havenergi(0)
+hellerasten barnehage,Hellerasten barnehage,hellerasten barnehage,"",2,§2,"","","","","",FALSE,"","","","",FALSE,"",""
+helsebygg invest as,Helsebygg Invest AS,helsebygg invest,"",2,§9,"","","","","",FALSE,918321365,HELSEBYGG INVEST AS,AS,OSLO,FALSE,"",""
+helsfyr utvikling as,Helsfyr Utvikling AS,helsfyr utvikling,"",2,§9,"","","","","",FALSE,926562673,HELSFYR UTVIKLING AS,AS,OSLO,FALSE,"",""
+hexatronic group ab,Hexatronic Group AB,hexatronic group,"",2,§9,Q106640661,Hexatronic Group,Swedish manufacturing company,medium,wd_search,TRUE,"","","","",FALSE,"",Q106640661:Hexatronic Group(40)
+hoksrud consulting,Hoksrud Consulting,hoksrud consulting,"",2,§3,"","","","","",FALSE,988269921,HOKSRUD CONSULTING,ENK,BAMBLE,FALSE,"",""
+hubso group,Hubso Group,hubso group,"",2,§9,"","","","","",FALSE,"","","","",FALSE,"",""
+icelandic salmon asa,Icelandic Salmon ASA,icelandic salmon,"",2,§9,"","","","","",FALSE,983621112,ICELANDIC SALMON AS,AS,FRØYA,FALSE,"",""
+inin analytics,Inin Analytics,inin analytics,"",2,§4,"","","","","",FALSE,"","","","",FALSE,"",""
+ippforb com,IPPFORB.com,ippforb com,"",2,§2,"","","","","",FALSE,"","","","",FALSE,"",""
+k8 og k9 holding as,K8 og K9 Holding AS,k8 og k9,"",2,§9,"","","","","",FALSE,925813966,K8 OG K9 HOLDING AS,AS,OSLO,FALSE,"",""
+karl ove bjørnstad eiendom as,Karl-Ove Bjørnstad Eiendom AS,karl ove bjørnstad eiendom,"",2,§2 §9,"","","","","",FALSE,919309113,KARL-OVE BJØRNSTAD EIENDOM AS,AS,TRONDHEIM,FALSE,"",""
+klavenes combi carriers,Klavenes Combi Carriers,klavenes combi carriers,"",2,§9,"","","","","",FALSE,"","","","",FALSE,"",""
+klavenes combi carriers asa,Klavenes Combi Carriers ASA,klavenes combi carriers,"",2,§9,"","","","","",FALSE,"","","","",FALSE,"",""
+klavenes combination carriers,Klavenes Combination Carriers,klavenes combination carriers,"",2,§9,"","","","","",FALSE,"","","","",FALSE,"",""
+knipodden holding as,Knipodden Holding AS,knipodden,927242923,2,§2 §9,"","","","","",FALSE,927242923,"","","",FALSE,"",""
+kompetansesenter helse og miljø,Kompetansesenter Helse og miljø,kompetansesenter helse og miljø,"",2,§2,"","","","","",FALSE,"","","","",FALSE,"",""
+konsesjonskraft iks,Konsesjonskraft IKS,konsesjonskraft,"",2,§2,"","","","","",FALSE,971330937,KONSESJONSKRAFT IKS,IKS,VALLE,FALSE,"",""
+kraftfylka,Kraftfylka,kraftfylka,"",2,§2,"","","","","",FALSE,"","","","",FALSE,"",""
+krydder kommunikasjon as,Krydder Kommunikasjon AS,krydder kommunikasjon,"",2,§3 §9,"","","","","",FALSE,913588622,KRYDDER KOMMUNIKASJON AS,AS,LARVIK,FALSE,"",""
+ks fylkesmøte,KS fylkesmøte,ks fylkesmøte,"",2,§2,"","","","","",FALSE,"","","","",FALSE,"",""
+landssamanslutninga av vasskraftkommunar lvk,Landssamanslutninga av Vasskraftkommunar (LVK),landssamanslutninga av vasskraftkommunar lvk,"",2,§2,Q4573778,Landssamanslutninga av Vasskraftkommunar,"",high,brreg_roller+p2333:975625117,FALSE,975625117,LANDSSAMANSLUTNINGA AV VASSKRAFTKOMMUNAR,FLI,OSLO,TRUE,MEDL,""
+lhl landsforeningen for hjerte og lungesyke,LHL - Landsforeningen for hjerte- og lungesyke,lhl landsforeningen for hjerte og lungesyke,"",2,§5 §6,"","","","","",FALSE,"","","","",FALSE,"",""
+life finnmark as,Life Finnmark AS,life finnmark,986342028,2,§2 §9,"","","","","",FALSE,986342028,"","","",FALSE,"",""
+lillestrøm ap,Lillestrøm AP,lillestrøm ap,"",2,§2,"","","","","",FALSE,"","","","",FALSE,"",""
+litteraturhuset i bergen,Litteraturhuset i Bergen,litteraturhuset i bergen,"",2,§3 §4,Q19379993,Litteraturhuset i Bergen,"",medium,wd_search,FALSE,993607312,STIFTELSEN LITTERATURHUSET I BERGEN,STI,BERGEN,FALSE,"",Q19379993:Litteraturhuset i Bergen(45) | Q113292149:Litteraturhuset i Bergen(45)
+losen eiendomsdrift a s,Losen Eiendomsdrift A/S,losen eiendomsdrift,"",2,§2 §9,"","","","","",FALSE,975922278,LOSEN EIENDOMSDRIFT AS,AS,LØDINGEN,FALSE,"",""
+lvmh,LVMH,lvmh,"",2,§9,Q504998,LVMH,fransk konglomerat for eksklusive varemerker,medium,wd_search,FALSE,"","","","",FALSE,"",Q504998:LVMH(50) | Q123988751:(30) | Q112112098:(20)
+matas as,Matas AS,matas,"",2,§9,Q6786143,Matas,Danish chain of retail shops,medium,wd_search,FALSE,"","","","",FALSE,"",Q6786143:Matas(40) | Q16866957:Matas(20) | Q17485167:Matas(20)
+mdg,MDG,mdg,"",2,§2 §4,Q1518568,Miljøpartiet De Grønne,norsk politisk parti,medium,wd_search,FALSE,"","","","",FALSE,"",Q1518568:Miljøpartiet De Grønne(65) | Q81737:FNs tusenårsmål(30) | Q873292:Musikproduktion Dabringhaus und Grimm(30)
+medistim,Medistim,medistim,"",2,§9,Q115167222,"","",medium,wd_search,FALSE,936656013,MEDISTIM ASA,ASA,OSLO,FALSE,"",Q115167222:(35)
+mensa oslo,Mensa Oslo,mensa oslo,"",2,§2,"","","","","",FALSE,"","","","",FALSE,"",""
+mist,MIST,mist,"",2,§2,Q19382028,Museene i Sør-Trøndelag,driftsselskapet til de konsoliderte museene i sør-Trøndelag,medium,wd_search,FALSE,"","","","",FALSE,"",Q19382028:Museene i Sør-Trøndelag(45) | Q6879975:Mist(30) | Q192196:dis(30)
+mitas,Mitas,mitas,919430788,2,§2 §9,Q12038229,Yokohama TWS Czech Republic,company in the Czech Republic,medium,wd_search,FALSE,919430788,"","","",FALSE,"",Q12038229:Yokohama TWS Czech Republic(50) | Q36887851:Mitas(30) | Q96983232:Mitas(30)
+mizuchi karateklubb,Mizuchi karateklubb,mizuchi karateklubb,"",2,§2,"","","","","",FALSE,892886962,MIZUCHI KARATEKLUBB,FLI,BÆRUM,FALSE,"",""
+moe korn as,Moe Korn AS,moe korn,"",2,§2 §9,"","","","","",FALSE,911729520,MOE KORN AS,AS,TRONDHEIM,FALSE,"",""
+molde eiendomsinvest as,Molde Eiendomsinvest AS,molde eiendomsinvest,"",2,§9,"","","","","",FALSE,919726296,MOLDE EIENDOMSINVEST AS,AS,OSLO,FALSE,"",""
+mw partners 1 as,MW & Partners 1 AS,mw partners 1,"",2,§9,"","","","","",FALSE,935727510,MW & PARTNERS 1 AS,AS,OSLO,FALSE,"",""
+my nordic travel as,My Nordic Travel AS,my nordic travel,"",2,§2 §9,"","","","","",FALSE,921986130,MY NORDIC TRAVEL AS,AS,OSLO,FALSE,"",""
+myren maskindrift as,Myren Maskindrift AS,myren maskindrift,"",2,§2 §9,"","","","","",FALSE,925741973,MYREN MASKINDRIFT AS,AS,VEGÅRSHEI,FALSE,"",""
+nasjonal kommunikasjonsmyndighet nkom,Nasjonal kommunikasjonsmyndighet (Nkom),nasjonal kommunikasjonsmyndighet nkom,"",2,§4 §5,"","","","","",FALSE,"","","","",FALSE,"",""
+nav,NAV,nav,"",2,§5 §6,Q6973721,NAV,arbeids- og velferdsforvaltningen,medium,wd_search,FALSE,"","","","",FALSE,"",Q6973721:NAV(65) | Q2140339:nav(30) | Q82799:navn(0)
+nff,NFF,nff,"",2,§3,Q11992303,Norsk Fosterhjemsforening,organization,medium,wd_search,FALSE,"","","","",FALSE,"",Q11992303:Norsk Fosterhjemsforening(65) | Q6972767:National Forest Foundation(50) | Q474952:Norges Fotballforbund(45)
+noram drilling as,Noram Drilling AS,noram drilling,"",2,§9,"","","","","",FALSE,990947619,NORAM DRILLING AS,AS,OSLO,FALSE,"",""
+nordic weco as,Nordic Weco AS,nordic weco,"",2,§9,"","","","","",FALSE,"","","","",FALSE,"",""
+nordland,Nordland,nordland,"",2,§2,Q50630,Nordland,fylke i Norge,medium,wd_search,FALSE,927956810,NORDLAND,ENK,BERGEN,FALSE,"",Q50630:Nordland(45) | Q48408553:Nordland valgdistrikt(45) | Q7050822:Nordland(45)
+northern norway travel as,Northern Norway Travel AS,northern norway travel,"",2,§4 §5,"","","","","",FALSE,992772530,NORTHERN NORWAY TRAVEL AS,AS,TROMSØ,FALSE,"",""
+ntl,NTL,ntl,"",2,§2,Q7061051,Norsk Tjenestemannslag,norsk fagforbund,medium,wd_search,FALSE,"","","","",FALSE,"",Q7061051:Norsk Tjenestemannslag(65) | Q17570:Newcastle Airport(30) | Q955268:RAAF Base Williamtown(30)
+næringsforeninga i ålesundregionen,Næringsforeninga i Ålesundregionen,næringsforeninga i ålesundregionen,"",2,§4 §5,"","","","","",FALSE,"","","","",FALSE,"",""
+occi holding as,OCCI Holding AS,occi,"",2,§9,Q1346110,Occidental College,"liberal arts college in Los Angeles, California, United States",low,wd_search,FALSE,920176828,OCCI HOLDING AS,AS,OSLO,FALSE,"",Q1346110:Occidental College(20) | Q13867:Occidental Mindoro(0) | Q18678265:Occitanie(0)
+oda eiendom as,Oda Eiendom AS,oda eiendom,"",2,§2 §9,"","","","","",FALSE,981886585,ODA EIENDOM AS,AS,SKIEN,FALSE,"",""
+offentlig bygg hamar as,Offentlig Bygg Hamar AS,offentlig bygg hamar,"",2,§9,"","","","","",FALSE,921452780,OFFENTLIG BYGG HAMAR AS,AS,OSLO,FALSE,"",""
+ok kompetanse as,OK Kompetanse AS,ok kompetanse,"",2,§2,"","","","","",FALSE,920031323,OK KOMPETANSE AGDER AS,AS,KRISTIANSAND,TRUE,MEDL,""
+okee henri as,Okee Henri AS,okee henri,"",2,§9,"","","","","",FALSE,928131491,OKEE HENRI AS,AS,OSLO,FALSE,"",""
+ola borten moe enkeltpersonforetak,Ola Borten Moe (Enkeltpersonforetak),ola borten moe enkeltpersonforetak,"",2,§9,"","","","","",FALSE,984633556,OLA BORTEN MOE,ENK,TRONDHEIM,TRUE,INNH,""
+olve grotle as nå olderveggen as,Olve Grotle AS (nå Olderveggen AS),olve grotle as nå olderveggen,"",2,§5,"","","","","",FALSE,989980122,ADVOKATFIRMAET GROTLE. OLDERVEGGEN AS,AS,SUNNFJORD,TRUE,DAGL,""
+opplæringskontoret i follo as,Opplæringskontoret i Follo AS,opplæringskontoret i follo,"",2,§2,"","","","","",FALSE,826434082,OPPLÆRINGSKONTORET I FOLLO AS,AS,ÅS,FALSE,"",""
+otovo asa,OTOVO ASA,otovo,"",2,§9,Q46622,motorvei,bilvei designet for høy fart og uten kryss i plan,low,wd_search,FALSE,915501680,OTOVO ASA,ASA,OSLO,FALSE,"",Q46622:motorvei(0) | Q4339883:Otovozha(0) | Q98072334:Otovozero(0)
+pactum capital as,Pactum Capital AS,pactum capital,"",2,§9,"","","","","",FALSE,935328985,PACTUM CAPITAL AS,AS,OSLO,FALSE,"",""
+pactum eiendom as,Pactum Eiendom AS,pactum eiendom,"",2,§9,"","","","","",FALSE,927984113,PACTUM EIENDOM AS,AS,OSLO,FALSE,"",""
+pactum vekst as,Pactum Vekst AS,pactum vekst,"",2,§9,"","","","","",FALSE,981195507,PACTUM VEKST AS,AS,OSLO,FALSE,"",""
+palestinabutikken i bergen as,Palestinabutikken i Bergen AS,palestinabutikken i bergen,919672137,2,§9,"","","","","",FALSE,919672137,"","","",FALSE,"",""
+parcar as,Parcar AS,parcar,"",2,§9,Q62593731,Parcaroli,etternavn,low,wd_search,FALSE,"","","","",FALSE,"",Q62593731:Parcaroli(0) | Q6501349:parkeringsplass(0) | Q267917:parkering(0)
+peninsula invest as,Peninsula Invest AS,peninsula invest,"",2,§3 §9,"","","","","",FALSE,917823197,PENINSULA INVEST AS,AS,TRONDHEIM,FALSE,"",""
+plan b,Plan-B,plan b,"",2,§3,Q2340208,beredskapsplan,"plan i tilfelle noe uventet inntreffer, som ofte brukes til risikostyring",low,wd_search,FALSE,936392253,PLAN B,FLI,VINJE,FALSE,"",Q2340208:beredskapsplan(30) | Q3391113:Plan B(30) | Q85973317:Plan B(30)
+pling eiendom as,Pling Eiendom AS,pling eiendom,"",2,§2 §9,"","","","","",FALSE,925668109,PLING EIENDOM AS,AS,MOSS,FALSE,"",""
+prosjekt pissarro dis,Prosjekt Pissarro DIS,prosjekt pissarro dis,"",2,§9,"","","","","",FALSE,"","","","",FALSE,"",""
+raet raad as,Raet Raad AS,raet raad,"",2,§2 §9,"","","","","",FALSE,"","","","",FALSE,"",""
+ran barge dis,Ran Barge DIS,ran barge dis,"",2,§9,"","","","","",FALSE,"","","","",FALSE,"",""
+reinbeitedistrikt 9,reinbeitedistrikt 9,reinbeitedistrikt 9,"",2,§2,"","","","","",FALSE,983431089,REINBEITEDISTRIKT 9,ANNA,TANA,FALSE,"",""
+rio copenhagen schiffahrtsgesellschaft mbh co kg ks,Rio Copenhagen Schiffahrtsgesellschaft MBH & CO. KG (KS),rio copenhagen schiffahrtsgesellschaft mbh co kg,"",2,§9,"","","","","",FALSE,"","","","",FALSE,"",""
+rio oslo schiffahrtsgesellschaft mbh co kg ks,Rio Oslo Schiffahrtsgesellschaft MBH & CO. KG (KS),rio oslo schiffahrtsgesellschaft mbh co kg,"",2,§9,"","","","","",FALSE,"","","","",FALSE,"",""
+rødenes og øymark travselskap,Rødenes og Øymark Travselskap,rødenes og øymark travselskap,"",2,§2,"","","","","",FALSE,995908514,RØDENES OG ØYMARK TRAVSELSKAP,FLI,MARKER,FALSE,"",""
+sametinget,Sametinget,sametinget,"",2,§2,Q64203,Sametinget,valgt politisk organ for samer i Norge,medium,wd_search,FALSE,"","","","",FALSE,"",Q64203:Sametinget(45) | Q2509723:Sametinget(30) | Q2426939:Sametinget(30)
+sampo plc a,Sampo PLC A,sampo plc a,"",2,§9,"","","","","",FALSE,"","","","",FALSE,"",""
+sas,SAS,sas,"",2,§9,Q187854,Scandinavian Airlines,flyselskap,medium,wd_search,FALSE,"","","","",FALSE,"",Q187854:Scandinavian Airlines(65) | Q2003932:SAS(30) | Q23776041:Sas(30)
+scandic hotels group ab,Scandic Hotels Group AB,scandic hotels group,"",2,§9,Q129391,Scandic Hotels Group,svensk hotellkjede,medium,wd_search,TRUE,"","","","",FALSE,"",Q129391:Scandic Hotels Group(40)
+seabulk as,Seabulk AS,seabulk,"",2,§9,Q52512179,«Seabulk Africa»,forsyningsskip bygget i 2003,low,wd_search,FALSE,982067197,SEABULK AS,AS,OSLO,FALSE,"",Q52512179:«Seabulk Africa»(0) | Q105764393:«Seabulk Advantage»(0) | Q117082958:«Seabulk Nebraska»(0)
+sg metallteknikk as,SG Metallteknikk AS,sg metallteknikk,"",2,§2 §9,"","","","","",FALSE,992264225,SG METALLTEKNIKK AS,AS,AVERØY,FALSE,"",""
+sgx dvlop as,SGX DVLOP AS,sgx dvlop,"",2,§2 §9,"","","","","",FALSE,999247830,SGX DVLOP AS,AS,AVERØY,FALSE,"",""
+ship to gaza,Ship to Gaza,ship to gaza,"",2,§2,Q124812881,Ship to Gaza: Bakgrunden. Resan. Framtiden.,"",low,wd_search,FALSE,"","","","",FALSE,"",Q124812881:Ship to Gaza: Bakgrunden. Resan. Framtiden.(30) | Q124812834:Ship to Gaza(30) | Q2279229:Ship to Gaza(30)
+sikkerhetskonferansen i münchens foundation council,Sikkerhetskonferansen i Münchens Foundation Council,sikkerhetskonferansen i münchens foundation council,"",2,§2,"","","","","",FALSE,"","","","",FALSE,"",""
+skagen global a,SKAGEN Global A,skagen global a,"",2,§9,"","","","","",FALSE,"","","","",FALSE,"",""
+skagen kon tiki a,Skagen Kon-Tiki A,skagen kon tiki a,"",2,§9,"","","","","",FALSE,"","","","",FALSE,"",""
+skien høyre,Skien Høyre,skien høyre,"",2,§2,"","","","","",FALSE,927101742,SKIEN HØYRE,FLI,SKIEN,FALSE,"",""
+smp eiendom as,SMP Eiendom AS,smp eiendom,"",2,§2 §9,"","","","","",FALSE,833294512,SMP EIENDOM AS,AS,TRONDHEIM,FALSE,"",""
+snk,SNK,snk,"",2,§2,Q1044563,SNK,Japanese video game company,medium,wd_search,FALSE,"","","","",FALSE,"",Q1044563:SNK(50) | Q28045665:Stichting Nederlands Kunstbezit(50) | Q1073880:SNK(50)
+snåsa ap,Snåsa Ap,snåsa ap,"",2,§2,"","","","","",FALSE,"","","","",FALSE,"",""
+software one holding ag,Software One Holding AG,software one holding,"",2,§9,"","","","","",TRUE,"","","","",FALSE,"",""
+sortland kommunestyre,Sortland kommunestyre,sortland kommunestyre,"",2,§2,"","","","","",FALSE,"","","","",FALSE,"",""
+sparebank1 nordmøre,Sparebank1 Nordmøre,sparebank1 nordmøre,"",2,§9,"","","","","",FALSE,"","","","",FALSE,"",""
+sparebankstiftelsen smn,Sparebankstiftelsen SMN,sparebankstiftelsen smn,"",2,§2,"","","","","",FALSE,897153912,SPAREBANKSTIFTELSEN SMN,STI,TRONDHEIM,FALSE,"",""
+spg omsorgsbygg 2 as,SPG Omsorgsbygg 2 AS,spg omsorgsbygg 2,"",2,§9,"","","","","",FALSE,921117221,SPG OMSORGSBYGG 2 AS,AS,OSLO,FALSE,"",""
+spg tangen as,SPG Tangen AS,spg tangen,"",2,§9,"","","","","",FALSE,921116985,SPG TANGEN AS,AS,OSLO,FALSE,"",""
+stadion nord fredrikstad as,Stadion Nord Fredrikstad AS,stadion nord fredrikstad,"",2,§9,"","","","","",FALSE,935302625,STADION NORD FREDRIKSTAD AS,AS,OSLO,FALSE,"",""
+stall ekvipasjen,Stall Ekvipasjen,stall ekvipasjen,980988767,2,§3,"","","","","",FALSE,980988767,"","","",FALSE,"",""
+steinkjer kornsilo,Steinkjer kornsilo,steinkjer kornsilo,"",2,§9,"","","","","",FALSE,916232454,STEINKJER KORNSILO SA,SA,STEINKJER,FALSE,"",""
+stepp inn as,Stepp Inn AS,stepp inn,"",2,§2,"","","","","",FALSE,"","","","",FALSE,"",""
+stiftelsen bergen kjøtt,Stiftelsen Bergen Kjøtt,bergen kjøtt,922635471,2,§2,Q117087515,Never or Now,festival in Norway,medium,wd_search,FALSE,922635471,"","","",FALSE,"",Q117087515:Never or Now(35)
+stiftelsen oslo hospital,Stiftelsen Oslo Hospital,oslo hospital,"",2,§2,Q2034228,Oslo Hospital,"byggverk, tidligere sykehus i Oslo",medium,wd_search,FALSE,977125871,STIFTELSEN OSLO HOSPITAL,STI,OSLO,FALSE,"",Q2034228:Oslo Hospital(35) | Q7107023:Oslo Hospital holdeplass(35) | Q65555633:Oslo Hospital(20)
+stora enso oyj r,Stora Enso Oyj R,stora enso oyj r,"",2,§9,"","","","","",FALSE,"","","","",FALSE,"",""
+stranda hamnevesen,Stranda Hamnevesen,stranda hamnevesen,"",2,§2,"","","","","",FALSE,887933782,STRANDA HAMNEVESEN KF,KF,STRANDA,FALSE,"",""
+sundrevegen 86 as,Sundrevegen 86 as,sundrevegen 86,"",2,§9,"","","","","",FALSE,"","","","",FALSE,"",""
+sunnfjord utvikling as,Sunnfjord Utvikling AS,sunnfjord utvikling,"",2,§2,"","","","","",FALSE,985568650,SUNNFJORD UTVIKLING AS,AS,SUNNFJORD,FALSE,"",""
+svanvik folkehøyskole,Svanvik Folkehøyskole,svanvik folkehøyskole,"",2,§2 §4,"","","","","",FALSE,"","","","",FALSE,"",""
+sørlandets kunstmuseum kunstsilo,"Sørlandets kunstmuseum, Kunstsilo",sørlandets kunstmuseum kunstsilo,"",2,§2,"","","","","",FALSE,976215834,STIFTELSEN KUNSTSILO,STI,KRISTIANSAND,TRUE,MEDL,""
+tajik media,Tajik Media,tajik media,"",2,§3,"","","","","",FALSE,"","","","",FALSE,"",""
+thehe as,TheHe AS,thehe,"",2,§9,Q3521242,Henry Ford-museet,"museum of history in Dearborn, Michigan, United States",low,wd_search,FALSE,926354469,THEHE AS,AS,LARVIK,FALSE,"",Q3521242:Henry Ford-museet(20) | Q16892188:The Health Museum(20) | Q1604980:The Hendon Mob(0)
+torggården butikkdrift as,Torggården Butikkdrift AS,torggården butikkdrift,"",2,§2,"","","","","",FALSE,931224379,TORGGÅRDEN BUTIKKDRIFT AS,AS,STRANDA,FALSE,"",""
+tr invest as,Tr.Invest AS,tr invest,916108362,2,§2 §9,"","","","","",FALSE,916108362,"","","",FALSE,"",""
+trd campus holding as,TRD Campus Holding AS,trd campus,"",2,§9,"","","","","",FALSE,914428580,TRD CAMPUS HOLDING AS,AS,OSLO,FALSE,"",""
+troms arbeiderparti,Troms Arbeiderparti,troms arbeiderparti,"",2,§2,Q71825617,Troms arbeiderparti anerkjenner kvensk,utgave fra 2011,low,wd_search,FALSE,971578076,TROMS ARBEIDERPARTI,FLI,TROMSØ,FALSE,"",Q71825617:Troms arbeiderparti anerkjenner kvensk(0)
+trøndelag senterparti,Trøndelag Senterparti,trøndelag senterparti,"",2,§2,"","","","","",FALSE,991129200,TRØNDELAG SENTERPARTI,FLI,STEINKJER,FALSE,"",""
+tv2,TV2,tv2,"",2,§3 §4,Q1853722,TV 2 Direkte,norsk kommersiell tv-kanal,medium,wd_search,FALSE,"","","","",FALSE,"",Q1853722:TV 2 Direkte(45) | Q2031832:Yle TV2(30) | Q741376:SVT 2(30)
+usn,USN,usn,"",2,§5 §6,Q20112014,Universitetet i Sørøst-Norge,norsk statlig universitet,medium,wd_search,FALSE,"","","","",FALSE,"",Q20112014:Universitetet i Sørøst-Norge(65) | Q11220:U.S. Navy(30) | Q484730:Ulsan Airport(30)
+utdanningsforbundet trøndelag,Utdanningsforbundet Trøndelag,utdanningsforbundet trøndelag,"",2,§2 §4,"","","","","",FALSE,923128441,UTDANNINGSFORBUNDET TRØNDELAG,FLI,TRONDHEIM,FALSE,"",""
+veifinans as vestfold og telemark,Veifinans AS Vestfold og Telemark,veifinans as vestfold og telemark,"",2,§2,"","","","","",FALSE,"","","","",FALSE,"",""
+vestfold og telemark,Vestfold og Telemark,vestfold og telemark,"",2,§2,Q56405721,Vestfold og Telemark,tidligere fylke i Norge,medium,wd_search,FALSE,"","","","",FALSE,"",Q56405721:Vestfold og Telemark(45) | Q115058072:Vestfold og Telemark Høyre(35) | Q99639493:Vestfold og Telemark fylkeskommune(15)
+vestfold og telemark arbeiderparti,Vestfold og Telemark Arbeiderparti,vestfold og telemark arbeiderparti,"",2,§2,"","","","","",FALSE,981198166,VESTFOLD ARBEIDERPARTI,FLI,TØNSBERG,TRUE,LEDE,""
+vestfold senterparti,Vestfold Senterparti,vestfold senterparti,"",2,§2,"","","","","",FALSE,895221422,VESTFOLD SENTERPARTI,FLI,SANDEFJORD,FALSE,"",""
+vestfossen innkjøpslag as,Vestfossen Innkjøpslag AS,vestfossen innkjøpslag,"",2,§2 §9,"","","","","",FALSE,996997510,VESTFOSSEN INNKJØPSLAG AS,AS,ØVRE EIKER,FALSE,"",""
+veturia holding as,Veturia Holding AS,veturia,"",2,§2 §9,Q3538814,Voturia,one of the 35 Roman voting tribes,low,wd_search,FALSE,934958276,VETURIA HOLDING AS,AS,DRAMMEN,FALSE,"",Q3538814:Voturia(20) | Q1425885:Veturia(20) | Q32979457:Veturia(20)
+viaplay global,Viaplay/Global,viaplay global,"",2,§3,"","","","","",FALSE,"","","","",FALSE,"",""
+vino bar as,Vino Bar AS,vino bar,"",2,§4,"","","","","",FALSE,919417234,VINO BAR AS,AS,ÅLESUND,FALSE,"",""
+vino piemonte as,VINO PIEMONTE AS,vino piemonte,"",2,§9,"","","","","",FALSE,814416232,VINO PIEMONTE AS,AS,ÅLESUND,FALSE,"",""
+visit sørlandet,Visit Sørlandet,visit sørlandet,"",2,§2,"","","","","",FALSE,993995282,VISIT SØRLANDET AS,AS,KRISTIANSAND,FALSE,"",""
+vistin pharma asa,Vistin Pharma ASA,vistin pharma,"",2,§9,"","","","","",FALSE,915157882,VISTIN PHARMA ASA,ASA,OSLO,FALSE,"",""
+wert international,WERT-international,wert international,"",2,§2,"","","","","",FALSE,"","","","",FALSE,"",""
+xanabo as,Xanabo AS,xanabo,"",2,§2 §9,"","","","","",FALSE,933364216,XANABO AS,AS,TRONDHEIM,FALSE,"",""
+xxl asa a aksjer,XXL ASA A-AKSJER,xxl asa a aksjer,"",2,§9,"","","","","",FALSE,"","","","",FALSE,"",""
+yttersø businesspark invest as,Yttersø Businesspark Invest AS,yttersø businesspark invest,"",2,§9,"","","","","",FALSE,921893434,YTTERSØ BUSINESSPARK INVEST AS,AS,OSLO,FALSE,"",""
+zebra graphic as,Zebra Graphic AS,zebra graphic,"",2,§2 §9,"","","","","",FALSE,"","","","",FALSE,"",""
+åknes tafjord iks,Åknes/Tafjord IKS,åknes tafjord,"",2,§2,"","","","","",FALSE,"","","","",FALSE,"",""
+åmdalsverk daglegvare as,Åmdalsverk Daglegvare AS,åmdalsverk daglegvare,"",2,§2 §9,"","","","","",FALSE,"","","","",FALSE,"",""
+ørsted,Ørsted,ørsted,"",2,§9,Q1241260,Ørsted,"integrated energy company based in Fredericia, Denmark",medium,wd_search,FALSE,933790479,ØRSTED,NUF,"",FALSE,"",Q1241260:Ørsted(50) | Q844976:ørsted(30) | Q40202964:Ørsted(30)
+øst invest as,Øst-Invest AS,øst invest,981657985,2,§2 §9,"","","","","",FALSE,981657985,"","","",FALSE,"",""
+øst pd,Øst pd,øst pd,"",2,§4 §5,"","","","","",FALSE,"","","","",FALSE,"",""

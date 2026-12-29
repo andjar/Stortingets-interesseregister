@@ -69,18 +69,27 @@ fwrite(pers[order(person)], file.path(WD$data_dir, "mapping_context_persons.csv"
 # ---- organisations (incl. holding companies from §9) ---------------------------------------
 orgs_long <- rbind(
   hist[!is.na(organisation) & nzchar(organisation),
-       .(organisation, person, section, register_status, source_text, as = "organisation")],
+       .(organisation, org_number = fifelse(grepl("^[0-9]{9}$", org_number), org_number, ""),
+         person, section, register_status, source_text, as = "organisation")],
   hist[!is.na(held_via) & nzchar(held_via),
-       .(organisation = held_via, person, section, register_status, source_text, as = "held_via")])
+       .(organisation = held_via, org_number = "",
+         person, section, register_status, source_text, as = "held_via")])
 orgs_long[, org_key := norm_text(organisation)]
 orgs_long <- orgs_long[nzchar(org_key)]
 # Readable name: the most common spelling
 org_names <- orgs_long[, .N, by = .(org_key, organisation)][order(org_key, -N)][, .SD[1], by = org_key]
-update_mapping("orgs", "org_key", org_names[, .(org_key, organisation)])
-fwrite(orgs_long[, .(organisation = organisation[1], n_disclosures = .N,
-                     n_current = sum(register_status == "current"), n_persons = uniqueN(person),
-                     sections = paste(sort(unique(section)), collapse = " "),
-                     example = source_text[1]), by = org_key][order(-n_disclosures)],
+orgs_map <- update_mapping("orgs", "org_key", org_names[, .(org_key, organisation)])
+# Most common valid 9-digit org_number per org_key (if any)
+org_nums <- orgs_long[nzchar(org_number), .N, by = .(org_key, org_number)][order(org_key, -N)][, .(org_number = org_number[1]), by = org_key]
+org_ctx <- orgs_long[, .(organisation = organisation[1], org_core = norm_org_core(organisation[1]),
+                         n_disclosures = .N,
+                         n_current = sum(register_status == "current"), n_persons = uniqueN(person),
+                         sections = paste(sort(unique(section)), collapse = " "),
+                         example = source_text[1]), by = org_key]
+org_ctx <- merge(org_ctx, org_nums, by = "org_key", all.x = TRUE)
+org_ctx[is.na(org_number), org_number := ""]
+setcolorder(org_ctx, c("org_key", "organisation", "org_core", "org_number", "n_disclosures", "n_current", "n_persons", "sections", "example"))
+fwrite(org_ctx[order(-n_disclosures)],
        file.path(WD$data_dir, "mapping_context_orgs.csv"))
 
 # ---- bodies inside organisations -----------------------------------------------------------
@@ -88,9 +97,14 @@ bod <- hist[!is.na(body) & nzchar(body) & !is.na(organisation) & nzchar(organisa
 bod[, `:=`(org_key = norm_text(organisation), body_key = norm_text(body))]
 update_mapping("bodies", c("org_key", "body_key"),
                unique(bod[, .(org_key, body_key, organisation, body)], by = c("org_key", "body_key")))
-fwrite(bod[, .(organisation = organisation[1], body = body[1], n_disclosures = .N,
-               n_current = sum(register_status == "current"), example = source_text[1]),
-           by = .(org_key, body_key)][order(-n_disclosures)],
+bod_ctx <- bod[, .(organisation = organisation[1], body = body[1], n_disclosures = .N,
+                   n_current = sum(register_status == "current"), example = source_text[1]),
+               by = .(org_key, body_key)]
+bod_ctx <- merge(bod_ctx, orgs_map[, .(org_key, org_qid = fifelse(effective_status(orgs_map) == "matched", qid, ""))],
+                 by = "org_key", all.x = TRUE)
+bod_ctx[is.na(org_qid), org_qid := ""]
+setcolorder(bod_ctx, c("org_key", "body_key", "organisation", "body", "org_qid", "n_disclosures", "n_current", "example"))
+fwrite(bod_ctx[order(-n_disclosures)],
        file.path(WD$data_dir, "mapping_context_bodies.csv"))
 
 # ---- roles ---------------------------------------------------------------------------------

@@ -1,0 +1,148 @@
+role_key,role,current_status,n_disclosures,sections,example,suggested_qid,suggested_label,suggested_desc,confidence,method,alt_candidates
+medlem,assistant judge,matched,319,§2 §4,"Medlem fagligpolitisk samarbeidskomite, Vestfold Arbeiderparti - ikke honorar.",Q15856851,Medlem,medlem av et dommerkollegium,medium,wd_role_search,Q15856851:Medlem(70) | Q8191099:medlem(70) | Q16707842:medlem av Underhuset(30)
+leder,Leder,unreviewed,115,§2 §4 §5 §6,samt møtehonorar og godtgjørelse 5% av ordførers lønn som leder av helse- og omsorgskomiteen,Q1251441,leder,"",high,wd_snapshot_p39,""
+varamedlem,Varamedlem,unreviewed,101,§2,Varamedlem Mandal Lavpris AS,Q65494724,varamedlem i Europarådets parlamentariske forsamling,"",medium,wd_role_search,Q65494724:varamedlem i Europarådets parlamentariske forsamling(30) | Q140932851:varamedlem i Kringkastingsrådet(30)
+nestleder,Nestleder,unreviewed,63,§2 §4,"Nestleder, Vestfold Arbeiderparti",Q5261098,Nestleder,"",high,wd_snapshot_p39,""
+vara,Vara,unreviewed,45,§2,"Vara, Stiftelsen gamle Åsgårdstrand",Q501428,Vara,kommune i Västra Götaland len i Sverige,medium,wd_role_search,Q501428:Vara(40) | Q1771108:VARA(40) | Q1754738:Vara(40)
+eier,Eier,unreviewed,42,§2 §3,50% eier av Egeland & Andersen Holding AS sammen med kona Nina Bø Egeland,Q11293375,innehaver,"one who owns something, such as enterprise",medium,wd_role_search,Q11293375:innehaver(60) | Q18574339:eier(40) | Q111757654:Eier(40)
+forfatter,author,matched,40,§3 §4,"Inntekt fra bokutgivelse """"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""Snakk sant om livet"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""". Boken min, """"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""Snakk sant om livet"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""" kom ut i 2021. Fått honorar i 2021, 2022, 2023 og 2024",Q482980,forfatter,skaper av et originalt muntlig eller skriftlig verk,high,wd_role_search,Q482980:forfatter(70) | Q55431609:Forfatter(40) | Q24262594:forfatter av religiøs litteratur(30)
+ansatt,Ansatt,unreviewed,32,§4 §5 §6,Ansatt i Fremje AS.,Q65964542,ansatt,inverse label for property P108,medium,wd_role_search,Q65964542:ansatt(40) | Q63755505:medarbeider i en offentlig virksomhet(30) | Q63755149:ansatt i privat sektor(30)
+representant,Representant,unreviewed,30,§2,Representant Fylkesutvalget Møre og Romsdal Fylkeskommune,Q11997597,representant,talsperson,medium,wd_role_search,Q11997597:representant(70) | Q994779:delegat(60) | Q11701:Representantenes hus(0)
+vararepresentant,Vararepresentant,unreviewed,30,§2 §4 §5,Vararepresentant for SV til bystyret i Trondheim (honorar),Q10488457,Vararepresentant,"",medium,wd_role_search,Q10488457:Vararepresentant(70) | Q16159375:vararepresentant til Stortinget(60) | Q1309494:suppleant(60)
+kommunestyrerepresentant,Norwegian municipal councillor,matched,28,§2,Kommunestyrerepresentant i Elverum kommune. Mottar møtehonorar,Q11981531,kommunestyrerepresentant,"",high,wd_snapshot_p39,""
+gruppeleder,parliamentary group leader,matched,27,§2 §4,Gruppeleder Akershus fylkesting - godtgjørelse.,Q928764,gruppeleder,"",high,wd_snapshot_p39,""
+foredragsholder,lecturer,matched,25,§3,"Holdt foredrag om akademisk skriving for HVL om kvelden, da jeg på kort varsel måtte møte som vararepresentant 30. mars.",Q9379869,foredragsholder,"knowledgeable person who gives informative talks, as opposed to ceremonial or persuasive",high,wd_role_search,Q9379869:foredragsholder(70) | Q139680529:(0)
+fylkestingsrepresentant,Fylkestingsrepresentant,matched,25,§2 §4,"Fylkestingsrepresentant Telemark fylkesting, godtgjort (permisjon uten lønn mens jeg møter på stortinget).",Q12714832,fylkestingsrepresentant,"",high,wd_snapshot_p39,""
+deltaker,Deltaker,unreviewed,23,§3 §4,Monster Entertainment AS 2020 TV-opptak,Q56512863,deltaker,person or object that takes part in an event or process,medium,wd_role_search,Q56512863:deltaker(40) | Q5165152:deltager(30) | Q41593843:quizer(30)
+daglig leder,chief executive officer,matched,22,§2 §3 §4 §6,Daglig leder Hjartland AS (Ikke aktivt),Q1210069,daglig leder,"",high,wd_snapshot_p39,""
+kommunestyremedlem,Norwegian municipal councillor,matched,20,§2,"Kommunestyremedlem, Horten (honorert)",Q11981531,kommunestyrerepresentant,"",medium,wd_role_search,Q11981531:kommunestyrerepresentant(30) | Q18694248:kommunestyremedlem i Finland(30) | Q65493868:kommunestyremedlem i Vésinet(30)
+ordfører,Ordfører,unreviewed,16,§2 §4 §5,Ordfører i 4H Norge - ingen godtgjøring,Q30185,ordfører,"leder av en lokaladministrasjon, slik som en by eller kommune",medium,wd_role_search,Q30185:ordfører(70) | Q382617:ordfører(70) | Q202471:ordfører(70)
+bystyremedlem,council member,matched,13,§2,"Bystyremedlem i Haugesund, godtgjøres.",Q22978391,bystyremedlem i Madrid,"member of the local corporation of the municipality of Madrid, Spain",medium,wd_role_search,Q22978391:bystyremedlem i Madrid(30) | Q58369975:bystyremedlem i Cincinnati(30)
+formannskapsmedlem,Formannskapsmedlem,unreviewed,11,§2,"Formannskapsmedlem, Horten (honorert)",Q142460972,Høyesterettsavgjørelse HR-2021-2342-A,avgjørelse i Norges Høyesterett 29. november 2021,low,wd_role_search,Q142460972:Høyesterettsavgjørelse HR-2021-2342-A(0)
+folkevalgt,elected person,matched,10,§2 §4,Folkevalgt Arendal kommune - bijobb.,Q56405182,Folkevalgt,Person valgt av stemmeberettigede i et fritt valg,medium,wd_role_search,Q56405182:Folkevalgt(40) | Q10556182:ledamot(30) | Q23042851:Folkevalgte i Sørum(0)
+parlamentarisk nestleder,parliamentary group leader,matched,10,§2,"Parlamentarisk nestleder i Arbeiderpartiets stortingsgruppe, lønnet.",Q928764,gruppeleder,leder av en parlamentarisk gruppe,medium,wd_role_search,Q928764:gruppeleder(60)
+varaordfører,Varaordfører,unreviewed,10,§2 §4,Varaordfører i Ringerike kommune- lønnet,Q581817,varaordfører,"",high,wd_snapshot_p39,""
+eierrepresentant,Eierrepresentant,unreviewed,8,§2,Eierrepresentant Filminvest,"","","","","",""
+oppdragstaker,Oppdragstaker,unreviewed,8,§3 §4,"Oppdrag samlet hos Norsk Forfattersentrum overstiger 50.000 kroner i
+2021, 2022, 2023 og 2024.","","","","","",""
+representantskapsmedlem,Representantskapsmedlem,unreviewed,8,§2,- Representantskapsmedlem i Glåmdal brannvesen IKS,"","","","","",""
+stilling,stilling,unreviewed,8,§4 §5 §6,"Jeg har permisjon fra min stilling i Integrerings- og mangfoldsdirektoratet f.o.m. 01.10.25 og for 4 år, med 3 mnd forvarsel hvis jeg ikke lenger er fast møtende vara og må tilbake til jobben.",Q4164871,stilling,jobb,medium,wd_role_search,Q4164871:stilling(40) | Q21475373:Stilling(40) | Q8514257:kroppsstilling(30)
+advokat,advokat,unreviewed,7,§3 §4 §5,Har permisjon fra jobben som advokat i Advokatfirmaet Normann & Bjørnsen AS fra 1.januar 2020.,Q17048963,advokat,jurist som yter rettslige tjenester,medium,wd_role_search,Q17048963:advokat(70) | Q21272499:advokat(70) | Q40348:advokat(40)
+fast medlem,Fast medlem,unreviewed,7,§2,"Fast medlem i Kommunestyret, Formannskapet og Administrasjonsutvalget i Holmestrand kommune.",Q38715670,fast medlem av Sikkerhetsrådet i Den russiske føderasjon,"",low,wd_role_search,Q38715670:fast medlem av Sikkerhetsrådet i Den russiske føderasjon(0)
+fylkeskommunens eierrepresentant,Fylkeskommunens eierrepresentant,unreviewed,7,§2,"Trøndelag Teater AS, Midt-Norsk Filmsenter AS, Filminvest AS, Kunsthall Trondheim AS, MiST AS, Museet-Midt IKS, KonSek IKS.","","","","","",""
+innehaver,proprietor,matched,7,§3,Innehaver av enkeltpersonforetak Vekstpartner Stig Abrahamsen,Q11293375,innehaver,"one who owns something, such as enterprise",high,wd_role_search,Q11293375:innehaver(70) | Q7501153:kjøpmann(30) | Q28659612:innehavermerking(0)
+leiar,Leiar,unreviewed,7,§2,"Leiar i nasjonal valkomite kulturskulerådet, mottek møtegodtgjerdsle og evt dekka reise",Q1251441,leder,someone with the authority to affect the conduct of others; who have the responsibility of leading,medium,wd_role_search,Q1251441:leder(30) | Q124291:elektrisk leder(30) | Q20920693:leder(30)
+parlamentarisk leder,parliamentary group leader,matched,7,§2,Parlamentarisk leder (godtgjørelse),Q928764,gruppeleder,leder av en parlamentarisk gruppe,medium,wd_role_search,Q928764:gruppeleder(60)
+rådsmedlem,Rådsmedlem,unreviewed,7,§2,Rådsmedlem i SOS-barnebyer (ulønnet),Q52734571,rådgjevande medlem,"",medium,wd_role_search,Q52734571:rådgjevande medlem(30) | Q131340825:council member(0)
+fylkestingsmedlem,Fylkestingsmedlem,unreviewed,6,§2 §4,Fylkestingsmedlem i Buskerud - lønnet,"","","","","",""
+gårdbruker,farmer,matched,6,§3,"Gårdbruker, enkeltpersonforetak. Den daglige drift gjennomføres av ansatte.",Q131512,bonde,person som driver jordbruk,medium,wd_role_search,Q131512:bonde(60) | Q55417627:Gårdbruker(40) | Q142461515:Høyesterettsavgjørelse HR-2024-2307-A(0)
+nestleiar,Nestleiar,unreviewed,6,§2,Nestleiar i Kongshaug Musikkgymnas AS (ulønna),"","","","","",""
+ordførar,Ordførar,unreviewed,6,§2 §4 §5,Ordførar i Lindås kommune (lønna),Q30185,ordfører,"leder av en lokaladministrasjon, slik som en by eller kommune",medium,wd_role_search,Q30185:ordfører(30) | Q12330400:ordfører(30) | Q14325915:Ordførarsteinen(0)
+bokutgivelse,Bokutgivelse,unreviewed,5,§3,"Bokutgivelse: """"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""22. juli - og alle dagene etterpå"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""" (2021), bok og lydbok. J.M. Stenersens forlag.","","","","","",""
+deltakelse,Deltakelse,unreviewed,5,§3,"Deltakelse """"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""I lomma på Silje"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""", TV3 2020 (Honorar)","","","","","",""
+medeier,Medeier,unreviewed,5,§3,Er medeier i Advokatfirmaet Normann & Bjørnsen AS.,"","","","","",""
+pensjonsavtale,Pensjonsavtale,unreviewed,5,§5,"Diverse pensjonsavtaler Trondheim kommune, Stortinget, staten, SIVA og OKEA","","","","","",""
+politisk rådgiver,politisk rådgiver,unreviewed,5,§4 §5,Permisjon som politisk rådgiver i Arbeiderpartiets stortingsgruppe,Q11995986,politisk rådgiver,"",high,wd_snapshot_p39,""
+rådgiver,Rådgiver,unreviewed,5,§4 §5,Rådgiver i Norges forskningsråd,Q2994387,rådgiver,en person med mye kunnskap innen et spesifikt område. Personen jobber ofte for organisasjoner eller politikere.,high,wd_role_search,Q2994387:rådgiver(70) | Q8125919:politisk kampanjerådgiver(30) | Q7450649:senior advisor(30)
+1 vara,1. vara,unreviewed,4,§2 §5,"1.vara i styret i Bærum Montesorriskole, ulønnet",Q135770247,1 Varaždinka (Varaždin) [Num403967],Banknote-like items › Fantasy banknotes - Croatia,low,wd_role_search,Q135770247:1 Varaždinka (Varaždin) [Num403967](0)
+2 nestleder,2. nestleder,unreviewed,4,§2,2. nestleder i Høyres stortingsgruppe (godtgjørelse),"","","","","",""
+bokanmelder,Bokanmelder,unreviewed,4,§3,Et tilsvarende oppdrag for Bergens Tidende.,"","","","","",""
+forfatteroppdrag,Forfatteroppdrag,unreviewed,4,§3,Forfatteroppdrag for Deichman Lambertseter (September 2021),"","","","","",""
+lærer,lærer,unreviewed,4,§4 §5,Har permisjon fra stilling som lærer ved Hasvik skole.,Q37226,lærer,person som underviser elever eller studenter,medium,wd_role_search,Q37226:lærer(70) | Q974144:lærer(70) | Q11672679:lærer i høyere utdanning(60)
+sekretær,Sekretær,unreviewed,4,§2,"Styremedlem og sekretær i reinbeitedistrikt 9, lønnet sekretærdel.",Q80687,sekretær,byråkratistilling,high,wd_role_search,Q80687:sekretær(70) | Q3666631:sekretær(40) | Q168748:sekretærfugl(0)
+selvstendig næringsdrivende,self-employed person,matched,4,§3,Selvstendig næringsdrivende - oppdrag på vegne av SV ifm valgkampen 2013 fra april til september.,Q130973804,selvstendig næringsdrivende,person som driver egen næringsvirksomhet,high,wd_role_search,Q130973804:selvstendig næringsdrivende(70)
+sentralstyremedlem,Sentralstyremedlem,unreviewed,4,§2,"Sentralstyremedlem, Arbeiderpartiet","","","","","",""
+statsforvalter,statsforvalter,matched,4,§4 §6,"Starter opp som Statsforvalter i Østfold, Buskerud, Oslo og Akershus 15. august 2025",Q4748888,statsforvalter,embetsmann i Norge,medium,wd_role_search,Q4748888:statsforvalter(40) | Q56512058:statsforvalter i Nordland(30) | Q56511914:statsforvalter i Rogaland(30)
+utvalgsmedlem,Utvalgsmedlem,unreviewed,4,§2,"Utvalgsmedlem i hovedutvalg for kultur, folkehelse, tannhelse og idrett (fritak)","","","","","",""
+2 varamedlem,2. varamedlem,unreviewed,3,§2,2. varamedlem til Formannskapet i Kongsvinger kommune,"","","","","",""
+avdelingsleder,Avdelingsleder,unreviewed,3,§4,Avdelingsleder Fellesforbundet avd. 16 Midtnorsk Transportarbeiderforening.,"","","","","",""
+bystyrerepresentant,Bystyrerepresentant,unreviewed,3,§2,"Bystyrerepresentant i Oslo, innvalgt i 2023. Søkt og innvilget fritak ut perioden (dvs til september 2027) fra og med oktober 2023.","","","","","",""
+fast ansatt,Fast ansatt,unreviewed,3,§4,Fast ansatt i Hyr Nordland AS - permisjon uten lønn ved oppmøte på Stortinget,Q47224253,Fast ansatte fultidssoldater,position within a military organization in which a person is employed full-time,low,wd_role_search,Q47224253:Fast ansatte fultidssoldater(0)
+hr leder,HR-leder,unreviewed,3,§5 §6,Har permisjon fra min stilling som HR-leder ved ASKO Rogaland,"","","","","",""
+kommunal repr,Kommunal repr.,unreviewed,3,§2,Kommunal repr. årsmøte Revisjon Midt-Norge (utgående. Mottar ikke godtgjørelse).,Q98023010,"",motion by WIVI-ANNE CEDERQVIST 1982,low,wd_role_search,Q98023010:(0)
+konsulent,Konsulent,unreviewed,3,§3 §5,Oppdrag for Thon Hotels av internasjonal karakter,Q15978655,konsulent,person som er ansatt som rådgiver innen et spesifikt område,medium,wd_role_search,Q15978655:konsulent(70) | Q19387160:rådgivende ingeniør(60) | Q268626:konsulent(40)
+lege,physician,matched,3,§4,Lege Forsvaret f.o.m. 1.03.2022.,Q39631,lege,"fagperson som har som yrke å forebygge, diagnostisere og behandle sykdommer hos mennesker.",high,wd_role_search,Q39631:lege(70) | Q1142410:Girona-Costa Brava lufthavn(30) | Q940769:Legé(0)
+observatør,Observator,matched,3,§2,o Observatør i styret i Visit Kongsvingerregionen,Q28973077,observatør,subject that engages in observation,medium,wd_role_search,Q28973077:observatør(40) | Q142348371:Observatør(40) | Q818562:observatørmønster(30)
+permisjon,Permisjon,unreviewed,3,§5,56 pst. permisjon Ørsta kommune.,Q13561011,permisjon,tjenestefrihet fra arbeid i begrenset tid,medium,wd_role_search,Q13561011:permisjon(40) | Q702380:Permisjon(40) | Q21714316:Permisjon til virkeligheten(0)
+president,President,unreviewed,3,§2,President i Norges e-sportforbund (ikke-lønnet verv).,Q30461,president,ledertittel,medium,wd_role_search,Q30461:president(70) | Q1255921:president(70) | Q108855610:President(70)
+programdeltaker,Programdeltaker,unreviewed,3,§3,Honorert for TV-program TVNorge over 50.000 (2009),"","","","","",""
+programleder,program host,matched,3,§3,"Fra høsten 2023 mottar jeg noe lønn for podcasten fra Bauer Media, basert på lyttertall.",Q94498772,programleder,"person som leder et program, vanligvis et tv- eller radioprogram",high,wd_role_search,"Q94498772:programleder(70) | Q66088498:programleder for(0) | Q108290381:announcers on radio, television and other media(0)"
+royaltiesmottaker,Royaltiesmottaker,unreviewed,3,§3,Royalties fra tidligere bokutgivelser (2011-2021) utbetales løpende hver sommer.,"","","","","",""
+seniorrådgiver,seniorrådgiver,unreviewed,3,§4 §5,Seniorrådgiver i utviklingsdirektoratet Norad,Q11999917,seniorrådgiver,stillingsbetegnelse,high,wd_role_search,Q11999917:seniorrådgiver(70) | Q7450652:Seniorrådgiver for USAs president(30) | Q7450649:senior advisor(30)
+sjeføkonom,Sjeføkonom,unreviewed,3,§4,Sjeføkonom i Econa. Lønnet.,"","","","","",""
+spesialrådgiver,Spesialrådgiver,unreviewed,3,§4 §6,"Spesialrådgiver, Statistisk sentralbyrå",Q19389862,spesialrådgiver,stillingstittel; spesielt høyt kvalifisert og erfaren rådgiver som gjerne jobber tett på politisk ledelse i Norge,high,wd_role_search,Q19389862:spesialrådgiver(70) | Q73228839:spesialrådgiver(40) | Q29897929:Spesialrådgiver for det tysk-franske samarbeid(30)
+veileder,doctoral advisor,matched,3,§3 §5 §6,Har ulønnet permisjon fra stillingen som veileder i NAV.,Q363802,doktorgradsveileder,university faculty member who supervises the doctoral research of a graduate student,medium,wd_role_search,Q363802:doktorgradsveileder(60) | Q65523956:Veileder i metrisk maal og vægt(0)
+100 stilling,100 % stilling,unreviewed,2,§4,100 % stilling i Inin Analytics - en del av Inin Group,"","","","","",""
+advokatfullmektig,law clerk,matched,2,§4 §5,Permisjon fra stilling som advokatfullmektig i SANDS Advokatfirma,Q2982634,advokatfullmektig,profession,high,wd_role_search,Q2982634:advokatfullmektig(70)
+avløser,Avløser,matched,2,§4,Avløser ved Gullis Gartneri,Q11959836,Avløser,"",high,wd_role_search,Q11959836:Avløser(70) | Q106110771:etterfølger(30) | Q12713611:avløserord(0)
+bidragsyter,contributor,matched,2,§3,"Honorar 2012 for oppdrag i forbindelse med programposten """"""""""""""""Jul i P2"""""""""""""""" på NRK P2, utbetalt direkte til menneskerettighetsorganisasjonen Norsk PEN.",Q20204892,bidragsyter,person som yter et bidrag til noe,high,wd_role_search,Q20204892:bidragsyter(70) | Q110981416:bidragsyter(40) | Q23038345:wikipedianer(30)
+byråd for miljø og samferdsel,Byråd for miljø og samferdsel,unreviewed,2,§2 §4,Byråd for miljø og samferdsel i Oslo kommune (i permisjon for å møte på Stortinget 7. januar 2026 - 23. januar 2026). Rollen er lønnet.,"","","","","",""
+daglig leder ceo,chief executive officer,matched,2,§4 §6,Daglig leder /CEO i Construction City Cluster,Q484876,administrerende direktør,stillingstittel; person ansvarlig for daglig drift eller ledelse,medium,wd_role_search,Q484876:administrerende direktør(30) | Q20204943:Chief Executive Officer of Afghanistan(30) | Q16743867:Chief Executive Officer of the Wikimedia Foundation(30)
+delegat,delegate,matched,2,§2,Delegat KS Landsting,Q994779,delegat,person som representerer eller handler på vegne av en organisasjon,high,wd_role_search,Q994779:delegat(70) | Q18627832:delegat i Prøyssens parlament(30) | Q30299254:Délégation Aquitaine(0)
+deltakelse 4 stjerners middag,Deltakelse 4-stjerners middag,unreviewed,2,§4,Deltakelse 4-stjerners middag (Honorar) (2016),"","","","","",""
+deltaker på tv program,Deltaker på TV-program,unreviewed,2,§3,"**Deltaker på """"""""""""""""Skal vi danse"""""""""""""""", produsert av Nordisk Banijay og sendt på TV 2 høsten 2023. Honorar utbetalt i sin helhet direkte til Stiftelsen Ingrid Aunes Minnefond.","","","","","",""
+driftssjef,Driftssjef,unreviewed,2,§4,Driftssjef i CoopSørVest,"","","","","",""
+eier av enkeltmannsforetak,Eier av enkeltmannsforetak,unreviewed,2,§3,Registrert enkeltmannsforetak høsten 2010,"","","","","",""
+eksternt styremedlem,Eksternt styremedlem,unreviewed,2,§2,"- Eksternt styremedlem i styret ved Fakultet for humaniora og pedagogikk, UiA (1.1.2024-31.7.2027). Godtgjøres per møte.","","","","","",""
+elektriker,electrician,matched,2,§4 §6,Elektriker 100% - Reis Elektro AS. Vært i permisjon siden mai 2025.,Q165029,elektriker,fagarbeider innen elektriske fag,high,wd_role_search,Q165029:elektriker(70) | Q138661132:Elektrikeren(0) | Q138661207:Elektrikeren(0)
+eneeier,eneeier,unreviewed,2,§3,"E-forlag - forlag, eneeier","","","","","",""
+engasjement,Engasjement,unreviewed,2,§4 §6,Engasjement for Thon Hotels,Q17285911,forpliktelse,intellektuell eller emosjonell tilstand av å være bundet til å fullføre eller oppnå en oppgave eller et mål,medium,wd_role_search,Q17285911:forpliktelse(30) | Q82516307:Engagement against nuclear weapons(0)
+fagforeningsleder,labor leader,matched,2,§4,"Fagforbundet Bergen , avd. 056. Fagforeningsleder. Frikjøpt 100 %.",Q50768646,fagforeningsleder,leder av fagforening,high,wd_role_search,Q50768646:fagforeningsleder(70)
+fast representant,permanent representative,matched,2,§2,Kvinnherad kommunestyre som fast representant fram til oktober 2023.,Q19356884,fast representant,head of a diplomatic mission to an international organisation,high,wd_role_search,Q19356884:fast representant(70)
+forlag,forlag,unreviewed,2,§3 §4,"E-forlag - forlag, eneeier",Q2085381,forlag,"virksomhet som utgir bøker, eller annet trykt, filmet eller digitalt lagret materiale, for salg i bokhandler, for digital distribusjon, e.l.",medium,wd_role_search,Q2085381:forlag(40) | Q3972943:forlagsvirksomhet(0) | Q2608849:imprint(0)
+frikjøpt politiker,Frikjøpt politiker,unreviewed,2,§2 §4,Frikjøpt politiker i Buskerud fylkeskommune,"","","","","",""
+fylkesutvalgsmedlem,Fylkesutvalgsmedlem,unreviewed,2,§2,Fylkesutvalgsmedlem Agder Fylke.,"","","","","",""
+fylkesvaraordfører,Fylkesvaraordfører,unreviewed,2,§2 §4,Fylkesvaraordfører Møre og Romsdal Fylkeskommune,"","","","","",""
+første vara,Første vara,unreviewed,2,§2,Første vara til kommunestyret i Time kommune. Mottek ikkje godtgjering.,"","","","","",""
+gjestekommentator,Gjestekommentator,unreviewed,2,§3,Fra februar 2022 er jeg lønnet gjestekommentator i Bergens Tidende.,"","","","","",""
+helsefagarbeider,community health worker,matched,2,§5 §6,"Har permisjon fra stilling som helsefagarbeider, Vindafjord kommune t.o.m 30/9.25. Jeg mottar selvsagt ikke lønn i permisjonstiden.",Q5154968,helsefagarbeider,Type of informal health care provider,high,wd_role_search,Q5154968:helsefagarbeider(70) | Q11974934:helsefagarbeider(40) | Q11974932:Helsefagarbeidere i Delta(0)
+honorar for tale,Honorar for tale,unreviewed,2,§3,"**Honorar 2012 for trykking av tale ifm åpningen av Språkåret i boken """"""""""""""""Nye vegar til nynorsk"""""""""""""""", Cappelen Damm. Utbetalt direkte til Amnesty International.","","","","","",""
+hovedutvalgsleder,Hovedutvalgsleder,unreviewed,2,§2,Hovedutvalgsleder HKMK Horten Kommune- Får godtgjørelse,"","","","","",""
+kontrakt,Kontrakt,unreviewed,2,§4,"** Kontrakt inngått 19. juni 2014 med tv-produksjonsselskapet
+Monkberry om å utvikle og spille inn 3 episoder av nytt
+programkonsept som skal sendes på NRK. Honorar overstiger 50.000
+kr.",Q93288,avtale,frivillig inngått enighet mellom to eller flere parter (kan være skriftlig eller muntlig),medium,wd_role_search,Q93288:avtale(30) | Q23853136:(30) | Q566889:kontraktsinngåelse(0)
+leder medlem,Leder/medlem,unreviewed,2,§2,Leder/medlem valgkomite MIST,"","","","","",""
+lederstilling,lederstilling,unreviewed,2,§5 §6,"Avtale om gjeninntreden i Høgskolen i Sørøst-Norge i lederstilling på nivå en eller to, ikke spesifisert dette ytteligere.","","","","","",""
+legevirksomhet,Legevirksomhet,unreviewed,2,§3,"Legevirksomhet, Gjerstad kommune.","","","","","",""
+litteraturformidler,Litteraturformidler,unreviewed,2,§3,"En rekke mindre oppdrag innenfor litteraturformidling, deltakelse i
+ulike programmer, podkast og skribentvirksomhet, samtlige honorert
+under 50.000 kroner.","","","","","",""
+lydbokutgivelse,Lydbokutgivelse,unreviewed,2,§3,"**Bokutgivelse oktober 2023, Tiden Norsk Forlag, samt lydbok av samme utgivelse hos Gyldendal Norsk Forlag. Honorar iht standardkontrakt.","","","","","",""
+lærer uten godkjent utdannelse,Lærer uten godkjent utdannelse,unreviewed,2,§4 §6,- Lærer uten godkjent utdannelse. Rakkestad kommune. Stillingsprosent: 69,"","","","","",""
+moderator,Moderator,unreviewed,2,§3,"Var i et lønnet oppdrag som moderator for Bærekraftskonferansen til UiB i februar 2022, men det fant sted før jeg tok sete og fikk lønn som vararepresentant 15. februar 2022.",Q1757033,moderator,forum position,medium,wd_role_search,Q1757033:moderator(70) | Q16961937:discussion moderator(60) | Q6888512:moderator(60)
+møtende vara,Møtende vara,unreviewed,2,§2,"Møtende vara i Viken Fylkesting, lønnet","","","","","",""
+organisasjonsarbeider,organizational worker,matched,2,§4 §6,Ulønnet permisjon fra Stilling som Organisasjonsarbeider - 100 % stilling - Fellesforbundet Nordre Nordland og Sør-Troms,Q45188544,organisasjonsarbeider,person som arbeider innen ideelle- eller interesseorganisasjoner,high,wd_role_search,Q45188544:organisasjonsarbeider(70)
+organisasjonstillitsvalgt,organisasjonstillitsvalgt,unreviewed,2,§4,"Ved representasjon på Stortinget, så ber jeg om ulønnet permisjon fra vervet som organisasjonstillitsvalgt.","","","","","",""
+pensjonsrettigheter,Pensjonsrettigheter,unreviewed,2,§5,"Det er ikkje aktivitet i selskapet, men eg har pensjonsrettar knytt til selskapet.","","","","","",""
+podkastvert,podcaster,matched,2,§3,Honorert sponset podkast Plan-B med Apotek 1 samlet mer enn 50.000,Q15077007,podkastvert,person som lager podkaster,high,wd_role_search,Q15077007:podkastvert(70)
+politi,politi,unreviewed,2,§4 §5,Permisjon som politi ved Øst pd. Får ingen lønn eller godtgjørelse under permisjon.,Q35535,politi,person som skal håndheve og opprettholde lov og orden og bekjempe kriminalitet,medium,wd_role_search,Q35535:politi(40) | Q37493149:Politi(40) | Q13859327:Politi(40)
+politisk nestleder,Politisk nestleder,unreviewed,2,§2,Politisk nestleder Askøy Arbeiderparti.,"","","","","",""
+politisk representant,Politisk representant,unreviewed,2,§2,Politisk representant i samarbeidsutvalg for barnehage og skole. Rakkestad kommune. Får møtegodtgjørelse.,"","","","","",""
+prosjektleder,project manager,matched,2,§4 §5,Prosjektleder Stryn Næringshage AS,Q816432,prosjektleder,professional in the field of project management,high,wd_role_search,Q816432:prosjektleder(70)
+regnskapsmedarbeider,regnskapsmedarbeider,unreviewed,2,§4,"Stilling som regnskapsmedarbeider, Zimmermann Økonomi og Regnskap AS",Q108290492,accounting and bookkeeping clerks,"",low,wd_role_search,Q108290492:accounting and bookkeeping clerks(0)
+representant til årsmøtet,Representant til årsmøtet,unreviewed,2,§2,"Oslo og omland friluftsråd, representant til årsmøtet","","","","","",""
+revisor,Revisor,unreviewed,2,§2,Revisor Hommelvik Musikkorps (ikke godtgjørelse).,Q1051798,revisor,profession,medium,wd_role_search,Q1051798:revisor(70) | Q10949665:revisor(70) | Q133041060:(30)
+rådgjevar,adviser,matched,2,§4 §6,Har permisjon fra stilling som rådgjevar i Fremskrittspartiets hovedorganisasjon. Mottar ikkje løn.,Q2994387,rådgiver,en person med mye kunnskap innen et spesifikt område. Personen jobber ofte for organisasjoner eller politikere.,medium,wd_role_search,Q2994387:rådgiver(30)
+salgssjef,sales manager,matched,2,§4 §5,Salgssjef for ettermarkedsavdelingen til MMC First Process.,Q64155861,salgssjef,occupation,high,wd_role_search,Q64155861:salgssjef(70)
+selvstendig næringsdrivende gårdbruker,Selvstendig næringsdrivende Gårdbruker,unreviewed,2,§3,Selvstendig næringsdrivende Gårdbruker,"","","","","",""
+seniorkonsulent,seniorkonsulent,unreviewed,2,§4,"UiT-Norges arktiske universitet, seniorkonsulent","","","","","",""
+sommer hjelper,sommer hjelper,unreviewed,2,§4,Vært sommer hjelper på Trosby Underbar (Trosby superen AS Bamble) hjulpet til i sommer og har mottatt 13 930 kr i lønn (selvangivelsen 2025).,"","","","","",""
+statslos,maritime pilot,matched,2,§4 §5,"Statslos, Kystverket (100 pst. stilling)",Q475604,los,marin veivisningstjeneste,medium,wd_role_search,Q475604:los(60) | Q223050:statsløshet(30) | Q4315983:non-national citizen(30)
+stille deltaker,stille deltaker,unreviewed,2,§3 §5,og er stille deltaker i advokatfirmaets indre selskap.,"","","","","",""
+stipendkomitemedlem,Stipendkomitemedlem,unreviewed,2,§3,Honorert under 50.000 oppdrag som stipendkomitemedlem NFF,"","","","","",""
+styreleder medlem,styreleder/-medlem,unreviewed,2,§2,"OscarsborgOperaen, styreleder/-medlem, godtgjørelse.","","","","","",""
+styreleder og daglig leder,Styreleder og daglig leder,unreviewed,2,§2,Styreleder og daglig leder Skjefstad Vestre AS. Ulønnet.,"","","","","",""
+styreleiar dl,Styreleiar/DL,unreviewed,2,§2,"Styreleiar/DL L.K.Eskeland AS, ikkje honorar.","","","","","",""
+styremedlem og daglig leder,Styremedlem og daglig leder,unreviewed,2,§2,Styremedlem og daglig leder Minilager Trondheim. Ulønnet,"","","","","",""
+styreverv,styreverv,unreviewed,2,§2,"Den norske Atlanterhavskomite, ulønnet styreverv","","","","","",""
+talsperson,spokesperson,matched,2,§3,"Honorar 2012 for trykking av tale ifm åpningen av Språkåret i boken """"""""""""""""Nye vegar til nynorsk"""""""""""""""", Cappelen Damm. Utbetalt direkte til Amnesty International.",Q17221,talsperson,someone engaged or elected to speak on behalf of others,high,wd_role_search,Q17221:talsperson(70) | Q2306431:talsperson i Det hvite hus(30)
+tidligere ansatt,Tidligere ansatt,unreviewed,2,§5,Pensjonsrettigheter fra tidligere arbeidsforhold hos Klassekampen og Sosialistisk Venstreparti.,"","","","","",""
+tiltredende,Tiltredende,unreviewed,2,§2,Tiltredende styret i Horten Arbeiderparti - ikke honorar.,"","","","","",""
+tjenestepensjon,Tjenestepensjon,unreviewed,2,§5,Tjenestepensjon fra Stortinget er stoppet når jeg møter,Q19414251,tjenestepensjon,"",medium,wd_role_search,Q19414251:tjenestepensjon(40) | Q142439523:Tjenestepensjonsloven(0)
+tv deltaker,TV-deltaker,unreviewed,2,§3,Honorert for TV-serie for NRK,"","","","","",""
+tv medvirkende,TV-medvirkende,unreviewed,2,§3,Honorert for TV-serie for NRK,"","","","","",""
+ulønnet permisjon,ulønnet permisjon,unreviewed,2,§5,Avtale om ulønnet permisjon med Klagenemndssekretariatet så lenge jeg er innkalt som stortingsrepresentant.,"","","","","",""
+utvalgsleder,Utvalgsleder,unreviewed,2,§2,"Bystyremedlem, formannskapsmedlem, utvalgsleder og gruppeleder
+Haugesund kommune, alle verv gir rett til godtgjørelse","","","","","",""
+varastyremedlem,Varastyremedlem,unreviewed,2,§2,- Varastyremedlem i Sørlandet krets av Kristne Arbeidere. Ulønnet,"","","","","",""

@@ -109,16 +109,23 @@ wd_person_section <- function(person, wd) {
   this_q <- qid
   only <- if (is.null(wd$only)) NULL else wd$only[wd$only$person_qid == this_q, ]
   if (!is.null(only) && nrow(only)) {
-    when <- ifelse(!is.na(only$start) & nzchar(only$start),
-                   ifelse(!is.na(only$end) & nzchar(only$end),
-                          sprintf(" (%s – %s)", substr(only$start, 1, 10), substr(only$end, 1, 10)),
-                          sprintf(" (from %s)", substr(only$start, 1, 10))), "")
+    fmt_d <- function(x) ifelse(!is.na(x) & grepl("^[+-]?[0-9]{4}", x), substr(sub("^\\+", "", x), 1, 10), "")
+    s_d <- fmt_d(only$start)
+    e_d <- fmt_d(only$end)
+    when <- ifelse(nzchar(s_d) & nzchar(e_d), sprintf(" (%s – %s)", s_d, e_d),
+            ifelse(nzchar(s_d), sprintf(" (from %s)", s_d),
+            ifelse(nzchar(e_d), sprintf(" (until %s)", e_d), "")))
+    org_part <- if ("org_qid" %in% names(only)) {
+      has_org <- !is.na(only$org_qid) & nzchar(only$org_qid)
+      ol <- ifelse(!is.na(only$org_label) & nzchar(only$org_label), only$org_label, only$org_qid)
+      ifelse(has_org, paste0(" (", .wd_item_link(ol, only$org_qid), ")"), "")
+    } else rep("", nrow(only))
     out <- paste0(out, "### On Wikidata, not in the register\n\n",
       sprintf("These statements on Wikidata match nothing in the register. The register covers only some kinds of interests, and this site only has snapshots from %s, so this is not a list of interests that should have been registered.\n\n",
               if (is.na(wd$first_snapshot)) "a limited period" else wd$first_snapshot),
-      paste(sprintf("- %s %s%s ([statement](%s))", .wd_relation(only$property, only$direction),
-                    .wd_item_link(ifelse(is.na(only$item_label), only$item, only$item_label), only$item),
-                    when, .wd_statement_url(only$statement_id)), collapse = "\n"),
+      paste(sprintf("- %s %s%s%s ([statement](%s))", .wd_relation(only$property, only$direction),
+                    .wd_item_link(ifelse(is.na(only$item_label) | !nzchar(only$item_label), only$item, only$item_label), only$item),
+                    org_part, when, .wd_statement_url(only$statement_id)), collapse = "\n"),
       "\n\n")
   }
   out
